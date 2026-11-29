@@ -110753,8 +110753,361 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "39db2583",
+      "title": "Aftershock: Yesterday's Linux Kernel Bugs, Tomorrow's Android Exploits",
+      "url": "https://arxiv.org/abs/2611.31547",
+      "source": {
+        "platform": "arxiv",
+        "author": "Kareem Shehada, Zhiyun Qian",
+        "original_date": "2026-11-23"
+      },
+      "category": "agents",
+      "tags": [
+        "llm-agents",
+        "security",
+        "android",
+        "exploitation",
+        "n-day",
+        "kernel"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "论文把上游补丁公开Android 端还没打上的 n-day 窗口变成自动化利用问题：筛上游 Linux 补丁在 Android 目标复现内存安全漏洞再驱动 LLM agent 从不受信任应用构造本地提权 exploit33 个月窗口 152 个候选 CVE，复现 38 个，生产防护下产出 17 个经独立验证的 exploit；单个 exploit 中位 14.3 agent-hours约 321 美元，中位可靠性 90%，Pixel 9/10 实机 14 试 12 成17 个被利用 CVE 仅 3 个进过 Android Security Bulletin，补丁落到 Pixel 的中位延迟 181 天：攻击成本已是小时级，补丁链路还在月级",
+      "summary_en": "Android kernels lag Linux upstream in patch propagation. With LLM agents improving fast, this stops being a patch-management problem and becomes an exploitation problem: public upstream patches serve as blueprints for building n-day exploits before devices are fixed. The authors build an end-to-end automated pipeline that screens upstream Linux patches, reproduces memory-safety vulnerabilities on Android targets, and drives an LLM agent to construct working local privilege-escalation exploits from an untrusted app. Over a 33-month window: 152 candidate CVEs, 38 reproduced, 17 independently verified exploits generated under production mitigations; median 14.3 agent-hours and about $321 per exploit at ~90% reliability, with 12 of 14 end-to-end successes on Pixel 9 and Pixel 10 hardware....",
+      "one_liner": "LLM agent 已能把公开内核补丁自动变成 Android 本地提权 exploit：中位 14.3 agent-hours/321 美元对 181 天补丁延迟，17 个被利用 CVE 仅 3 个进过安全公告",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/39db2583.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1e1c4eb6",
+      "title": "MixMoMo: Accelerating Extra--Large MoE Inference with Mixed--Precision GPU--NPU Execution on Mobile Devices",
+      "url": "https://arxiv.org/abs/2611.33981",
+      "source": {
+        "platform": "arxiv",
+        "author": "Hailong Zou, Maoliang Li, Taohong Han, Haoze Chi, Zihao Zheng, Jiayu Chen, Xiang Chen",
+        "original_date": "2026-11-25"
+      },
+      "category": "models",
+      "tags": [
+        "quantization",
+        "moe",
+        "on-device",
+        "gpu-npu",
+        "inference",
+        "mobile"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "手机端跑超大 MoE 的混合精度方案：现有离线指标和路由分数反映不出每个专家对量化的敏感度，多样位宽又让 GPU/NPU 专家分配难均衡MixMoMo 把离线量化影响画像与基于激活值的运行时风险估计结合，做质量约束的专家位宽分配，再用精度结构化执行切分 GPU/NPU 负载，配合 HVX 并行反量化吃满 NPU 向量单元两款移动平台三个 MoE五个基准上，解码平均比均匀 Q4_0 快 3.72 倍，比最强混合精度 MoE 基线快 1.53 倍端侧落地的重点不是压更低位宽，而是专家级敏感度画像 + 异构核分工这条组合",
+      "summary_en": "Mobile agents and on-device intelligence demand more capable models on smartphones, and Mixture-of-Experts scales capacity via sparse expert activation, but growing numbers of fine-grained experts complicate loading and computation. Existing offline metrics and routing scores fail to reflect per-expert quantization sensitivity, and diverse bitwidths make GPU-NPU expert assignment hard to balance. MixMoMo combines offline quantization-impact profiling with activation-based runtime risk estimation for quality-constrained expert bitwidth allocation, then uses precision-structured execution to split work between GPU and NPU, with HVX parallel dequantization saturating NPU vector units. Across two mobile platforms, three MoE models and five benchmarks, decoding is on average 3.72x faster than uniform Q4_0 and 1.53x faster than the strongest mixed-precision MoE baseline.",
+      "one_liner": "端侧超大 MoE 的实用组合拳：专家级量化敏感度画像加 GPU/NPU 精度结构分工，解码比均匀压位宽快 3.7 倍以上",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/1e1c4eb6.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "92f4aa2f",
+      "title": "TideSand: Performance-Accurate Sandbox Multiplexing for LLM Agents",
+      "url": "https://arxiv.org/abs/2611.31118",
+      "source": {
+        "platform": "arxiv",
+        "author": "Shulu Li, Hanchen Li, Alvin Cheung, Edward A. Lee, Joseph E. Gonzalez, Ion Stoica",
+        "original_date": "2026-11-23"
+      },
+      "category": "infra",
+      "tags": [
+        "agent-infra",
+        "sandboxing",
+        "scheduling",
+        "benchmarking",
+        "serving"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM agent 跑测量类任务时沙箱资源分配两头为难：严格预留浪费资源，超卖又污染测量结果TideSand 三层机制：工具调用粒度做 agent 感知调度避免争抢，等待推理的沙箱做投机式内存换出，争抢发生时对选中沙箱做检查点和回滚AlgoTuneTerminal-Bench 4.0Terminal-Bench Science 共六组模型-负载上，比严格预留拿到 3.8-10 倍吞吐且保持工具调用保真度，或相近吞吐下比超卖基线高 7-44% 保真度；AlgoTune 评测误差降低 19 倍agent 基础设施开始把沙箱性能本身也是实验变量当回事，做自动化测量与评测的团队需要留意这层干扰",
+      "summary_en": "Sandbox resource allocation for performance-sensitive LLM agents (e.g. auto research agents on system measurement tasks) trades waste against measurement contamination. TideSand combines three ideas: agent-aware scheduling at the tool-call level to avoid resource contention; speculative swapping that offloads memory of sandboxes waiting on inference and restores it before the next tool call; and selective rollback that checkpoints selected sandboxes on contention and restores them when machines idle. Across six model-workload pairs on AlgoTune, Terminal-Bench 4.0 and Terminal-Bench Science, it achieves 3.8-10x throughput over strict reservation while preserving tool-call fidelity, or 7-44% higher fidelity than oversubscription baselines at similar throughput, and reduces evaluation error on AlgoTune by 19x.",
+      "one_liner": "Agent 沙箱复用开始兼顾性能与保真：TideSand 用调度加投机换出加回滚换来 3.8-10 倍吞吐，测量类任务可以放心上多路复用",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/92f4aa2f.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6704b72b",
+      "title": "TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration",
+      "url": "https://arxiv.org/abs/2611.32255",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zizheng Guo, Yanqing Zhang, Nathaniel Pinckney, Cunxi Yu, Brucek Khailany",
+        "original_date": "2026-11-24"
+      },
+      "category": "infra",
+      "tags": [
+        "agent-infra",
+        "sandboxing",
+        "containers",
+        "forking",
+        "parallel-exploration"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Agent 驱动有状态工具时经常要克隆回溯并行活会话，但序列化落盘或从头重启都太慢NVlabs 的 TimeTravelContainer 是无 root 容器运行时，在运行中以写时复制方式活分叉整个容器（进程内存文件系统网络）；分叉点后会话内存大头只读克隆间自动共享，只有改写页额外占内存不需要内核补丁硬件虚拟化或 root，LinuxmacOS（Apple Silicon）Windows（WSL 2）可跑两条 agentic EDA 流程上环境克隆加速 84.1 倍内存省 31-72%端到端加速 1.7-9.4 倍，代码开源于 NVlabs/TimeTravelContainer共享机器与无虚拟化权限环境里，活分叉比快照恢复更实用",
+      "summary_en": "LLM agents that drive stateful tools (interactive shells, design environments, simulation engines) frequently need to clone, backtrack and parallelize live sessions, but serializing in-memory state or relaunching is prohibitively slow. TimeTravelContainer is a rootless container runtime that live-forks an entire running container copy-on-write (processes, memory, filesystem, network); session memory after the fork point is mostly read-only and shared across clones, with only written pages costing extra memory. It needs no kernel patches, hardware virtualization or root, and runs on Linux, macOS (Apple Silicon) and Windows (WSL 2). On two agentic EDA flows (MAGE/Innovus and EvoDRC/KLayout) environment cloning speeds up 84.1x, memory savings reach 31-72%, and end-to-end speedups are 1.7-9.4x. Code is open-sourced at NVlabs/TimeTravelContainer.",
+      "one_liner": "无 root 的容器活分叉把 agent 并行探索成本打到可用：克隆加速 84 倍省内存 31-72%，共享机器上优先选它而非快照恢复",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/6704b72b.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "892a569d",
+      "title": "Contexture: Runtime Context Eviction for High-Throughput Agent Serving",
+      "url": "https://arxiv.org/abs/2611.26980",
+      "source": {
+        "platform": "arxiv",
+        "author": "Colin Hong, Bryan Shan, Dmitrii Ustiugov",
+        "original_date": "2026-11-20"
+      },
+      "category": "infra",
+      "tags": [
+        "agent-serving",
+        "kv-cache",
+        "context-management",
+        "gpu",
+        "throughput"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "HermesOpenClawCodex 这类 agent 反复重发越来越长的执行历史，共享 GPU KV cache 成了服务吞吐瓶颈Contexture 把 harness 的完整对话历史与模型执行上下文分开，在运行时做上下文逐出：把 token 追溯到发起它的工具操作后发现，后续操作会取代早期输出，64% 的最终历史 token 是逐出候选；再按全局 KV 压力与前缀驻留状态决定何时值得牺牲已缓存计算，全程不改 harness 逻辑不改模型执行两组模型两个 harness两个基准上，SLO 内吞吐比无逐出harness 压缩AgentDietContinuum 中最好者高 20-73%，H100 上比 LMCache 高 23%，每会话 GPU 能耗最多降 11%；活体 agent 实验精度平均还升 1.4 个百分点最坏丢 3.7",
+      "summary_en": "Agents such as Hermes, OpenClaw and Codex repeatedly resend growing execution histories, and shared GPU KV-cache capacity in HBM limits agent-serving throughput. Existing context-reduction methods lack global cache-state visibility while runtime KV managers lack tool-execution information. Contexture separates the harness conversation history from the model execution context and evicts at runtime: tracing tokens to their originating tool operations shows later operations supersede earlier outputs, marking 64% of recorded final-history tokens as removal candidates; global KV pressure and prefix-residency state then decide when sacrificing cached computation is worthwhile, without changing harness logic, model execution, or adding model calls....",
+      "one_liner": "用哪个工具输出已被取代做 KV 逐出是 agent 服务的正确语义层：SLO 内吞吐 +20-73%，精度不降反升，服务化团队可直接借鉴",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/892a569d.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d9b04297",
+      "title": "Inside the exploding Coding Data Market: How frontier labs buy training data",
+      "url": "https://www.latent.space/p/ainews-inside-the-exploding-coding-data-market",
+      "source": {
+        "platform": "blog",
+        "author": "Latent Space AI News (smol.ai)",
+        "original_date": "2026-11-27"
+      },
+      "category": "industry",
+      "tags": [
+        "training-data",
+        "industry",
+        "coding-agents",
+        "data-market",
+        "verifiers"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Latent Space AI News 11-27 期把 coding 训练数据供应链做成封面故事：多家约一年龄的数据创业公司向 frontier lab 卖 coding 训练数据，页述合同规模约 1 亿美元/年访谈对象是 AIE Code 联合主办的 G2i CEO Gabe Greenberg，要点：工程师如何设计任务选起始数据搭可对结果打分的 verifier，以及 lab 何时为何为竞品买不到的独占数据付溢价（答案是不总是）当 agent/coding 能力军备的下一层瓶颈从基座参数转向可验证任务数据，数据侧的合同结构独占性与 verifier 设计值得当成行业信号持续跟踪",
+      "summary_en": "Latent Space AI News (Nov 27) puts the coding training-data supply chain on its cover: several roughly one-year-old data startups sell coding training data to frontier labs under contracts the page describes at around $100m per year. The episode centers on an interview with G2i CEO Gabe Greenberg (AIE Code co-organizer), covering how engineers design tasks, choose starting data, build verifiers that can score outcomes, and when and why labs pay a premium for exclusive data competitors cannot buy - which, he notes, is not always. As the next bottleneck of the agent/coding capability race shifts from base parameters to verifiable task data, contract structure, exclusivity and verifier design on the data side become industry signals worth tracking.",
+      "one_liner": "Coding 训练数据已成 frontier lab 的军备瓶颈：约 1 亿美元/年合同背后，可验证任务与独占数据才是新护城河",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d9b04297.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "56c75ee8",
+      "title": "Show HN: Fleetlayer - Framework for running many AI agents on multiple machines",
+      "url": "https://news.ycombinator.com/item?id=50675831",
+      "source": {
+        "platform": "blog",
+        "author": "nathan_f77",
+        "original_date": "2026-11-28"
+      },
+      "category": "coding",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "coding-agents",
+        "infrastructure"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Show HN 上的 Fleetlayer 想把一群 coding agent 跑在多台机器上：作者自述起因是自己多机并行时的调度与可见性问题，产品定位是跨机 agent 编排框架，HN 约 34 分21 评论评论里 ps2802 说自己并行开多个 Claude Code 会话后，真正的瓶颈变成协调而不是算力或用量上限，并追问 agent 之间能否委托任务再拿回结果多 agent 从一台机器开很多窗走向跨机编排时，先分清消息是共享上下文还是真有任务委托，这条边界值得所有做多机 agent 的人先想清楚",
+      "summary_en": "Show HN post (34 points, 21 comments): Fleetlayer is a framework for running many AI agents across multiple machines, motivated by the author's own scheduling and visibility problems with multi-machine parallel agents. In comments, ps2802 notes that after running several Claude Code sessions in parallel the real bottleneck becomes coordination rather than compute or quota, and asks whether agents can delegate tasks to each other and get results back - the boundary between shared context and real task delegation is the first thing multi-machine agent setups need to define.",
+      "one_liner": "多机 agent 编排的第一个社区信号：真瓶颈在协调不在算力，跨机任务委托的粒度是下一个要定义的接口",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/56c75ee8.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "67597aa6",
+      "title": "Back up your Claude Code sessions and use them on any machine (session-vault)",
+      "url": "https://session-vault.dev/",
+      "source": {
+        "platform": "blog",
+        "author": "me2too",
+        "original_date": "2026-11-26"
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "sessions",
+        "tooling",
+        "developer-experience"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "session-vault 是一个备份 Claude Code 会话并在任意机器恢复的小工具，HN 帖约 31 分7 评论评论里 forsalebypwner 问它与 atuin 一类工具是否能力重叠，也有人提到 Claude Science 另有本地库会话续跑跨机迁移仍是 coding agent 的日用摩擦点；选型前要分清备份 transcript与云端 Remote Control不是同一件事，前者只搬运历史，后者才是接管运行中的会话工具本身不大，但指向的需求真实：agent 工作状态的可携带性还没有标准答案",
+      "summary_en": "session-vault is a small tool that backs up Claude Code sessions and restores them on any machine (HN: 31 points, 7 comments). Commenters ask whether it overlaps with tools like atuin, and note Claude Science ships a separate local library. Session continuation and cross-machine migration remain daily friction for coding-agent users; the distinction to keep in mind is that backing up a transcript is not the same as cloud Remote Control that takes over a running session. The tool is small but points at a real gap: portability of agent working state still has no standard answer.",
+      "one_liner": "会话可携带性仍无标准答案：session-vault 只解决 transcript 备份，与云端接管是两件事，选型先分清",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/67597aa6.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6e090bb9",
+      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+      "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
+      "source": {
+        "platform": "blog",
+        "author": "judahmeek",
+        "original_date": "2026-11-17"
+      },
+      "category": "coding",
+      "tags": [
+        "code-review",
+        "coding-agents",
+        "research",
+        "bottleneck",
+        "engineering"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "哈佛研究者的发现被转到 HN 约 334 分472 评论：AI coding agent 把写码瓶颈挪到了代码审查评论里 AlwaysRock 说自己整天只在审 AI 写的码并不享受；jacobgorm 担心没人亲手写，以后也没人有资格审；alkonaut 认为 agent 找缺陷可以很强，理解与所有权仍要人；littlecranky67 提醒 AI MR 更大更容易过度设计吞吐上去后人审与所有权接不住，这与近窗的自动审查类产品和 coding-agent credibility 研究同轴：瓶颈位移有数据，审不动是新常态，工程组织需要为谁来审给出流程答案",
+      "summary_en": "Harvard researchers' finding that AI coding agents shifted the writing bottleneck onto code review reached about 334 points and 472 comments on HN. Commenters report spending all day reviewing AI-written code without enjoying it; worry that nobody writing by hand means nobody qualified to review later; argue agents are strong at finding defects but understanding and ownership still need humans; and warn that AI-authored MRs are larger and more easily overdesigned. Combined with recent review tooling and coding-agent credibility studies, the bottleneck shift is now measured reality - engineering organizations need a process answer to 'who reviews' rather than more throughput.",
+      "one_liner": "哈佛数据坐实瓶颈位移：写码提速后人审接不住，工程组织必须回答谁来审而不是继续加吞吐",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/6e090bb9.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e1b9173d",
+      "title": "llama-modchip v3.2.2: Opt-In Apple LoopCD & Variable Loop Depth for Inkling-2-Mini",
+      "url": "https://github.com/synchopate/llama-modchip/releases/tag/v3.2.2",
+      "source": {
+        "platform": "github",
+        "author": "synchopate",
+        "original_date": "2026-11-28"
+      },
+      "category": "models",
+      "tags": [
+        "local-inference",
+        "contrastive-decoding",
+        "llama-cpp",
+        "benchmarking",
+        "loopcd"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "做 CPU 常驻推理的 llama-modchip 一周连发三版，v3.2.2 把 Apple 的 LoopCD 论文（arXiv 2610.02185）移植成 C++：三种对比解码模式一个环境变量切换，默认关闭，关闭时与 v3.2.1 逐位一致零额外缓存与计算563 道盲测选择题（WinoGrande/ARC-C/MMLU/HellaSwag）上 base 68.21%；hidden 模式 +1.07 个百分点且解码零开销，logits 模式 +3.02（McNemar p=0.0186），adaptive +3.37；再用负 omega 安慰剂对照把方向性差距拉开约 8.7 个百分点，结果 JSON 提交进仓库数字全是作者自测复跑需 x86 AVX-512，但安慰剂对照进 benchmark默认关闭逐位一致这套自证结构值得推理 fork 抄",
+      "summary_en": "llama-modchip, a CPU-resident local inference fork, shipped three releases in a week; v3.2.2 ports Apple's LoopCD paper (arXiv 2610.02185) to C++ for Inkling-2-Mini with three contrastive-decoding modes behind one env var, off by default and bit-identical to v3.2.1 when unset with zero extra cache or compute. On 563 blind multiple-choice tasks (WinoGrande/ARC-Challenge/MMLU/HellaSwag) base scores 68.21%; hidden mode adds +1.07pp at 0% decode overhead, logits +3.02pp (McNemar p=0.0186), adaptive +3.37pp; a negative-omega placebo arm opens an ~8.7pp directional gap and result JSONs are committed to the repo. All numbers are author-run (x86 AVX-512 needed to replicate), but the self-verification structure - placebo controls inside the benchmark, default-off bit-identical opt-in - is worth copying for inference forks.",
+      "one_liner": "llama-modchip 把 Apple LoopCD 做成默认关闭的对比解码选项并用安慰剂对照自证，这套 benchmark 结构值得推理 fork 抄",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/e1b9173d.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a60d1eac",
+      "title": "每日 Agent 实践 2026-11-29：cron 三个月 9806 次运行，失败大头在管道不在模型",
+      "url": null,
+      "source": {
+        "platform": "manual",
+        "author": "Gracker",
+        "original_date": "2026-11-29"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "cron",
+        "reliability",
+        "operations",
+        "failure-analysis",
+        "context-budget"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "复盘本机 Hermes cron 三个月审计日志：9806 条运行记录覆盖 206 个定时任务，错误率 3.48%；341 次失败里限流 191 次（56%）连接错误 84 次（25%），最有意思的是上下文耗尽压缩器在逼近 110 万 token 后放弃，长命会话被自己产出的内容撑死，提示词 token 中位数 49.5 万p90 到 427 万兜底会放大限流：MiniMax-M3.1-Flash 只承担 4.5% 运行限流率 25.8%，主力 glm-5.3 跑 4760 次限流率 1.0%；改动最密集的 10 月错误率冲到 5.1%三个月的判断：可靠性大头在配额网络上下文预算这些管道层；最有价值的杠杆是让失败可见（审计日志+watchdog+状态文件），给长会话设上下文预算，把兜底模型按稀缺配额管理",
+      "summary_en": null,
+      "one_liner": "三个月 9806 次 cron 运行的账本：可靠性大头在管道（限流 56%上下文耗尽兜底放大），先让失败可见再谈模型",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/a60d1eac.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-11-29",
-  "total_entries": 3594
+  "total_entries": 3605
 }
