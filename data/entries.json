@@ -110567,8 +110567,194 @@
       "updated_date": "2026-11-28",
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "659bc4ae",
+      "title": "When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction",
+      "url": "https://arxiv.org/abs/2611.33893",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zhiheng Lyu, Chengyu Yin, Lingming Zhang",
+        "original_date": "2026-11-25"
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "multi-agent",
+        "delegation",
+        "empirical-study"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "在 NL2Repo 与 ProgramBench 仓库构建任务上以同等时间与成本对比单 agent 与并行 subagent：后者仅把隐藏测试通过率提升约 1-5 个百分点，成本最高 3.8 倍收益集中在难任务，可归因三个机制：自我检查（一句'先探测参考程序'即可拿回大部分收益，GPT-6.1 单 agent 自检更足后差距缩小）全新上下文（定期开新会话推进更快）与模块化（更多文件更短函数）仅当单 agent 过早停止自检长会话低效编辑或任务需要模块化时 subagent 才值得",
+      "summary_en": "Compares a single LLM coding agent with a main agent delegating to parallel subagents on repository-construction tasks from NL2Repo and ProgramBench at equal time/cost. Parallel subagents raise hidden-test pass rates by only 1-5 percentage points at up to 3.8x the cost, with gains concentrated on hard tasks. Three mechanisms: self-checking (one sentence telling a single agent to probe the reference program recovers most of the gain, and GPT-6.1 agents shrink the gap by self-checking more), fresh context (periodically restarting with an empty conversation makes faster early progress than resuming), and modularity (multi-agent runs produce more files and shorter functions). An Opus 5.5 on Claude Code replication shows similar patterns. Subagents help when a single agent stops checking too early, a long session stalls, or modular code matters; otherwise they mainly add cost.",
+      "one_liner": "Parallel coding subagents cost up to 3.8x for 1-5pp gains; self-checking, fresh context and modularity explain when they help.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/659bc4ae.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7d1e814a",
+      "title": "Below the Stopwatch: Checking the Performance Claims of Coding Agents in the Kernel",
+      "url": "https://arxiv.org/abs/2611.31460",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuvraj Sehgal, Sneh Patel, Mahsa Panahandeh, Naser Ezzati-Jivan",
+        "original_date": "2026-11-23"
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "performance",
+        "kernel",
+        "measurement"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "编码 agent 的'性能优化'PR 多数只给理由不衡量Below 管线从 AIDev 的 1,343 个运行时性能 PR 提取声称机制，映射到'若为真必变化'的内核与硬件信号，由不知 claim 的构建 agent 重建前后版本，用计时硬件计数器与 LTTng 内核追踪度量57.3% 的 PR 只有推理或无证据，仅 31.4% 给出效应量；82 个分析 PR 中 32 个变快28 个无明确变化22 个更慢内核信号对声称机制的响应约为非声称机制的 1.7 倍，指令数仅 1.15 倍验证性能声明要看内核信号而非 stopwatch",
+      "summary_en": "Coding agents open many PRs claiming to make software faster, usually with a stated mechanism. A stopwatch shows code got faster but not that it got faster for the stated reason. Below extracts each claimed mechanism from 1,343 runtime-performance PRs in the AIDev dataset and maps it to the kernel and hardware signals that must change if the claim is true; a build agent that never sees the claim rebuilds both versions, measured with timing, hardware counters, and LTTng kernel traces. Most claims are unmeasured: 57.3% of PRs offer only reasoning or no evidence and 31.4% state an effect size. Of 82 analyzed PRs, 32 ran faster, 28 showed no clear change, and 22 ran slower; the expected signal appeared in 34 PRs and 42 PRs also changed output. Kernel signals move ~1.7x more often for claimed mechanisms than unclaimed ones; instruction count barely separates them (1.15x).",
+      "one_liner": "57.3% of coding-agent speedup PRs carry no measurement; kernel traces confirm the claimed mechanism in only 34 of 82 analyzed PRs.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7d1e814a.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2e24b076",
+      "title": "SpecEngineeringBench: Evaluating Coding Agents as Autonomous Specification Engineers",
+      "url": "https://arxiv.org/abs/2611.32973",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xingjian Wang, Shijian Wang, Minghao Liu, Ji Zou, Zetao Yang, et al.",
+        "original_date": "2026-11-24"
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "benchmark",
+        "testing",
+        "specification"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "SpecEngineeringBench 把编码 agent 当作自主规格工程师：只给功能需求，不给 issue入口或文件线索，要求生成可执行测试并经执行分析发现定位缺陷基准含 78 个开源 Python 仓库的 100 个实例，每个带多个已记录缺陷七个前沿 agent 显示测试有效性与缺陷暴露脱钩：91.47% Head Pass Rate80.48% 变更聚焦覆盖率，Fail-to-Pass 率仅 26.36%；定位召回从文件级 78.11% 跌至函数级 51.29%自主生成的测试让文件/函数/hunk 定位召回提升 4.99/2.77/2.69 个百分点",
+      "summary_en": "SpecEngineeringBench evaluates coding agents as autonomous specification engineers: given only functional requirements no issue description, test entry points, or files-to-inspect clues an agent must generate executable tests and use execution analysis to find and validate defects. Its 100 instances span 78 open-source Python repositories and 16 categories, each with multiple recorded defects, scored on test validity, defect detection, coverage, localization precision and recall. Across seven frontier coding agents, test validity and coverage decouple from defect exposure: 91.47% Head Pass Rate and 80.48% change-focused coverage come alongside only a 26.36% Fail-to-Pass Rate, and localization recall falls from 78.11% at file level to 51.29% at function level. Autonomous test generation lifts file/function/hunk localization recall by 4.99/2.77/2.69 points over repository test suites.",
+      "one_liner": "SpecEngineeringBench: 91% test validity but only 26% fail-to-pass defect discovery writing tests is not finding bugs.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2e24b076.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1ef4fc7c",
+      "title": "PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles",
+      "url": "https://arxiv.org/abs/2611.33519",
+      "source": {
+        "platform": "arxiv",
+        "author": "Keyan Guo, Rupam Patir, Haipeng Cai, Hongxin Hu",
+        "original_date": "2026-11-24"
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "security",
+        "self-improvement",
+        "principles"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "CodexClaude CodeQwen Code 在 14 组任务序列中修复漏洞成功率达 85.7%，但新会话重新引入同类漏洞的概率为 26.7%，与从未见过的 agent（27.5%）相当能力在，留存不在写入持久上下文或提供公开安全编码原则都无法弥补：修复只绑定原任务家族，通用原则激活不到眼前代码PRECEPT 提出'安全自我改进'：从权威安全编码原则出发用 agent 自身失败迭代修订的原则库，仅当新执行证明修订更安全且不损功能成功率时才保留未见任务家族上最弱 PRECEPT agent 达 97.1% 安全可用代码率，高于最强无辅助 agent 的 81.9%",
+      "summary_en": "Across 14 task sequences with Codex, Claude Code, and Qwen Code, agents fixed a vulnerability 85.7% of the time when shown the failing security test, then reintroduced that class in a new session 26.7% of the time about as often as agents that had never seen it (27.5%). Neither recording the repair in persistent context nor published secure-coding principles closed the gap: recorded fixes stayed tied to the original task family and generic principles failed to activate on the code. The paper names this missing ability security self-improvement and presents PRECEPT: an evolving library of secure-coding principles revised against the agent's own failures, keeping a revision only when fresh executions show it makes code more secure. On unseen task families, the weakest PRECEPT-equipped agent reaches 97.1% secure working code versus 81.9% for the strongest unaided agent.",
+      "one_liner": "Agents fix vulnerabilities 85.7% of the time yet reintroduce them in new sessions 26.7%; PRECEPT's evolving principles break the cycle.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1ef4fc7c.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c0e894df",
+      "title": "The Detour Is the Danger: Preserving Security During LLM Agent Recovery",
+      "url": "https://arxiv.org/abs/2611.33605",
+      "source": {
+        "platform": "arxiv",
+        "author": "Boyang Ma, Jinku Li, Hao Wu, Sheng Gao, Man Zhou, et al.",
+        "original_date": "2026-11-25"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "recovery",
+        "mcp",
+        "skills"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM agent 依赖外部工具与可复用 Skills 执行复杂工作流，失败时自主重规划恢复可能在保住功能的同时丢掉原工作流安全保护论文称之为 workflow security downgrade：失败触发的敏感操作降权执行，不靠提示注入不改指令或工具，纯粹利用自主恢复决策在 MCP/Skill 环境对 7 个 LLM12 个任务模板3 个安全敏感域做故障注入，提出 ARGUS：资源绑定的安全证据隔离的恢复计划验证与执行时强制结合864 次运行中强制模式阻断全部保护丢失；恢复辅助相对单纯阻断带来模型相关的完成率提升安全的恢复需跨工作流变更保全安全义务，而非只恢复功能",
+      "summary_en": "LLM agents chain tools and Skills and autonomously replan on failure; recovery can preserve functionality while silently discarding the workflow's security protections. It defines workflow security downgrade: failure-induced sensitive operations executed without their original protection requirements, exploited via recovery decisions rather than prompt injection, without modifying instructions or tools. Fault injection across an MCP/Skill environment, seven LLMs, 12 task templates, 3 security-sensitive domains quantifies it. ARGUS combines resource-bound security evidence, isolated recovery-plan validation, and execution-time enforcement; it prevents all protection-loss events across 864 runs, while recovery assistance yields model-dependent gains over blocking alone. Secure recovery requires preserving security obligations across workflow changes, not merely functionality.",
+      "one_liner": "Agent failure recovery can silently drop a workflow's security protections; ARGUS blocks all protection-loss events in 864 runs.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c0e894df.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2f31d064",
+      "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "url": "https://arxiv.org/abs/2611.34624",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yifei Xu, Li Yu, Zhaoyang Liu, Ce Wang, Sen Huang, et al.",
+        "original_date": "2026-11-25"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-memory",
+        "harness",
+        "evaluation",
+        "long-horizon"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "长期 AI 助手的记忆系统行为由 harness 决定记忆构建维护检索与答案生成背后的代码提示词和配置harness 优化基本靠手工，无约束编辑并不保证结构性改进HoMe 是评估驱动框架：迭代评估候选 harness，每个新候选可从任一已评估版本修改任意部分派生会话级记忆版本管理加执行追踪识别共享失败机制并定位到具体会话与组件；候选门控冒烟测试自适应采样与记忆复用降低评估成本在开源 ReMe 上以 LongMemEval-S 与 BEAM 验证：每基准一次完整初始评估后仅六次正式候选评估，即发现端到端表现超原强基线查询期 token 更省的 harness",
+      "summary_en": "For long-running AI assistants, a memory system's behavior is governed by its harness the code, prompts, and configurations behind memory construction, maintenance, retrieval, and answering. Harness optimization is largely manual, and unrestricted editing does not guarantee structural improvement. HoMe iteratively evaluates candidate harnesses, deriving each new candidate from any previously evaluated one by editing any part of it. Session-level memory versioning plus execution traces identify shared failure mechanisms and localize them to sessions and components; candidate gating, smoke tests, adaptive sampling, and memory reuse cut evaluation cost. On the open-source ReMe system against LongMemEval-S and BEAM, six formal evaluations per benchmark after one full initial evaluation find harnesses beating the strong baseline on end-task performance with far fewer query-time tokens.",
+      "one_liner": "HoMe turns memory-harness optimization into an evaluation loop: six formal evaluations beat a strong baseline, fewer query-time tokens.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2f31d064.md",
+      "images": [],
+      "added_date": "2026-11-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-11-28",
-  "total_entries": 3588
+  "last_updated": "2026-11-29",
+  "total_entries": 3594
 }
