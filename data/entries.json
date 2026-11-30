@@ -111108,8 +111108,102 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "abb9f284",
+      "title": "TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source": {
+        "platform": "arxiv",
+        "author": "Ahaan Dabholkar, Harshvardhan Patel, Michalis Polychronakis, Saurabh Bagchi",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "security",
+        "vlm",
+        "backdoor",
+        "weights"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "把 VLM 后门攻击重构为权重空间编程任务：让 Claude Opus 5.5 与 Mythos 5.2 agent 直接检查目标视觉语言模型的权重做定向修改全程无梯度优化无训练并协同设计一个不可感知的视觉触发器来激活后门在内容审核场景攻击成功率 93%-100%，OCR 场景 78%-100%，同时保持干净样本精度此前工作已证明 LLM 能按自然语言目标读写其他网络的权重，这篇把该能力第一次系统用于植入后门",
+      "summary_en": "Reframes VLM backdooring as a weight-space programming (WSP) task: Claude Opus 5.5 and Mythos 5.2 agents inspect a vision-language model's weights, apply targeted edits without gradient-based optimization or any training, and co-design an imperceptible visual trigger that activates the backdoor. TrojanMaxxing achieves attack success rates of 93%-100% on content moderation and 78%-100% on OCR while maintaining clean accuracy. Builds on recent work showing LLMs can read and edit other networks' weights directly from a natural-language objective; this paper is the first systematic use of that capability to plant backdoors, and it studies the agents' strategies across benchmark datasets.",
+      "one_liner": "Agents backdoor VLMs via direct weight edits, no training: 93-100% success on content moderation, 78-100% on OCR, clean accuracy intact.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/abb9f284.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "319c1a17",
+      "title": "agy acp --agent consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 (Antigravity CLI)",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source": {
+        "platform": "github",
+        "author": "mascarenhas",
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "quota",
+        "acp",
+        "developer-experience",
+        "regression"
+      ],
+      "source_type": "github",
+      "language": "zh",
+      "summary_zh": "2026-11-26 提交的 Antigravity CLI 回归：1.5.17 起 agy acp --agent 每个 token 消耗的 Gemini 周/5 小时配额恰好是 1.5.16 的 4.00 倍（同一自定义 agent模型与提示词），默认 agent 则完全不变报告用无工具最小自定义 agent 加无头 stdio ACP 客户端复现，配额读数来自 /usage --output-format json；44 条讨论标记 billing/quota 回归，2026-11-27 以 completed 关闭教训：自定义 agent/ACP 这类配置路径可能悄悄放大成本，配额遥测才是实际地面真值",
+      "summary_en": "Filed 2026-11-26 against Antigravity CLI 1.5.17: running agy acp --agent consumed exactly 4.00x Gemini weekly and 5-hour quota per token versus 1.5.16 on the same custom agent, model and prompt, while the default agent showed no change between versions. The reporter reproduced it with a minimal no-tools custom agent and a headless stdio ACP client (initialize, authenticate, session/new, session/prompt), reading quota via /usage --output-format json until two consecutive reads agreed. The issue gathered 44 comments, was labeled a regression affecting billing/quota, and was closed as completed on 2026-11-27. A reminder that agent-configuration paths (custom agents, ACP) can silently multiply token costs, and that quota telemetry is the practical ground truth for agent economics.",
+      "one_liner": "Antigravity CLI 1.5.17 regression: custom agents via ACP burn 4x Gemini quota per token vs 1.5.16; closed as fixed after 44 comments.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/319c1a17.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ba7e4e05",
+      "title": "Claude and I Found a Dwarf Planet Candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source": {
+        "platform": "blog",
+        "author": "Joshua Wolk",
+        "original_date": null
+      },
+      "category": "industry",
+      "tags": [
+        "ai-science",
+        "claude",
+        "astronomy",
+        "discovery"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "在 Rubin Observatory 2025 年数据里一条拥挤的银河带中，作者与 Claude 找到一个约 590 公里宽的矮行星候选体（太阳系已知第 50 大天体），但一周内找不到任何历史佐证转机来自分析期间刚发布的 Claude 模型 Fable 5.2：它发现轨道代码里有个 bug修复后对旧公开巡天图像测试 495 亿条候选轨道，命中一条该天体其实藏在 2013-2019 年 DECam 与 CFHT 的 13 张存档图像里，12 年轨道轨迹与每个位置吻合到 0.08 角秒以内AI 参与真实科学发现的完整现场记录：代码审查与大规模假设检验都派上了用场",
+      "summary_en": "A week-long hunt through Rubin Observatory 2025 data in a crowded Milky Way strip found traces of a ~590 km object the ~50th largest known body in the solar system that appeared in no older survey, which was suspicious. The breakthrough came from Fable 5.2, a Claude model released mid-analysis, spotting a bug in the orbit code; after the fix, 49.5 billion candidate orbits were tested against old public telescope images and one hit. The object sits in 13 archival images from 2013-2019 (Dark Energy Camera, Canada-France-Hawaii Telescope), giving a 12-year track that fits every position to within 0.08 arcseconds. A concrete field example of AI models contributing code review and large-scale hypothesis testing to real scientific discovery.",
+      "one_liner": "Claude-assisted hunt finds a ~590km dwarf planet candidate: Fable 5.2 spotted the orbit-code bug, 49.5B orbits matched 13 archival images.",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ba7e4e05.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-11-30",
-  "total_entries": 3605
+  "total_entries": 3608
 }
