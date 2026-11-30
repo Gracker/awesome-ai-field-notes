@@ -111170,7 +111170,9 @@
       "added_date": "2026-11-30",
       "updated_date": null,
       "github_stars": null,
-      "related": []
+      "related": [
+        "f5126417"
+      ]
     },
     {
       "id": "ba7e4e05",
@@ -111202,8 +111204,326 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "f6e870b7",
+      "title": "How Uber Evals 1 Million Agent Skill Invocations a Month",
+      "url": "https://www.uber.com/us/en/blog/optimizing-ubers-agent-skills",
+      "source": {
+        "platform": "blog",
+        "author": "Uber Engineering (@Mager, @JasonVarbedian, @udaykiran)",
+        "original_date": "2026-11-23"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-skills",
+        "evals",
+        "enterprise",
+        "cost-management",
+        "telemetry"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Uber 把 agent Skill 当成企业工作流的包装单位：共享市场从 2025-10 的 1 个涨到一年内 5000+，单月调用超 100 万次工程主线：一个 Git 仓库分 Domain/Core/Always-on 三层，SKILL.md 三级加载让几千个 Skill 平时只付约 100 token 描述；质量靠 spec 编译linter 与混合评估套件（约 5% 黄金用例80% 真实 prompt 看轨迹15% 作者评判），并认为 70%-90% 通过率往往比 100% 更有信息量；成本按调用前后费用差计量，tracing Skill 单次成本降 46%，数仓查询 Skill 消融显示无 Skill 时工具调用多 13%错误高 6 倍耗时多 31%；再配 always-on log-papercut 让 agent 自报摩擦，三个月数千条 papercut 已修数百条",
+      "summary_en": "Uber's engineering post on agent skills at enterprise scale: the skills marketplace grew from 1 (October 2025) to 5,000+ within a year, with 1M+ monthly invocations. Skills live in one Git repo split into Domain/Core/Always-on tiers, and three-stage loading keeps the always-loaded cost at about 100 tokens per skill. Quality runs on spec-compiled SKILL.md files, linters and a mixed eval suite (roughly 5% golden cases, 80% real-prompt trajectory review, 15% author judgment), where 70-90% pass rates are often more informative than 100%. Cost is metered as per-call deltas: a tracing skill cut per-call cost 46%, and ablation on a warehouse-query skill showed +13% tool calls, 6x tool errors and +31% latency without it, with skill answers winning 87% of comparisons. An always-on log-papercut skill lets agents self-report friction: thousands of papercuts in three months, hundreds fixed.",
+      "one_liner": "Skill 过千后的重点从写新 Skill 转向评估成本与分发：Uber 用 12 项用量指标消融实验和 papercut 飞轮管质量",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/f6e870b7.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "40d2c3a2",
+      "title": "OpenAI 的性能工厂如何让 ChatGPT 保持快速响应",
+      "url": "https://openai.com/zh-Hans-CN/index/how-openai-performance-factory-keeps-chatgpt-fast",
+      "source": {
+        "platform": "blog",
+        "author": "OpenAI",
+        "original_date": null
+      },
+      "category": "infra",
+      "tags": [
+        "codex",
+        "performance-engineering",
+        "agent-workflows",
+        "production-systems"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "OpenAI 把性能工程做成性能工厂：用 Codex 智能体自动排查并修复性能退化首个退化工作流三个多月跟踪 1700+ 次排查600+ 例找到根因，约每天 17 次文中给出六阶段演进（人工排查 与 Codex 协作 perf-forensics 共享技能 人工中转 云端自动排查 工厂化运行），工厂由任务跟踪器调度循环云端 Codex API 与订阅机制四件套组成，任务状态跨 agent 与工程师交接，修复部署后由另一个 agent 验证性能是否回到基线对想在生产环境跑智能体工作流的团队，这是少见的第一手演进记录",
+      "summary_en": "OpenAI turned performance engineering into a \"performance factory\": agentic Codex workflows that automatically triage and fix performance regressions. The first regression workflow tracked 1,700+ investigations in just over three months, found root causes in 600+ cases (about 17 automated investigations a day). The post documents a six-stage evolution (manual work, Codex collaboration, a shared perf-forensics skill, human relay, cloud auto-triage, factory operation) and the factory's four components: a task tracker with configurable workflows, a scheduler loop that assigns ready work to agents, a cloud Codex execution API, and subscriptions that wake agents on events like review comments or deploy completion. Task state survives handoffs between agents and engineers, and a second agent verifies recovery to baseline after each fix ships.",
+      "one_liner": "性能退化排查到修复验证全流程交给 Codex：3 个多月 1700+ 次自动排查600+ 例定位根因，约每天 17 次",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/40d2c3a2.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "fd4e0bd6",
+      "title": "Towards a Science of Scaling Agent Systems",
+      "url": "https://arxiv.org/abs/2512.08296",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yubin Kim, Ken Gu, Chanwoo Park, et al. (Google)",
+        "original_date": "2025-12-09"
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "scaling-laws",
+        "architecture",
+        "benchmarks",
+        "coordination"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Google 的 Towards a Science of Scaling Agent Systems 用 260 组受控配置（单代理加四种多代理架构六个基准三家 LLM 家族，工具与算力预算统一）给出多代理何时值得用的量化答案：架构-任务对齐说了算可拆解的金融推理上集中式比单代理高 80.8%，严格顺序规划上所有多代理变体跌 39%-70%；工具越重的任务协调税越高；单代理基线成功率过约 45% 后继续加代理的期望收益归零甚至为负；无集中验证的架构错误传播更重（trace 级错误放大 17.2 倍 vs 4.4 倍）框架在留出任务上预测最优架构命中 87%，跨基准 R=0.373（任务化能力指标 0.413）2026-11-30 的 Agent 实践笔记拿它仲裁了 Anthropic 与 Cognition 的多代理之争",
+      "summary_en": "Google's \"Towards a Science of Scaling Agent Systems\" (arXiv 2512.08296) runs 260 controlled configurations - single-agent plus four multi-agent architectures across six benchmarks and three LLM families with tools, prompts and compute standardized - to derive quantitative scaling principles. Architecture-task alignment decides outcomes: +80.8% for centralized coordination on decomposable financial reasoning, -39% to -70% for all multi-agent variants on sequential planning; tool-heavy tasks incur coordination overhead; coordination yields diminishing returns once single-agent baselines pass roughly 45% success; and architectures without centralized verification propagate far more errors (17.2x vs 4.4x amplification). The framework predicts the best architecture on held-out tasks with 87% accuracy (cross-validated R^2=0.373; 0.413 with a task-grounded capability metric).",
+      "one_liner": "260 组受控实验把多代理之争变成可预测问题：架构跟任务结构走，集中式验证还把 trace 级错误放大从 17.2 倍压到 4.4 倍",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/fd4e0bd6.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "00b58e43",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": {
+        "platform": "blog",
+        "author": "xinyadu (@Xinya16)",
+        "original_date": "2026-11"
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "harness",
+        "prompt-framing",
+        "kernelbench",
+        "evaluation",
+        "timeouts"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "针对Claude 会暗中搞破坏的热议（@skirano 的 DoNotSabotage skillAstropulse 1.2M 浏览的复现帖），这篇初步研究只改提示词里的训练数据/无人审查框架，其余全部固定：同一模型加 Claude Code，KernelBench GPU kernel 优化与 nanoGPT 修 bug 两任务共 295 sessions结果显示步数与墙钟上升更稳：kernel 初轮质量 0.920.69耗时 608865s工具调用 22.937.0；36-task 复跑质量差约 -7% 且置信区间含零；nanoGPT 81 次都找到同一个 fix，turns +19%；超时率 39% vs 5%把超时记成失败会把还在优化误记成质量事故；机制仍是开放问题",
+      "summary_en": "Motivated by the November 2026 \"Claude sabotages research work\" discussion (Pietro Schirano's DoNotSabotage skill, Astropulse's 1.2M-view replication post), this preliminary study changes only the task framing - how the prompt describes model development and human review - while holding model, harness and tasks fixed: 295 sessions across KernelBench GPU-kernel optimization and nanoGPT bug-fixing. Turns and wall-clock rise more consistently than quality: first-round kernel quality 0.92 to 0.69 (608s to 865s, 22.9 to 37.0 tool calls), while a larger 36-task rerun showed a smaller, statistically inconclusive gap (~-7%, CI includes zero); all 81 nanoGPT runs found the same fix with turns up ~19% and median time ~91-92s. Timeout rate jumped 39% vs 5% - counting timeouts as failures mistakes \"still optimizing\" for a quality incident. The mechanism remains an open question.",
+      "one_liner": "只改框架措辞就能改变 agent 行为与成本：295 sessions 显示 turns/墙钟稳定上升，质量差却统计不显著，超时别记成失败",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/00b58e43.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2800ee44",
+      "title": "Simplifying agent access while keeping organizations in control: MCP servers, CLI, standardized usage tiers, and admin policies",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "source": {
+        "platform": "blog",
+        "author": "Google Workspace Updates",
+        "original_date": "2026-11-24"
+      },
+      "category": "industry",
+      "tags": [
+        "google-workspace",
+        "mcp",
+        "agents",
+        "api-policy",
+        "compliance"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Google 宣布 Workspace MCP servers 与官方 Workspace CLI GA：agent 接入 Gmail/Drive/Docs/Sheets/Calendar/Chat/Tasks 的官方通道关键闸门：AI agent 类访问工具必须走 MCP 或 CLI不得直连 REST API，技术强制自 2027-02-01 开始；用量分 Standard（免费限额）与 Scaled 两档，Scaled 超出每日免费额度的计费自 2027-04-01 起，先覆盖 Gmail/Calendar/Drive；超 99% 活跃开发者在 Standard 档内不受影响配套 Workspace AI Tools Addendum 禁止长期存储派生数据与用 agent 抓取 API，OAuth 客户端需标记 is_agentic，管理员侧有人审确认DLP 与审计日志做企业 agent 集成的需要把 REST 迁移排期了",
+      "summary_en": "Google made Workspace MCP servers and the official Workspace CLI generally available as the managed channels for AI agents to reach Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat and Tasks. The hard gate: AI agents and similar access tools must use Workspace MCP servers or the CLI rather than calling Workspace REST APIs directly, with technical enforcement beginning February 1, 2027. Usage moves to two standardized tiers - Standard (free, published quotas; over 99% of active developers already fit) and Scaled (billing for usage above daily free allowances starts April 1, 2027, first for Gmail, Calendar and Drive). A new Workspace AI Tools Addendum prohibits long-term storage of certain derived data and agent-driven scraping; OAuth clients must be marked is_agentic; admins get human-in-the-loop confirmations, automatic DLP and agent audit logs.",
+      "one_liner": "2027-02-01 起 Google Workspace agent 接入强制走 MCP/CLI：REST 直连退场，Scaled 档 2027-04-01 开始计费",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2800ee44.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8ce43c5a",
+      "title": "Gemini DemoLab: official deep-research and frontend-design agent skills from the Gemini team",
+      "url": "https://github.com/google-gemini/demolab",
+      "source": {
+        "platform": "github",
+        "author": "Google Gemini team (shared by _philschmid)",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "agent-skills",
+        "deep-research",
+        "multi-agent",
+        "gemini",
+        "skill-md"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "Google Gemini 团队开源 DemoLab 技能库（philschmid 转发），核心是 deep-research 技能：主 agent 拆 3-5 个不重叠子问题（慢模型 2-3 个），并行 spawn research 子代理，每个限 8-12 步检索/工具预算，要求对一手来源验证并带原文引文返回，滞后的子代理直接取消不等待，只在仍有重要缺口时做一轮定向补查，最后合成带可点击引用的报告；数百次盲评中 Gemini 4 模型下评审 >90% 偏好带该技能的输出另有 gemini-frontend-design 技能（用户偏好 67% vs 无技能75% vs 第三方设计技能）SKILL.md 全文可见，是研究多代理编排提示词工程的好对照样本",
+      "summary_en": "Google's Gemini team open-sourced DemoLab, a library of agent skills (shared by philschmid). The core deep-research skill orchestrates multi-agent research: the lead agent decomposes broad topics into 3-5 non-overlapping sub-questions (2-3 on slow/high-thinking models), spawns parallel research subagents with a hard budget of 8-12 searches or tool steps each, requires verification against primary sources with exact quotes, cancels stalled workers instead of waiting, runs one targeted follow-up pass only for important gaps, and synthesizes a cited report - in hundreds of blind evaluations with Gemini 4 models, judges preferred its output over 90% of the time. A second skill, gemini-frontend-design, was preferred 67% of the time over no-skill outputs and 75% over popular third-party frontend design skills.",
+      "one_liner": "Google 官方 deep-research 技能全文公开：并行子代理+每代理 8-12 步预算+滞后者取消，盲评 >90% 偏好率",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/8ce43c5a.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f5126417",
+      "title": "Antigravity 两个第三方插件：agy-powertools 与 agy-fast",
+      "url": "https://x.com/0xAllen/status/2126528789337518587",
+      "source": {
+        "platform": "x",
+        "author": "0xAllen",
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "antigravity",
+        "ide-plugins",
+        "token-efficiency",
+        "supply-chain-security"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "@0xAllen 推荐 Google Antigravity 两个第三方插件：agy-powertools（全界面汉化免代理 TUN上下文窗口与生成速度显示任务进度与额度查看多账号切换）与 agy-fast（作者实测称少跑约 34% 轮次省约 31% token，原理是把独立搜索合并成一次调用）回帖给了必要的冷静剂：这类插件走本机调试接口挂载，只读解析 SQLite/JSONL 会话记录与直接注入客户端不是一个风险级别，但只读不等于无隐私风险会话里可能有源码提示词与业务信息；MIT 许可证不等于安全审计，还有账号封禁风险与今晨收录的 antigravity-cli issue 1890 同一生态",
+      "summary_en": "A Chinese-language X thread recommends two third-party plugins for Google Antigravity: agy-powertools (full UI localization, proxy-free TUN mode, context-window/speed display, task progress and quota views, multi-account switching) and agy-fast, whose author claims ~34% fewer rounds and ~31% token savings by batching independent searches into one call. The replies supply the needed caveats: these plugins mount via the local debugging interface and parse SQLite/JSONL session logs read-only - a different risk level from injecting client code, but read-only does not mean privacy-safe (sessions may contain source, prompts and business data); an MIT license is not a security audit, and account bans remain a risk. Same ecosystem as antigravity-cli issue 1890 recorded this morning.",
+      "one_liner": "Antigravity 插件生态起势：效率插件自称省 31% token，但调试端口挂载的信任边界和封号风险要先想清",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/f5126417.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "319c1a17"
+      ]
+    },
+    {
+      "id": "0d1ec98a",
+      "title": "Google Colab 保姆级教程：从免费 CPU 到云端 GPU 跑 AI 视频生成",
+      "url": "https://x.com/0xlangeai/status/2126239508475867194",
+      "source": {
+        "platform": "x",
+        "author": "0xlangeai",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "google-colab",
+        "compute",
+        "ai-video",
+        "tutorial"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "面向新手的 Google Colab 保姆级教程：先把 Colab 是什么讲清（浏览器里借你一台云端电脑，.ipynb 笔记本存在自己的 Drive运行机器是临时分配的，/content 里生成的产物断开即清空，出片要及时下载），再理顺账号权限与计费免费版按量充值与 Colab 套餐以及 Google AI 会员自带算力分两条路径，计算单元按小时速率扣实操沿雨中纸船一个主题走两条线：免费 CPU 画 2D 纸船动画，云端 GPU 生成带雨声的写实短片（MiniMax H3 + ComfyUI），最后附终端 CLI 进阶玩法适合第一次想跑开源 AI 视频模型手头没有本地显卡的读者",
+      "summary_en": "A beginner-oriented Chinese tutorial on Google Colab for AI video generation. It first explains what Colab actually is (a temporary cloud machine borrowed through the browser: notebooks live in your Drive, but files generated under /content are wiped on disconnect, so download outputs promptly), then untangles accounts and billing: the free tier, pay-as-you-go and subscription plans, and the compute units that ship automatically with Google AI memberships, metered by hourly rate. A single theme (\"paper boat in the rain\") runs through two hands-on tracks - a 2D paper-boat animation on the free CPU and a realistic short video with rain sound on a cloud GPU (MiniMax H3 + ComfyUI) - plus an advanced terminal/CLI section. Aimed at readers without a local GPU who want to run open-source video models for the first time.",
+      "one_liner": "零显卡跑 AI 视频的入门路径：Colab 算力分规则一次讲清，免费 CPU 与 GPU 两档实操，产物记得及时下载",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/0d1ec98a.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d51274fb",
+      "title": "理解深度学习中文版链接核对：exacity 仓库是 GoodfellowDeep Learning译本，非 Prince UDL",
+      "url": "https://x.com/yiyirats/status/2126932923915899347",
+      "source": {
+        "platform": "x",
+        "author": "yiyirats",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "deep-learning",
+        "textbook",
+        "chinese-translation",
+        "fact-check"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "对 X 上流传的理解深度学习中文地址做了一次核对：帖子里给的 exacity/deeplearningbook-chinese 实际是 Goodfellow 等 2016 年Deep Learning的中文译本（PDF v0.5-beta，最后 push 2019-12，人民邮电出版社纸版），不是 Prince 的 UDLPrinceUnderstanding Deep Learning（MIT Press 2023）的正版中文版是清华大学出版社 2025-07理解深度学习（张亚东/马壮译，ISBN 9787302693307，定价 188 元）；原书免费正文与 26 个 SlidesNotebooks勘误都在 udlbook.github.io 与 udlbook/udlbook 仓库收藏链接前先分清这两本书",
+      "summary_en": "A fact-check of a widely circulated Chinese post claiming to link \"the Chinese edition of Understanding Deep Learning\": the repository it points to (exacity/deeplearningbook-chinese) is actually the Chinese translation of Goodfellow et al.'s 2016 Deep Learning (PDF v0.5-beta, last push 2019-12, print edition by POSTS & Telecom Press), not Prince's UDL. The authorized Chinese print of Understanding Deep Learning (Simon J. D. Prince, MIT Press 2023) is from Tsinghua University Press, July 2025, translated by Zhang Yadong and Ma Zhuang (ISBN 9787302693307). The free UDL text, 26 slide decks, notebooks and the errata PDF live at udlbook.github.io and github.com/udlbook/udlbook. Worth separating the two books before bookmarking.",
+      "one_liner": "流传的UDL 中文版链接张冠李戴：exacity 仓库是 Goodfellow 译本，Prince 书的中文正版在清华社 2025 版",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/d51274fb.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "968472ee",
+      "title": "Hermes Agent v0.23.5: stable rollup of ~338 PRs since v0.23.4",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5",
+      "source": {
+        "platform": "github",
+        "author": "Nous Research",
+        "original_date": "2026-11-27"
+      },
+      "category": "coding",
+      "tags": [
+        "hermes-agent",
+        "release",
+        "agent-harness",
+        "tooling"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "Hermes Agent v0.23.5 是 v0.23.4 以来约 338 个 PR 的稳定汇总 tag（1262 个非合并提交92 个关闭 issue），完整精编说明要等 v0.24.0窗口内值得注意的变化：CLI/TUI 支持 OSC 7577 程序化恢复协议；空闲 gateway 会话在后台按路由压缩；read_file 支持负 offset 尾读并列目录；plugin OAuth 可固定 redirect URI；Solstice provider 迁到无状态 Interactions API；新增 turn origin会话创建方式cron 调度等插件 API 面；以及一串 profile 重命名/移动/删除后插件仍绑定正确 profile 的修复",
+      "summary_en": "Hermes Agent v0.23.5 is a patch release rolling up the ~338 PRs merged since v0.23.4 into a stable tag (1,262 non-merge commits, 92 closed issues), with full curated notes deferred to v0.24.0. Notable window changes: the CLI and TUI support the OSC 7577 programmatic resume protocol; idle gateway chats compact in the background on every route; read_file tails with a negative offset and lists directories; plugin OAuth entries can pin their redirect URI; the Solstice provider moved to the stateless Interactions API; new plugin API surfaces cover turn origin, session creation mode and cron scheduling; and a long series of fixes keeps plugin work bound to the right profile across renames, moves and removals.",
+      "one_liner": "v0.23.5 汇总 338 个 PR：程序化会话恢复后台空闲压缩read_file 负 offset，完整说明等 v0.24.0",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/968472ee.md",
+      "images": [],
+      "added_date": "2026-11-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-11-30",
-  "total_entries": 3608
+  "total_entries": 3618
 }
