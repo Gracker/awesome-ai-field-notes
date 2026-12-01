@@ -1,15 +1,15 @@
 {
   "total_entries": 3636,
-  "active_entries": 2860,
+  "active_entries": 2859,
   "active_entries_raw": 2938,
   "archived_entries": 659,
   "score_pending_entries": 39,
   "this_week_added": 158,
-  "entries_with_content": 2735,
+  "entries_with_content": 2734,
   "content_files_total": 3711,
   "channel_distribution": {
     "agents": 806,
-    "models": 617,
+    "models": 616,
     "coding": 457,
     "business": 323,
     "infra": 256,
@@ -35,7 +35,7 @@
     "newsletter": 16,
     "dataset": 1
   },
-  "last_updated": "2026-12-01 23:39",
+  "last_updated": "2026-12-02 03:15",
   "generator": "openclaw/scripts/generate-modern-site.py",
   "output_dir": "dist"
 }

@@ -31195,7 +31195,7 @@
     {
       "id": "antautomd",
       "title": "Claude Code Auto Mode：用分类器替代人工审批的安全跳过权限方案",
-      "url": "https://www.anthropic.com",
+      "url": "https://claude.com/blog/auto-mode-default-in-claude-code",
       "source": {
         "platform": "anthropic",
         "author": null,
@@ -31214,10 +31214,11 @@
       "local_path": "content/antautomd.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-17",
+      "updated_date": "2026-12-02",
       "github_stars": null,
       "related": [
-        "02d392ab"
+        "02d392ab",
+        "15e161b5"
       ]
     },
     {
@@ -32721,7 +32722,7 @@
     {
       "id": "cvqqsf6n",
       "title": "ChatGPT 问世两年，我在 AI 的辅助下成为了一名 iOS 业余开发者",
-      "url": "https://huhuhang.com",
+      "url": "https://sspai.com/post/91860",
       "source": {
         "platform": "blog",
         "author": null,
@@ -32740,7 +32741,7 @@
       "local_path": "content/cvqqsf6n.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-10-07",
+      "updated_date": "2026-12-02",
       "github_stars": null,
       "related": []
     },
@@ -35550,7 +35551,7 @@
     {
       "id": "jyt3fx2b",
       "title": "o1发布后，信息量最大的圆桌对话：杨植麟姜大昕朱军探讨大模型技术路径",
-      "url": "https://53ai.com",
+      "url": "https://hub.baai.ac.cn/view/39915",
       "source": {
         "platform": "blog",
         "author": null,
@@ -35569,7 +35570,7 @@
       "local_path": "content/jyT3Fx2b.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-17",
+      "updated_date": "2026-12-02",
       "github_stars": null,
       "related": [
         "6cea1b91"
@@ -53512,7 +53513,8 @@
         "907c7a4b",
         "4a884a6a",
         "d7596052",
-        "b47c3bae"
+        "b47c3bae",
+        "antautomd"
       ]
     },
     {
@@ -94932,7 +94934,7 @@
     {
       "id": "394d8279",
       "title": "Tencent Hunyuan releases Hy4, entering the top rank of open-source models",
-      "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models",
+      "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
       "source": {
         "platform": "blog",
         "author": "Tencent Hunyuan",
@@ -94957,7 +94959,7 @@
       "local_path": "content/394d8279.md",
       "images": [],
       "added_date": "2026-11-06",
-      "updated_date": null,
+      "updated_date": "2026-12-02",
       "github_stars": null,
       "related": []
     },
@@ -112096,6 +112098,6 @@
       "related": []
     }
   ],
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "total_entries": 3636
 }
