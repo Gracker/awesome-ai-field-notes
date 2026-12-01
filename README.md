@@ -19,9 +19,9 @@
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 612 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 800 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 454 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| 模型与实验室 | 614 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 803 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| AI 编程 | 455 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 255 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 320 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 157 | 论文、课程、提示工程、长文、方法论。 |
@@ -29,15 +29,15 @@
 
 ## 当前数据
 
-- 原始条目: 3618
-- 公开展示卡片: 2842
-- 有全文内容: 2717
-- 最近 7 天信号: 142
+- 原始条目: 3624
+- 公开展示卡片: 2848
+- 有全文内容: 2723
+- 最近 7 天信号: 148
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `openai`, `claude-code`, `coding-agents`, `agents`, `anthropic`, `multi-agent`, `agent-security`, `security`, `agent-memory`, `mcp`, `kv-cache`, `codex`, `agent-harness`, `prompt-injection`, `agent-safety`
+`arxiv`, `benchmark`, `evaluation`, `openai`, `claude-code`, `coding-agents`, `agents`, `anthropic`, `multi-agent`, `agent-security`, `security`, `agent-memory`, `mcp`, `kv-cache`, `codex`, `agent-safety`, `agent-harness`, `prompt-injection`
 
 ## 自动化约定
 
