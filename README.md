@@ -7,37 +7,37 @@
 - [agy acp --agent consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16 (Antigravity CLI)](https://github.com/google-antigravity/antigravity-cli/issues/1890) ⭐4 · 2026-11-30 — Antigravity CLI 1.5.17 regression: custom agents via ACP burn 4x Gemini quota per token vs 1.5.16; closed as fixed after 44 comments.
 - [TrojanMaxxing: One-shotting VLM Backdoors with Weight-Space Programming](https://arxiv.org/abs/2611.27425) ⭐4 · 2026-11-30 — Agents backdoor VLMs via direct weight edits, no training: 93-100% success on content moderation, 78-100% on OCR, clean accuracy intact.
 - [Gemini DemoLab: official deep-research and frontend-design agent skills from the Gemini team](https://github.com/google-gemini/demolab) ⭐4 · 2026-11-30 — Google 官方 deep-research 技能全文公开：并行子代理+每代理 8-12 步预算+滞后者取消，盲评 >90% 偏好率
+- [Claude Code v2.1.333: local /code-review follows root REVIEW.md on the default branch](https://github.com/anthropics/claude-code/releases/tag/v2.1.333) ⭐4 · 2026-11-30 — Claude Code 2.1.333 makes local /code-review follow root REVIEW.md; workflow single-agent stop lands too
+- [We Must Pace the Frontier, Part 2: Dario Amodei's five principles for frontier AI legislation](https://darioamodei.com/post/we-must-pace-the-frontier-part-2) ⭐4 · 2026-11-30 — Dario Part 2: five legislative principles; Anthropic delays next-model pretraining six weeks to January
 - [OpenAI 的性能工厂如何让 ChatGPT 保持快速响应](https://openai.com/zh-Hans-CN/index/how-openai-performance-factory-keeps-chatgpt-fast) ⭐4 · 2026-11-30 — 性能退化排查到修复验证全流程交给 Codex：3 个多月 1700+ 次自动排查600+ 例定位根因，约每天 17 次
+- [Introducing Olmicro: Ai2's five fully open base models (275M-2.7B) built in the open](https://allenai.org/blog/olmicro) ⭐4 · 2026-11-30 — Olmicro: Ai2's five fully open 275M-2.7B base models, a Pythia-style suite rebuilt for the modern era
+- [Cursor is now Grok Build: SpaceXSI unifies coding products under the Grok brand](https://grok.com/news/cursor-is-now-grok-build) ⭐4 · 2026-11-30 — Cursor becomes Grok Build: SpaceXSI folds coding products into the Grok brand after the August acquisition
 - [Claude and I Found a Dwarf Planet Candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) ⭐4 · 2026-11-30 — Claude-assisted hunt finds a ~590km dwarf planet candidate: Fable 5.2 spotted the orbit-code bug, 49.5B orbits matched 13 archival images.
-- [理解深度学习中文版链接核对：exacity 仓库是 GoodfellowDeep Learning译本，非 Prince UDL](https://x.com/yiyirats/status/2126932923915899347) ⭐3 · 2026-11-30 — 流传的UDL 中文版链接张冠李戴：exacity 仓库是 Goodfellow 译本，Prince 书的中文正版在清华社 2025 版
-- [Google Colab 保姆级教程：从免费 CPU 到云端 GPU 跑 AI 视频生成](https://x.com/0xlangeai/status/2126239508475867194) ⭐3 · 2026-11-30 — 零显卡跑 AI 视频的入门路径：Colab 算力分规则一次讲清，免费 CPU 与 GPU 两档实操，产物记得及时下载
-- [Antigravity 两个第三方插件：agy-powertools 与 agy-fast](https://x.com/0xAllen/status/2126528789337518587) ⭐3 · 2026-11-30 — Antigravity 插件生态起势：效率插件自称省 31% token，但调试端口挂载的信任边界和封号风险要先想清
-- [每日 Agent 实践 2026-11-29：cron 三个月 9806 次运行，失败大头在管道不在模型](https://godofgpt.com/entry/a60d1eac/) ⭐4 · 2026-11-29 — 三个月 9806 次 cron 运行的账本：可靠性大头在管道（限流 56%上下文耗尽兜底放大），先让失败可见再谈模型
-- [Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized](https://minimaxir.com/2026/11/opus-fable) ⭐4 · 2026-11-28 — Woolf re-runs his agentic Rust optimization pipeline on Opus 5.5 and Fable 5.2 - overoptimized code gets faster, plus desktop-app notes.
+- [CIRG Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1) ⭐4 · 2026-11-30 — CIRG assesses Anthropic's quasi-polynomial quantum attack claim on module lattices; classical side unchanged
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 614 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 803 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 455 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
-| 基础设施 | 255 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
-| 产品与商业 | 320 | AI 产品、大厂战略、融资、监管、市场结构。 |
+| 模型与实验室 | 617 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 806 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| AI 编程 | 457 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| 基础设施 | 256 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
+| 产品与商业 | 323 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 157 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 244 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 3624
-- 公开展示卡片: 2848
-- 有全文内容: 2723
-- 最近 7 天信号: 148
+- 原始条目: 3636
+- 公开展示卡片: 2860
+- 有全文内容: 2735
+- 最近 7 天信号: 158
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `openai`, `claude-code`, `coding-agents`, `agents`, `anthropic`, `multi-agent`, `agent-security`, `security`, `agent-memory`, `mcp`, `kv-cache`, `codex`, `agent-safety`, `agent-harness`, `prompt-injection`
+`arxiv`, `benchmark`, `evaluation`, `openai`, `claude-code`, `coding-agents`, `anthropic`, `agents`, `multi-agent`, `agent-security`, `security`, `agent-memory`, `mcp`, `kv-cache`, `codex`, `agent-safety`, `agent-harness`, `prompt-injection`
 
 ## 自动化约定
 

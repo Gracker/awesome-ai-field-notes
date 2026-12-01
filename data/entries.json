@@ -111710,8 +111710,392 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "e357eaaa",
+      "title": "We Must Pace the Frontier, Part 2: Dario Amodei's five principles for frontier AI legislation",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": {
+        "platform": "blog",
+        "author": "Dario Amodei",
+        "original_date": "2026-11-30"
+      },
+      "category": "industry",
+      "tags": [
+        "policy",
+        "safety",
+        "rsi",
+        "anthropic",
+        "frontier-regulation"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Dario Amodei 11月30日发表We Must Pace the Frontier, Part 2，提出前沿AI立法五原则：风险评估要求测试与审计嵌入式独立评估员限制递归自我改进的速度上限给前沿进展踩刹车的机制（他倾向按能力阈值拦住训练或部署）同时公布Anthropic自愿动作：下一代模型pretrain从11月推迟至少6周到1月，若安全与安保进度不满意会继续延长；100多人从RLpretrain与推理调岗到安全安保；训练完成后14天内不用前沿模型做能力研究他明确称全面暂停不可行也不可取，但自监管不能作为完整答案，普适合规只能靠立法",
+      "summary_en": "Dario Amodei's November 30, 2026 essay outlines five principles for frontier AI legislation: risk assessment requirements, testing and auditing, embedded independent evaluators, speed limits preventing full recursive self-improvement, and mechanisms to pace frontier capability advances, favoring a bar on training or deploying models beyond capability thresholds without matching safety gains. Anthropic's voluntary steps: pretraining of its next model delayed at least six weeks from November into January 2027, extendable if safety progress disappoints; 100+ staff moved from RL, pretraining and inference to safety and security; a 14-day stand-down on frontier-model capability research after training completes. Amodei argues a full pause is neither feasible nor desirable, but self-regulation cannot be the complete answer; universal compliance requires law.",
+      "one_liner": "Dario Part 2: five legislative principles; Anthropic delays next-model pretraining six weeks to January",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e357eaaa.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0e3bf56e",
+      "title": "CIRG Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1",
+      "source": {
+        "platform": "blog",
+        "author": "Cryptography Incident Review Group (CIRG)",
+        "original_date": "2026-11-30"
+      },
+      "category": "industry",
+      "tags": [
+        "cryptography",
+        "pqc",
+        "ai-for-math",
+        "security",
+        "anthropic"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "CIRG（密码学事件审查组，21人，成员含BonehGreenKalaiPeikertVaikuntanathan等）11月30日发布对Anthropic格密码发现的初步评估Anthropic于11月16日私下分享结果：最重磅声称是攻击某些module-lattice问题（含部分Ring-/Module-LWE版本）的量子拟多项式时间算法这类结构化格正是NIST后量子标准的基础；经典（非量子）算法侧Anthropic自报无改进结论落在：理论结果对现实系统影响有限，仍需量子计算机才可能落地，ML-KEM等现役部署短期无虞；正式论文与完整评估尚未发布，处于预告加独立复核阶段",
+      "summary_en": "The Cryptography Incident Review Group (CIRG), a 21-member group including Boneh, Green, Kalai, Peikert and Vaikuntanathan, published an initial assessment of Anthropic's lattice-cryptography findings on November 30, 2026. Anthropic privately shared the results on November 16: the most prominent claim is a quantum, quasi-polynomial-time algorithm for attacking certain module-lattice problems, including some versions of Ring- and Module-LWE structured lattices that underpin NIST post-quantum standards; Anthropic reported no improvement on classical (non-quantum) attacks. The assessment frames practical impact as limited until large quantum computers exist: current ML-KEM-class deployments are not immediately at risk, and the formal paper plus the full evaluation are still pending.",
+      "one_liner": "CIRG assesses Anthropic's quasi-polynomial quantum attack claim on module lattices; classical side unchanged",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/0e3bf56e.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c13aec13",
+      "title": "Claude Code v2.1.333: local /code-review follows root REVIEW.md on the default branch",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "source": {
+        "platform": "github",
+        "author": "anthropics",
+        "original_date": "2026-11-30"
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "code-review",
+        "review-md",
+        "workflow",
+        "release"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "Claude Code 2.1.333（11月30日发布）给本地/code-review接入REVIEW.md：本地审查现在读取仓库默认分支根目录的REVIEW.md，审查口径从个人约定升级为仓库约定同版还允许停掉workflow中单个运行中的agent而其余继续，Gateway的429错误新增spend_limit_reached错误码，另有PowerShell解析器重叠开关插件Runs列表与Built-in插件页等注意文档滞后：code.claude.com的code-review-local页面在12月1日仍写本地不读REVIEW.md，以changelog为准分工建议：CLAUDE.md管全局工程约定，REVIEW.md管审查专用规则（严重级别nit上限跳过路径仓专用检查）",
+      "summary_en": "Claude Code 2.1.333 (published November 30, 2026) adds REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on the repository's default branch, promoting review conventions from personal habit to repo-level contract. The same release lets Claude stop one running agent of a workflow while the others continue, adds error.details.error_code: spend_limit_reached to Gateway 429 responses, plus a PowerShell parser-overlap opt-out, a Runs list for claude plugin validate, and a Built-in tab in /plugin. Caveat: docs lag code.claude.com's code-review-local page still said local reviews don't read REVIEW.md as of December 1; trust the changelog. Division of labor: CLAUDE.md for global conventions, REVIEW.md for review-specific rules (severity definitions, nit caps, skip paths, repo-specific checks).",
+      "one_liner": "Claude Code 2.1.333 makes local /code-review follow root REVIEW.md; workflow single-agent stop lands too",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c13aec13.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c41f582b",
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "url": "https://arxiv.org/abs/2611.37375",
+      "source": {
+        "platform": "arxiv",
+        "author": "LightDecision-1 Team, Junhao Shen, Mingqi Gao, Zishan Xu, Enjun Du, Zirong Chen, et al.",
+        "original_date": "2026-11-27"
+      },
+      "category": "models",
+      "tags": [
+        "multimodal",
+        "decision-making",
+        "system-1",
+        "visual-agents",
+        "open-vocabulary"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LightDecision-1是4B与27B的开词表概率多模态System-1决策模型家族，面向视觉agent的逐步快速决策论文指出现有System-1决策模型三个毛病：复用词表token会破坏视觉语义表征难以建模选项间交互且有顺序敏感大选项集下扩展性差LightDecision-1改为一次前向比较可变动作集并给出稳定概率11月27日提交（cs.LG/cs.CL/cs.CV），HuggingFace每日论文榜当前第一名（46赞）",
+      "summary_en": "LightDecision-1 is a family of 4B and 27B open-vocabulary probabilistic multimodal System-1 decision models for fast, scene-grounded visual-agent decisions. The paper argues existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets; LightDecision-1 instead compares variable action sets in a single forward pass with stable probabilities. Submitted November 27, 2026 (cs.LG/cs.CL/cs.CV); currently the top paper on the Hugging Face daily papers ranking with 46 upvotes.",
+      "one_liner": "LightDecision-1: 4B/27B open-vocab System-1 decision models top the HF daily papers chart",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c41f582b.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "fa1af371",
+      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "url": "https://arxiv.org/abs/2611.34646",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zeqi Zhou, Minghao Liu, Jiarui Liu, Qingcheng Zeng, Rui Yang, Tianyu Liu, et al.",
+        "original_date": "2026-11-25"
+      },
+      "category": "agents",
+      "tags": [
+        "benchmark",
+        "research-agents",
+        "evaluation",
+        "science",
+        "open-ended"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "REE（Research Entrance Exam）是面向科研agent的入学考式基准：不给封闭式考题，而是开放式研究问题，衡量agent相对既有科学方法的改进幅度，而不是答题准确率动机是自治科研agent的核心能力是通过重复实验改进解法，评估必须针对这种能力设计；评分对象因此从答对多少题换成能否产出超过既有方法的改进cs.AI，11月25日提交，HuggingFace日榜31赞",
+      "summary_en": "REE (Research Entrance Exam) is a benchmark for autonomous research agents that poses open-ended research problems and measures improvements over established scientific methods rather than answer accuracy. The motivation: the defining ability of research agents is improving a solution through repeated experiments, and evaluation must target that ability directly. Submitted November 25, 2026 (cs.AI); 31 upvotes on the Hugging Face daily papers chart.",
+      "one_liner": "REE grades research agents on improvements over existing scientific methods, not answer accuracy",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/fa1af371.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "68026ece",
+      "title": "More Informed Teachers, Less Reliable Supervision: Privileged On-Policy Distillation for RAG",
+      "url": "https://arxiv.org/abs/2611.36826",
+      "source": {
+        "platform": "arxiv",
+        "author": "Shaoping Huang, Chenhui Hu, Zhuoran Jin, Jiachun Li, Chenhao Yuan, Tianyi Men, et al.",
+        "original_date": "2026-11-27"
+      },
+      "category": "models",
+      "tags": [
+        "distillation",
+        "on-policy",
+        "rag",
+        "training",
+        "empirical-study"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "On-policy distillation用教师给学生自生成响应打分来训练学生；privileged OPD进一步把金标答案或支撑证据喂给教师，直觉上信息越多监督越好这篇实证分析发现反直觉结果：OPD更新的是学生自己采样的token而非教师的答案，因此更有信息的教师并不带来更可靠的监督，对RAG蒸馏等实务有直接警示cs.CL，11月27日提交，HuggingFace日榜32赞",
+      "summary_en": "On-policy distillation (OPD) trains a student by having a teacher score the student's own generated responses; privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. This empirical analysis uncovers a counter-intuitive result: because OPD updates the student's sampled tokens rather than the teacher's answer, more-informed teachers do not translate into more reliable supervision a direct warning for RAG distillation practice. Submitted November 27, 2026 (cs.CL); 32 upvotes on the Hugging Face daily papers chart.",
+      "one_liner": "Privileged OPD finding: informed teachers don't give better supervision OPD updates student tokens",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/68026ece.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4032868d",
+      "title": "DMTP: A Better First Token for Block Drafting via MTP",
+      "url": "https://arxiv.org/abs/2611.37561",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuhao Shen, Jianuo Huang, Yi Zhang, Yang Xu, Hao Yu, Xin Wang, et al.",
+        "original_date": "2026-11-27"
+      },
+      "category": "infra",
+      "tags": [
+        "speculative-decoding",
+        "mtp",
+        "inference",
+        "draft-models",
+        "latency"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "投机解码中，DFlash一类并行块起草器一次前向生成多个候选token，但严格的从左到右验证只要首个候选被拒就丢弃整块DMTP把问题定位在首token质量：利用与目标模型一起训练的原生MTP模块改善首token，减少整块作废；对推理服务方这是低成本改动，复用目标模型已有的MTP头即可，不引入额外模型cs.AI，11月27日提交11月30日更新，HuggingFace日榜22赞",
+      "summary_en": "In speculative decoding, parallel block drafters such as DFlash generate multiple draft tokens in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. DMTP locates the problem in first-token quality and uses native Multi-Token Prediction modules trained alongside the target model to improve the first token, cutting whole-block rejections. Submitted November 27, updated November 30, 2026 (cs.AI); 22 upvotes on the Hugging Face daily papers chart.",
+      "one_liner": "DMTP: native MTP improves the first draft token so parallel block drafting wastes fewer blocks",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/4032868d.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8410be28",
+      "title": "ToolChoiceConfusion: Causal Minimal Tool Filtering for Reliable LLM Agents",
+      "url": "https://arxiv.org/abs/2606.06284",
+      "source": {
+        "platform": "arxiv",
+        "author": "Rahul Suresh Babu, Laxmipriya Ganesh Iyer",
+        "original_date": "2026-06-04"
+      },
+      "category": "agents",
+      "tags": [
+        "tool-use",
+        "tool-filtering",
+        "causality",
+        "agent-efficiency",
+        "context-budget"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "工具菜单越大，agent越容易选错工具过早行动，token开销也越高论文认为语义相关性不足以决定该暴露哪些工具：找到邮件再起草回复的任务里，搜索读信建草稿发送全都相关，但在拿到邮件ID之前只有搜索因果上必要方法给每个工具写前置条件与效果，沿当前状态到目标的依赖路径，每步只放行必要的一小撮；基准上每步可见工具从100个压到约1个，token用量省约90%而任务成功率不降cs.AI，2026年6月提交",
+      "summary_en": "Larger tool menus increase wrong-tool calls, premature actions, and token cost. The paper argues semantic relevance is insufficient for deciding which tools to expose: in a find-email-then-draft-reply task, search, read, draft, send and archive are all related, but only search is causally necessary before an email ID exists. ToolChoiceConfusion annotates each tool with preconditions and effects and, along the dependency path from current state to goal, admits only the necessary few per step: on its benchmark, visible tools per step drop from 100 to about 1, token usage falls roughly 90%, and task success does not degrade. Submitted June 2026 (cs.AI).",
+      "one_liner": "Causal minimal tool filtering: expose only causally necessary tools per step 100 to ~1, 90% token cut",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/8410be28.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "798258df",
+      "title": "Choosing Before Acting: Comparative Value Estimation for Long-Horizon Tool-Use Agents",
+      "url": "https://arxiv.org/abs/2610.02330",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yu Li, Zheng Zhang, Xin Liu, Shengtian Yang, Guangfeng Cai, Lei Feng",
+        "original_date": "2026-10-01"
+      },
+      "category": "agents",
+      "tags": [
+        "tool-use",
+        "value-estimation",
+        "recovery",
+        "long-horizon",
+        "credit-assignment"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "长程工具调用里每步都会改变任务状态，最终结果奖励对长轨迹的信用分配太弱，步骤级奖励又依赖人工监督CITA提出在执行前对候选调用做比较价值估计配套的失败轨迹统计很冷：失败轨迹回退一步仍救不回的占95%，回退四步后仍有76%；模型在49%的分叉点上偏好的工具实测成功率低于备选项等报错再回头窗口极小，执行前估值更值得投入cs.AI，2026年10月提交",
+      "summary_en": "In long-horizon tool use each invocation changes task state, so final-outcome rewards give weak credit assignment over long traces while reliable step-level rewards typically require human supervision. CITA proposes comparative value estimation of candidate invocations before acting. The accompanying failure-trajectory statistics are stark: 95% of failures remain unrecoverable after rolling back one step and 76% after four; at 49% of decision forks the model's preferred tool had a lower measured success rate than an alternative. The retry-after-error window is tiny, making pre-execution value estimation the better investment. Submitted October 2026 (cs.AI).",
+      "one_liner": "CITA: estimate candidate tool calls before acting 95% of failures can't be recovered one step back",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/798258df.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0bd3c456",
+      "title": "Introducing Olmicro: Ai2's five fully open base models (275M-2.7B) built in the open",
+      "url": "https://allenai.org/blog/olmicro",
+      "source": {
+        "platform": "blog",
+        "author": "Allen Institute for AI (Ai2)",
+        "original_date": "2026-11-30"
+      },
+      "category": "models",
+      "tags": [
+        "open-models",
+        "model-suites",
+        "small-lms",
+        "reproducibility",
+        "checkpoints"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Ai2于11月30日发布Olmicro：五个完全开放的基础语言模型，275M到2.7B，定位是Pythia之后的现代版模型套件用一致的训练配方跨多个尺寸训练，研究者用适度算力就能研究语言模型如何学习与能力如何在哪些checkpoint出现技术报告权重与代码全部开放Pythia最大模型在MMLU上已接近随机水平，Olmicro把这套可复现研究底座更新到当代模型水平；对端侧与可复现实验线是直接可用的新底座",
+      "summary_en": "Ai2 released Olmicro on November 30, 2026: a suite of five fully open base language models from 275M to 2.7B parameters, positioned as the modern successor to Pythia one consistent training recipe across sizes so researchers with modest compute can study how language models learn, with intermediate checkpoints for capability-emergence experiments. Tech report, weights, and code are all open. Pythia's largest model now scores near chance on MMLU, so this suite rebuilds the reproducible research substrate at contemporary model quality; directly usable for on-device and reproducibility research lines.",
+      "one_liner": "Olmicro: Ai2's five fully open 275M-2.7B base models, a Pythia-style suite rebuilt for the modern era",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/0bd3c456.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "73179c6d",
+      "title": "Situational Awareness, 2 years in to \"The Decade Ahead\": Latent Space retrospective",
+      "url": "https://www.latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead",
+      "source": {
+        "platform": "blog",
+        "author": "swyx (Latent Space)",
+        "original_date": "2026-11-30"
+      },
+      "category": "industry",
+      "tags": [
+        "industry",
+        "capital-markets",
+        "rsi",
+        "buildout",
+        "ai-news"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Latent Space 11月30日AI News封面把AschenbrennerSituational Awareness发表两年做成复盘：SALP基金从2024年11月约1亿美元起步，2026年11月底逾100亿美元，中途冲高至约450亿并经历公开风波；核心赌注仍是RSI更好模型加速下一代页述验证了buildout判断（Alphabet 2026Q3 capex 514亿美元，几乎等于其2024全年，全年指引1950-2050亿）agent从聊天到改代码跑测试的落地以及METR口径下Anthropic到2026年10月改进速度约翻倍2027的分歧集中在研究变快是否等于收入跟上",
+      "summary_en": "Latent Space's November 30 AI News cover revisits Aschenbrenner's 'Situational Awareness' two years on: the SALP fund started at roughly $100M in November 2024 and stood above $10B by late November 2026, peaking near $45B amid a public dispute; the core bet remains RSI better models accelerate the next generation. Page-described scorecard: buildout calls landed (Alphabet's 2026Q3 capex of $51.4B nearly equals its full 2024, FY guide $195-205B), agents moved from chatbots to repo-editing products, and METR's independent evaluation has Anthropic improving about twice as fast by October 2026. The open 2027 question: faster research does not automatically become revenue.",
+      "one_liner": "Situational Awareness two years later: $100M to $10B+, RSI thesis intact, 2027 revenue path disputed",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/73179c6d.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "96c7242c",
+      "title": "Cursor is now Grok Build: SpaceXSI unifies coding products under the Grok brand",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "source": {
+        "platform": "blog",
+        "author": "Grok (SpaceXSI)",
+        "original_date": "2026-11-30"
+      },
+      "category": "industry",
+      "tags": [
+        "coding-tools",
+        "cursor",
+        "grok",
+        "branding",
+        "migration"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "SpaceXSI与Cursor的AI编码产品11月30日起统一为Grok Build品牌：Cursor桌面应用更名为Grok Build并宣称性能改进，Grok Build TUI变成带Cursor agent harness与第三方模型的配套终端产品，核心体验（IDEagent会话第三方模型）不变8月SpaceX完成对Cursor的收购产品线随之重排：Grok聊天助手Grok Build编码Grok Bot通用知识工作AI队友Grok APIGrok Origin agent-first代码仓库用户侧迁移点集中在12月7日前后：@Build提及名import-claude导入与长会话切换体感",
+      "summary_en": "SpaceXSI's and Cursor's AI coding products unify under one name from November 30, 2026: Grok Build. The Cursor desktop app becomes the Grok Build desktop app with claimed performance improvements; the Grok Build TUI becomes its companion terminal product with Cursor's agent harness and third-party models built in; the core experience (IDE, agent sessions, third-party models) is unchanged. SpaceX completed its acquisition of Cursor in August. The wider lineup: Grok (chat assistant), Grok Build (coding app), Grok Bot (AI teammates for knowledge work), Grok API, and Grok Origin (agent-first code repository). User-facing migration checkpoints concentrate around December 7: @Build mentions, import-claude, and long-session switching.",
+      "one_liner": "Cursor becomes Grok Build: SpaceXSI folds coding products into the Grok brand after the August acquisition",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/96c7242c.md",
+      "images": [],
+      "added_date": "2026-12-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-01",
-  "total_entries": 3624
+  "total_entries": 3636
 }
