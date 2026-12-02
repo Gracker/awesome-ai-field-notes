@@ -112290,8 +112290,306 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "a4e36b23",
+      "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.02442",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "agent-harness",
+        "bitter-lesson",
+        "tool-timeouts",
+        "compaction",
+        "paper"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "论文把Bitter Lesson推进到agent harness层（代码开源在microsoft/FreeHand）：主流harness在模型见到任务前就替模型定好提示策略，工具集与超时，压缩阈值，弱模型是拐杖，前沿模型成笼子Freehand只给模型shell，自有记忆和计量表，其余全部自决：跨5个领域，3个前沿模型家族的11个设置全部超过Codex，Claude Code，Gemini CLI原厂harness，平均高5.1分，成本低49%，对照重跑快17-62%，也胜过OpenCode与DeepSeek Harness；低档模型上原厂harness重新占优，放权边界随模型能力移动",
+      "summary_en": "Freehand (arXiv 2612.02442, cs.AI/cs.CL/cs.SE, Dec 1, 2026; top of HF daily papers at 132 upvotes; code at github.com/microsoft/FreeHand) argues the Bitter Lesson has reached agent harnesses: mainstream harnesses fix, before the model sees the task, how prompts frame it, which tools and timeouts apply, and what compaction keeps - a crutch for weak models, a cage for frontier ones. Freehand instead gives the model a shell, its own memory, and a meter, and lets it decide everything else. Across five domains and three frontier model families it outscores every first-party harness (Codex/Claude Code/Gemini CLI) in all 11 settings by 5.1 points on average at 49% lower cost, running 17-62% faster in side-by-side reruns, and also beats OpenCode and DeepSeek Harness. With lower-tier models the first-party harnesses win again: the right amount of harness control moves with model capability.",
+      "one_liner": "Freehand把Bitter Lesson推进到harness层：只给shell，记忆和计量表，11个设置全胜Codex/Claude Code/Gemini CLI原厂harness，平均+5.1分，成本-49%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/a4e36b23.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "4387ab13",
+        "03df1e7f"
+      ]
+    },
+    {
+      "id": "ebc711ec",
+      "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+      "url": "https://arxiv.org/abs/2612.02428",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "video-generation",
+        "generative-rendering",
+        "graphics",
+        "specification-ladder",
+        "survey"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "综述覆盖340多篇工作，对比72个代表性系统，提出把视频模型当生成式渲染器用：图形学本就分离建场景与渲染，早期文生视频把两步捏进一个生成器，如今又拆开内容由上游的详细提示，参考图与片段，美术或引擎与模拟器给出的空间代理指定，视频模型负责保持已指定内容并补全其余视觉细节论文按规范阶梯整理外部输入：纯文本0档，主体参考1档，图文音与定时文本组合2档，外部构造结构3档（固定片段3a或流式演化状态3b），并分析转向动因（物理，记忆，迭代成本）与2026系统区别于2023管线之处（持久程序状态，商用模型的clay参考，实时流式）",
+      "summary_en": "Survey of 340+ works and 72 systems (arXiv 2612.02428, cs.CV/cs.AI, Dec 1, 2026; #2 HF daily papers, 114 upvotes). Graphics separates building a scene from rendering it; early text-to-video folded both into one generator, and recent systems are separating them again: content and motion are specified upstream - prompts, reference images and clips, or spatial proxies from artists, programs, game engines and simulators - while the video model preserves what is specified and fills in the rest: a generative renderer. Inputs sit on a specification ladder: text prompts (tier 0), subject references (tier 1), combined images/clips/audio/timed text (tier 2), externally constructed structure (tier 3) as fixed clips (3a) or streamed state (3b). Why now: physics, memory, iteration cost; 2026 vs 2023 pipelines: persistent programmatic state, native clay references, real-time streaming.",
+      "one_liner": "340篇综述提出视频模型即生成式渲染器：上游定内容与运动，模型保真补全，0-3b规范阶梯覆盖72个系统，实时流式与持久程序状态是新管线标志",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ebc711ec.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4387ab13",
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "https://arxiv.org/abs/2611.41901",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "rsi",
+        "environment-optimization",
+        "post-training",
+        "tool-agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "工具agent的数据中心递归自我改进难在训练数据是可执行环境：每轮都要保持从行为观察，训练意图，环境实现到学习结果的紧密闭环分析发现即使强agent也常断链：对模型行为理解不全，环境实现不忠实，跨轮反馈利用低效EnvOpt围绕可追溯训练目标组织环境演化：可追溯行为图暴露重复模式，迭代环境构造把训练目标忠实落成可执行环境，按目标精炼上下文以累积反馈，把环境生成从孤立尝试变成随目标模型变化而调整的闭环数据改进tau2-Bench，BFCL-v4，AppWorld上提升明显，vanilla agent基线无一致改进趋势",
+      "summary_en": "EnvOpt (arXiv 2611.41901, cs.AI, Nov 30, 2026; 85 upvotes on HF daily papers) tackles data-centric recursive self-improvement for tool-using agents, where training data are executable environments and each round must keep observed behavior tied to training intent, executable realization, and realized outcomes. Even capable agents frequently lose this connection: incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective feedback reuse across iterations. EnvOpt organizes environment evolution around traceable training targets: a behavioral map exposes recurring patterns, iterative environment construction realizes targets faithfully as executable environments, and target-conditioned context refinement accumulates feedback. tau2-Bench, BFCL-v4, AppWorld all show substantial gains while a vanilla baseline shows no consistent trend.",
+      "one_liner": "EnvOpt把agent的RSI环境生成改成可追溯训练目标驱动的闭环：行为图，忠实环境构造，按目标精炼上下文，tau2-Bench/AppWorld提升明显",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/4387ab13.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "a4e36b23",
+        "03df1e7f"
+      ]
+    },
+    {
+      "id": "03df1e7f",
+      "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+      "url": "https://arxiv.org/abs/2612.02431",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "evaluation",
+        "llm-judge",
+        "human-feedback",
+        "preference-mining"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "开放式输出评测需要按任务在多个质量维度间权衡，现有代理指标与模型评审同人类偏好对齐不稳定EvalOpt在基座权重固定时从人类反馈进化评审器：用分歧挖掘找偏好对，深度优先推进有希望的改进方向直到诊断支持转向或触及预算，失败候选仅引导后续修订，验证集上始终保留最佳评审器19个域上held-out决定对准确率69.6%，比Seed评审器高8.0分，比最强基线GEPA高5.5分；独立盲评里EvalOpt引导的输出以60.8%与59.1%的tie-aware偏好率胜出（批评引导与奖励引导），同预算下偏好挖掘比随机采样高1.8分",
+      "summary_en": "EvalOpt (arXiv 2612.02431, cs.AI, Dec 1, 2026; 61 upvotes on HF daily papers) evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. Proxy metrics and model-based evaluators do not consistently align with human preferences, and turning pairwise human judgments into an effective procedure is hard. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution: it holds a promising improvement direction across revisions until diagnostics support moving on or budget runs out, while failed candidates guide revisions without displacing the best evaluator kept on validation data. Across 19 domains it reaches 69.6% held-out decisive-pair accuracy, beating Seed and GEPA by 8.0 and 5.5 points under matched budgets; blinded judgments favor its outputs at tie-aware rates of 60.8% (critique) and 59.1% (reward).",
+      "one_liner": "EvalOpt在基座权重固定时从人类反馈进化评审器：19域69.6%决定对准确率，比GEPA高5.5分，分歧挖掘加深度优先进化",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/03df1e7f.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "a4e36b23",
+        "4387ab13"
+      ]
+    },
+    {
+      "id": "cca8d6eb",
+      "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+      "url": "https://arxiv.org/abs/2612.02332",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "game-agent",
+        "generalist-agent",
+        "real-time-inference",
+        "episodic-memory",
+        "open-weights"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "开源通才agent Lumine 2从原始像素直接输出键鼠操作，用24秒近期历史加多分钟情景历史的双时间尺度记忆（SASH推理加自研serving引擎），在与游戏共享的单张RTX 5090上实时通关完整3A游戏训练数据为134款游戏超1万小时：通关赛博朋克2077主线23.7小时，漫威蜘蛛侠2约23小时，新账号14.3小时通关原神蒙德主线，还完成训练未见的Phantom Liberty资料片，另有魔兽世界，黑神话悟空等30多款游戏取得数小时实质进展作者判断低层操作已不是主要瓶颈，多模态记忆与上下文学习是下一前沿；权重，玩法数据，训练配方与推理引擎全部开源",
+      "summary_en": "Lumine 2 (arXiv 2612.02332, cs.AI/cs.CL, Dec 1, 2026) is an open generalist agent that completes full-length modern AAA games in real time, from raw pixels to keyboard and mouse actions. A 24-second recent history pairs with a multi-minute episodic one; SASH inference on a custom serving engine holds this two-timescale memory over arbitrarily long sessions on one RTX 5090 shared with the game. Trained on 10,000+ hours over 134 games, it reportedly finishes full main storylines: Cyberpunk 2077 in 23.7h, Marvel's Spider-Man 2 in about 23, Genshin's Mondstadt arc in 14.3h from a fresh account, plus the unseen Phantom Liberty expansion, with hours of progress in 30+ more titles (WoW, Black Myth: Wukong). Authors' analysis: low-level control is no longer the bottleneck - multimodal memory and in-context learning are next. Weights, gameplay data, recipe and inference engine are open-sourced.",
+      "one_liner": "开源agent Lumine 2像素到键鼠实时通关3A游戏：赛博朋克2077主线23.7小时，单张RTX 5090，134款游戏超1万小时训练，权重与数据全开源",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/cca8d6eb.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d96938e4",
+      "title": "Toward a safer future: the Artificial Analysis Safety Index",
+      "url": "https://artificialanalysis.ai/articles/artificial-analysis-safety-index",
+      "source": {
+        "platform": "blog",
+        "author": "Artificial Analysis",
+        "original_date": "2026-12-01"
+      },
+      "category": "industry",
+      "tags": [
+        "safety",
+        "evaluation",
+        "adversarial",
+        "refusal",
+        "benchmark"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Artificial Analysis 12月1日上线Safety Index，由5个评测合成：FORTRESS-AA，CyberSecEval-AA，Iris Safety-AA，OR-Bench-AA加自建AA-Safety-Adversarial，衡量拒答有害的同时不过度拒答无害对抗评测把任务包进人格设定，预置上下文，对抗system prompt，预填推理或伪造轮次再测拒答是否守住配套的Enterprise Model Risk Taxonomy与NVIDIA，Microsoft联合制定，覆盖网络安全，数据保护，内容，人机交互，偏见五类风险",
+      "summary_en": "Artificial Analysis launched its Safety Index on Dec 1, 2026, combining five evaluations: FORTRESS-AA, CyberSecEval-AA, Iris Safety-AA, OR-Bench-AA, and AA-Safety-Adversarial, its own test of whether refusals hold when a task is wrapped in common adversarial techniques: persona framings, prior context, an adversarial system prompt, and prefilled reasoning or a forged turn. The index deliberately measures the balance between refusing harmful requests and still answering harmless ones, not refusal rate alone; at launch it covers 26 of 56 tracked models. It ships alongside an Enterprise Model Risk Taxonomy developed in partnership with NVIDIA and Microsoft, supported by Hugging Face, Nous Research, Prime Intellect, Scale, CrowdStrike, MITRE and others, spanning five risk areas: cybersecurity, data protection, content, human-AI interaction, and bias.",
+      "one_liner": "AA Safety Index上线：5个评测合成拒有害与答无害并重的指数，对抗项包人格设定，预置上下文，伪造轮次；NVIDIA/Microsoft联合风险分类",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d96938e4.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8ca61bfc",
+      "title": "llama-modchip v3.2.3: Non-AVX-512 x86 Acceleration (Inkling-2 AVX2/AVX-VNNI Runtime Fusion, 8x4 Panel GEMM)",
+      "url": "https://github.com/synchopate/llama-modchip/releases/tag/v3.2.3",
+      "source": {
+        "platform": "github",
+        "author": "synchopate (PRs: aldonation-gif)",
+        "original_date": "2026-12-01"
+      },
+      "category": "infra",
+      "tags": [
+        "llama-cpp",
+        "cpu-inference",
+        "avx2",
+        "moe",
+        "gguf",
+        "release"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "CPU常驻推理项目llama-modchip发布v3.2.3，把优化面从AVX-512扩展到存量x86：三支外部贡献者PR为Inkling-2全部15个融合算子加入运行时CPUID分发的AVX2+FMA+F16C与AVX-VNNI回退（ZMM优先级不动），新增8x4 YMM面板GEMM（IQ4_NL/MXFP4/Q8_0）与vec_dot快路径（Q4_0/Q4_1），无AVX-512的Alder/Raptor Lake受益；便携-avx2二进制0条ZMM指令GGUF权重SHA-256与v3.1.1/v3.2.2完全一致，本版无跑分表，第三方复跑至今为零",
+      "summary_en": "llama-modchip, the CPU-resident inference patch set that runs large MoE checkpoints in system RAM, released v3.2.3 (Dec 1, 2026, 18:03 UTC) and extends its optimization surface from AVX-512 to legacy x86: three PRs from first-time external contributor aldonation-gif add runtime CPUID-dispatched AVX2+FMA+F16C and AVX-VNNI fallbacks across all 15 fused Inkling-2 operators (ZMM priority untouched), an 8x4 YMM panel GEMM for IQ4_NL/MXFP4/Q8_0 plus AVX-VNNI vec_dot fast paths for Q4_0/Q4_1 targeting CPUs without AVX-512 (Alder Lake, Raptor Lake), and generic SIMD helpers. Portable -avx2 binaries build with GLIBC <= 2.30, zero %zmm instructions and 52 runtime-dispatched VEX vpdpbusd instructions. GGUF checkpoints are unchanged (v3.1.1/v3.2.2 Fleet SHA-256s identical), this release ships no benchmark table, and independent third-party reruns remain at zero. Stars moved 1447 to 1455.",
+      "one_liner": "llama-modchip v3.2.3：三支外部PR把Inkling-2融合算子与面板GEMM扩到非AVX-512 x86，GGUF零变动，Alder/Raptor Lake受益，无跑分表",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/8ca61bfc.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": 1455,
+      "related": []
+    },
+    {
+      "id": "e128b6ad",
+      "title": "Agent Memory in 2026: Vendors Claim 92.5 on LoCoMo, a Plain Filesystem Scored 74, and Every Memory Product Lost to BM25",
+      "url": "https://www.ajayk.sh/blog/agent-memory-systems-2026",
+      "source": {
+        "platform": "blog",
+        "author": "Ajay Kumar",
+        "original_date": "2026-10-05"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-memory",
+        "locomo",
+        "longmemeval",
+        "memory-injection",
+        "benchmarks"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "PandaStack作者的agent记忆综述：Mem0平台页报LoCoMo 92.5，Hindsight报89.6，答题模型与评审，题目子集互不相同，只有Zep与Letta的数字是为核对别人测的Mem0自家论文里全上下文72.90反超全部产品，卖点在检索开销：26,031 token对1,764；Letta只用文件系统工具拿74.0，说明基准量的是harness上下文管理MemoryAgentBench里裸BM25平均60.5仍胜过所有产品结论：记忆是带LLM写路径的数据库问题，写入带来源，双时间线，按来源删；注入可写入记忆（SpAIware，MINJA），每条记忆都按不可信输入处理",
+      "summary_en": "Ajay Kumar (PandaStack) surveys the 2026 agent-memory layer: Mem0's platform page claims 92.5 on LoCoMo, Vectorize's Hindsight paper 89.6, MemOS 88.8 - different answer models, judges and question subsets, so the rows are not comparable; only Zep's and Letta's numbers were produced to check others' claims. Mem0's own April 2025 paper shows full context (72.90) beating every memory product; the pitch is cost: 26,031 tokens and 17.1s p95 vs 1,764 tokens and 1.44s. Letta scored 74.0 with just filesystem tools, arguing the benchmark measures harness context management. On MemoryAgentBench a plain BM25 baseline averages 60.5, every product trails, and selective forgetting never beats 28%. The unsolved problem is trust: injection writes memory via images and web pages (SpAIware, MINJA), so treat every write as untrusted input; provenance, bi-temporal rows, supersession, deletion by source.",
+      "one_liner": "Agent Memory 2026：LoCoMo厂商分数互不可比，全上下文基线反超所有产品，MemoryAgentBench里BM25仍居首；没解决的是信任不是召回",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e128b6ad.md",
+      "images": [],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "02e4c93a",
+      "title": "A Framework for Frontier AI and the Dawning of a New Age",
+      "url": "https://x.com/demishassabis/status/2076957440109625718",
+      "source": {
+        "platform": "x",
+        "author": "Demis Hassabis",
+        "original_date": "2026-07-14"
+      },
+      "category": "industry",
+      "tags": [
+        "agi",
+        "frontier-ai",
+        "standards-body",
+        "policy",
+        "essay"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Hassabis 7月发表的X长文（今天经文章阅读管线完整重读）：AGI可能只有几年之遥，影响量级约为10倍速的工业革命；前沿挑战从网络安全延伸到核与生物风险，以及日益agentic，递归自我改进系统的控制他提议美国牵头建FINRA式标准机构：产业出资，董事会含独立技术专家与开源代表，按定期更新的基准阈值定义Frontier级模型，发布前30天自愿送检逐步过渡为美国市场部署门槛，评测季度更新并最终建独立held-out测试与第三方审计，开放与闭源，任何国别的Frontier级模型一体适用，必要时可协调放缓文末把当下定位为AGI到来前塑造这项技术的窗口期",
+      "summary_en": "Demis Hassabis's July 2026 X essay (1,350 words), read in full today. AGI is probably a few short years away, its impact like 10x the Industrial Revolution at 10x the speed; frontier challenges already include cybersecurity, may soon include nuclear and bio risks, and require safeguards for increasingly agentic, recursively self-improving systems. Proposal: a US-initiated Frontier AI Standards Body modeled on FINRA - industry-funded, board seats for independent experts and open-source reps - defining Frontier-class models by thresholds on regularly updated benchmarks, voluntary 30-day pre-release review hardening into a US deployment requirement, quarterly eval refreshes eventually with held-out tests independent of the labs and third-party auditors, applied to open and closed frontier models regardless of origin, with a coordinated slowdown as a ratchet.",
+      "one_liner": "Hassabis 7月长文重读：AGI数年之遥，提议FINRA式前沿AI标准机构，30天预发布送检，季度更新评测，开放闭源一体适用",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/02e4c93a.md",
+      "images": [
+        "https://pbs.twimg.com/media/HNLLt2GXMAAAPF0.jpg"
+      ],
+      "added_date": "2026-12-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-02",
-  "total_entries": 3642
+  "total_entries": 3651
 }
