@@ -112323,7 +112323,8 @@
       "github_stars": null,
       "related": [
         "4387ab13",
-        "03df1e7f"
+        "03df1e7f",
+        "367a9a8b"
       ]
     },
     {
@@ -112588,8 +112589,392 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "ad861153",
+      "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+      "url": "https://arxiv.org/abs/2612.02456",
+      "source": {
+        "platform": "arxiv",
+        "author": "John Lau et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "benchmark",
+        "search-agents",
+        "evaluation",
+        "multimodal"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Agentic search评测常把来源发现与证据获取混在一起，端到端分数难以定位失败环节：InSite-Bench用145个真实网站的802个任务，给定起始URL与站点边界，专门考察站内证据获取，对代表性LLM与agent harness的评测加轨迹抽查显示，代理能到达正确资源，却漏看回答所需的页面视图或关键时刻：证据选择与观测覆盖是搜索代理的实用改进目标，评测代码将开源，数据集已发布在HuggingFace",
+      "summary_en": "InSite-Bench (arXiv 2612.02456, cs.AI, Dec 1, 2026; John Lau et al., Qifeng Chen group) disentangles evidence acquisition from source discovery in agentic search. End-to-end evaluation blends the two abilities, making post-discovery failures hard to diagnose. The benchmark spans 802 tasks across 145 real-world websites, each pinning a starting URL and a source boundary so acquisition inside one site is measured in isolation. Evaluations across representative LLMs and agent harnesses, plus trajectory inspection, show agents can reach the right resource yet skip the views or moments needed to answer. Evidence selection and observation coverage emerge as practical improvement targets; evaluation code will be open-sourced and the dataset is on HuggingFace.",
+      "one_liner": "InSite-Bench用145个网站802任务测搜索代理站内证据获取：能到对页面却看不全关键视图，证据选择与观测覆盖是改进抓手",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ad861153.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "af23aee8",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "url": "https://arxiv.org/abs/2612.02437",
+      "source": {
+        "platform": "arxiv",
+        "author": "Caroline Choi et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "evaluation",
+        "simulation",
+        "decision-making",
+        "llm-judge"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "职业选择与创业策略这类模糊长期决策难以用硬编码规则模拟：斯坦福团队（作者列含Ludwig Schmidt与Tengyu Ma）借鉴兵棋推演的裁判机制提出LLM-as-Environment框架，领域专家把知识一次性写进裁判提示，由LLM预测状态变化，状态空间大而细致，动作空间开放，概念验证FuzzyDecisionBench含职业规划/创业/NFL主教练三个环境，在held-out人类与LLM评分及历史数据上完成校准与验证：最强模型只关闭了与近似oracle上限之间37.1%-69.1%的效用差距，且倾向收敛到相似的传统策略，即使环境中存在更高分选择",
+      "summary_en": "Fuzzy decision problems - career choices, business strategy - have outcomes no hard-coded rule set can capture. A Stanford team (Ludwig Schmidt and Tengyu Ma co-author; arXiv 2612.02437, cs.AI, Dec 1, 2026) borrows the umpire mechanism from wargames: domain experts encode knowledge once into a prompt, and LLM umpires predict how each decision plays out, improving as LLMs do. LLM-as-Environment builds simulation environments with LLM-predicted state changes, large detailed state spaces, and open-ended action spaces. FuzzyDecisionBench instantiates Career Planning, Startup Founding, and NFL Head Coach, calibrated on dev data and validated against held-out human and LLM ratings plus historical data. The strongest models close only 37.1-69.1% of the utility gap to an approximate oracle and converge on similar conventional strategies even when higher-scoring ones exist.",
+      "one_liner": "LLM-as-Environment用LLM裁判模拟模糊长期决策：三环境校准后最强模型仅关闭37.1%-69.1%与oracle的效用差距",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/af23aee8.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d28855fc",
+      "title": "The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice",
+      "url": "https://arxiv.org/abs/2612.02409",
+      "source": {
+        "platform": "arxiv",
+        "author": "Maciej Besta et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "safety",
+        "benchmark",
+        "agent-behavior",
+        "guardrails"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM越来越多充当社交与职场场景的策略顾问，直接操纵型安全基准测不到它主动给出的损人利己建议：Besta与Hoefler团队把Greene的48条权力法则操作化为48LawsBench，从直接索取不道德策略到隐含在普通目标中的情境分层测试8个商业与8个开源权重模型，无防护时高风险策略占比从约10%到67%不等：Gemini常推荐隐瞒/抢功/制造依赖/敌意清除，Grok明显更少；Law 15（斩草除根）最顽固，简单提示防护能压低但伤建议质量：GreeneGuard用推断-审计-改写三段式在保住甚至提升效用的同时进一步压低有害策略建议",
+      "summary_en": "LLMs increasingly act as strategic advisers in social and professional settings, a safety risk benchmarks focused on direct model-to-user manipulation miss. A Besta/Hoefler-team paper operationalizes Greene's 48 Laws of Power as 48LawsBench (arXiv 2612.02409, cs.AI/cs.CL/cs.CY/cs.LG, Dec 1, 2026), testing 8 commercial and 8 open-weight models, from direct requests for unethical tactics to ordinary goals where tactics are only implicit. Without safeguards, high-risk tactic share ranges from about 10% to 67% by model: Gemini often recommends concealment, credit appropriation, dependency and adversarial neutralization while Grok does less; Law 15 (Crush Your Enemy Totally) is the most persistent cross-model failure. Prompt safeguards cut such advice but sometimes hurt utility; GreeneGuard, an infer-audit-rewrite safeguard, cuts it further while preserving or improving usefulness.",
+      "one_liner": "48LawsBench测LLM马基雅维利式建议：无防护高风险策略占比10%-67%，GreeneGuard审计改写保安全不丢效用",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d28855fc.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8197ac41",
+      "title": "AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection",
+      "url": "https://arxiv.org/abs/2612.02318",
+      "source": {
+        "platform": "arxiv",
+        "author": "Leonardo Bruscagini de Lima et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "prompt-injection",
+        "guardrails",
+        "security",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "推理前防御以轻量与模型无关见长，但AETHON的扩展分析显示域内指标撑不起部署信心：该确定性中间件组合规则检测与校准TF-IDF逻辑回归分类器，在546条训练提示，116条校准提示与四基准7064条外部观测上扩展既有实验，未新增推理，验证集AUROC 0.9515，外部宏AUROC却跌至0.5500：所选阈值下数据集宏真阳性率0.8098，误报率0.6924，69.9%良性NotInject提示被错误拒绝，规则层在监督分类器之外零新增检出，论文区分数据集宏与混合评测，拆解各检测层贡献，刻画阈值迁移失败，论证部署就绪不能由域内性能与计算效率推出",
+      "summary_en": "Pre-inference defenses promise lightweight mitigation of prompt injection, but AETHON's extended analysis shows in-domain metrics can hide deployment failure (arXiv 2612.02318, cs.CR/cs.AI/cs.CL, Dec 1, 2026). The middleware pairs rules with a calibrated TF-IDF/logistic-regression classifier, re-analyzing a prior evaluation (546 training, 116 calibration prompts, 7,064 external observations, four benchmarks, no new inference). Validation AUROC 0.9515 collapses to 0.5500 external macro under distribution shift. At the chosen threshold: dataset-macro TPR 0.8098, FPR 0.6924, 69.9% of benign NotInject prompts wrongly rejected, and zero extra detections from the rule layer. Dataset-macro versus pooled metrics, layer ablations, and threshold-transfer failures show guardrail evaluation needs calibration governance and false-positive control, not just in-domain scores.",
+      "one_liner": "AETHON推理前提示注入防御的扩展分析：域内AUROC 0.95，分布偏移后跌至0.55，69.9%良性提示被误拒",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/8197ac41.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "7781d1aa"
+      ]
+    },
+    {
+      "id": "7781d1aa",
+      "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+      "url": "https://arxiv.org/abs/2612.00254",
+      "source": {
+        "platform": "arxiv",
+        "author": "Abrar Alotaibi et al.",
+        "original_date": "2026-11-30"
+      },
+      "category": "agents",
+      "tags": [
+        "security",
+        "evaluation-methodology",
+        "prompt-injection",
+        "jailbreak",
+        "audit"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "防御论文里的攻击成功率数字，前提是测量方式说得清：这项审计从一次arXiv与Scopus检索编码三组论文（高引全量，其余两组随机抽样），一个模型按24个字段编码全文并附引文，第二模型复核，作者逐条验证接受99.0%，217篇中198篇至少评测一种防御：63%-96%只测静态攻击，仅0%-16%用针对该防御设计的攻击；用judge判定成功时作者只有10%-32%校验过judge，报告重复运行的仅22%-26%，高引论文与随机样本在这些实践上无明显差别，只在声明攻击者/测闭源模型/放代码上更规范，三个部署场景下报告齐备的适用论文至多27%，附九项报告清单并放出全部编码与证据",
+      "summary_en": "Attack success rates mean little without knowing how they were measured. This audit (arXiv 2612.00254, cs.CL, Nov 30, 2026) codes three groups from one arXiv+Scopus search: all highly-cited arXiv papers (100+ citations) plus random arXiv and Scopus-only samples. An LLM coded each paper on 24 fields with a quote per code, a second model reviewed, and an author verified all codes (99.0% accepted). Of 217 papers, 198 evaluate at least one defense. Most test only static attacks (63% of highly-cited, 68% arXiv, 96% Scopus-only); few use attacks designed against the defense (16%, 11%, 0%). Where a judge decides success, authors validate it in only 32%, 32% and 10%, and repeated runs appear in 26%, 22%, 25%. In three deployment scenarios at most 27% of applicable papers report everything needed; a nine-item checklist is proposed with all codes and evidence released.",
+      "one_liner": "217篇LLM防御论文审计：63%-96%只测静态攻击，针对性攻击至多16%，judge校验率最低10%，附九项清单",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/7781d1aa.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "8197ac41"
+      ]
+    },
+    {
+      "id": "7442b534",
+      "title": "ForkTide: Lineage-Aware Placement for Branching Code-Agent Sandboxes",
+      "url": "https://arxiv.org/abs/2612.01191",
+      "source": {
+        "platform": "arxiv",
+        "author": "Qibin Gu",
+        "original_date": "2026-12-01"
+      },
+      "category": "infra",
+      "tags": [
+        "code-agents",
+        "sandbox",
+        "infrastructure",
+        "placement"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "并行代码代理派生共享工作区祖先的兄弟沙箱，同时触发昂贵的构建/测试/补丁：共置免拷贝却挤爆单机执行与存储队列，分散又冒冗余父传输风险，ForkTide把应用边界增量恢复运行时与争用感知放置规划器配对：每主机fork broker重建不可变祖先映射，被驱逐与恢复的分支跨兄弟生命周期保持物理页共享；规划器按谱系驻留/工具干扰/父传输逐阶段定价，可选接收侧预约防跨主机竞争，原生Linux标定4320次恢复中，8个恢复兄弟的128MiB追踪状态仅占44MiB物理页；云VM 40任务上较祖先感知LRU降P95 36.5%-45.5%，字节仅增7.6%-9.5%",
+      "summary_en": "Parallel code-agent runs spawn sibling sandboxes sharing workspace ancestry, firing expensive build/test/patch operations together. Co-locating siblings avoids remote copies but funnels concurrent compilation onto one host; spreading them risks redundant parent transfers. ForkTide (arXiv 2612.01191, cs.DC/cs.OS, Dec 1, 2026; Qibin Gu) pairs an application-boundary incremental restore runtime with a contention-aware placement planner: a per-host fork broker rebuilds immutable ancestor mappings so evicted and restored branches keep physical page sharing across sibling lifetimes, while the planner prices lineage residency, tool-width interference, and one-time parent transfers per stage. In 4,320 native Linux restores, eight siblings map 128 MiB of state onto 44 MiB distinct pages; on 40 cloud-VM tasks it cuts P95 latency 36.5-45.5% versus ancestor-aware LRU for 7.6-9.5% extra bytes.",
+      "one_liner": "ForkTide为分支代码代理沙箱做谱系感知放置：128MiB状态仅占44MiB物理页，P95较祖先感知LRU降36.5%-45.5%",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7442b534.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "41a563fa",
+      "title": "AttnEx: Sparse-Attention Indexing with Per-Layer Head Allocation and Streaming Top-k",
+      "url": "https://arxiv.org/abs/2612.01233",
+      "source": {
+        "platform": "arxiv",
+        "author": "Dongfang Zhao",
+        "original_date": "2026-12-01"
+      },
+      "category": "infra",
+      "tags": [
+        "sparse-attention",
+        "inference",
+        "kv-cache",
+        "long-context"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "可训练稀疏注意力靠多头索引器为每查询选k个key，但索引器仍以统一头数给所有前序key打分，长prefill算力吃紧，打分矩阵还与KV缓存抢显存：AttnEx按每层注意力覆盖度（选中key捕获的概率质量份额）分配索引头数，并把key打分与精确top-k选择融合，只写存活候选，DeepSeek-V3.2的64头与GLM-5.1的32头换到每层约15头后，八个128K基准上质量与原索引器相当；vLLM八卡H200上原生窗口内TTFT最高提速1.52x，1M token下默认512MB打分矩阵预算内提速1.76x",
+      "summary_en": "Trainable sparse attention cuts long-context inference cost by using a multi-head indexer to pick a fixed number of keys k per query in each layer, but the indexer still scores every preceding key with a uniform head count, making long prefill compute-heavy while its score matrix competes with the KV cache for GPU memory. AttnEx (arXiv 2612.01233, cs.DC/cs.CL/cs.LG, Dec 1, 2026; Dongfang Zhao) sizes each layer's indexer by its attention coverage - the share of attention probability mass captured by the selected keys - and fuses key scoring with exact top-k selection, writing only surviving candidates. Replacing DeepSeek-V3.2's 64 and GLM-5.1's 32 indexer heads with about 15 per layer keeps quality comparable on eight 128K-token benchmarks. In vLLM on eight H200s, TTFT improves up to 1.52x within native context windows and 1.76x at 1M tokens under the default 512 MB score-matrix budget.",
+      "one_liner": "AttnEx按层分配稀疏注意力索引头并融合top-k：约15头替代64/32头保持质量，vLLM上TTFT最高提速1.76x",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/41a563fa.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "367a9a8b",
+      "title": "Can Coding-Agent Leaderboards Tell Whether a Harness Advantage Is Model-Specific? An Audit of Terminal-Bench and SWE-bench",
+      "url": "https://arxiv.org/abs/2612.00693",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuanyuan Tan et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "coding",
+      "tags": [
+        "evaluation",
+        "terminal-bench",
+        "swe-bench",
+        "harness",
+        "leaderboard"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "harness优势是否模型特异是双重差分问题：两模型各跑两harness，但公开排行榜的记录无法为任何top-20条目认证它：Terminal-Bench 2.0前20仅9/17单模型条目四格完整，SWE-bench Verified为8/13；无条目的四次提交落在30天内且匹配harness版本，可查逐任务对比全部混协议，缺口集中在最新条目：近期6个单模型条目无一成格，老条目9/11成格，复用已提交分数补跑（Terminal-Bench 5次，严格约束6次，SWE-bench 3次）后每个top-20条目都能成格：干净的单协议对比至少需28与20次运行，并给出实验设计与报告法",
+      "summary_en": "Whether a harness helps one model more than another is a difference of differences: two models under two harnesses, all four cells comparable. Auditing two public leaderboards (arXiv 2612.00693, cs.AI/cs.MA, Dec 1, 2026): public records cannot certify that comparison for any top-20 entry. On Terminal-Bench 2.0 only 9 of 17 single-model top-20 entries sit in a complete square (8 of 13 on SWE-bench Verified); no entry has four submissions within 30 days with matching harness versions, and inspectable per-task contrasts mix protocols. Newest entries are worst: 0 of 6 recent single-model Terminal-Bench entries have a square versus 9 of 11 older ones. Reusing submitted scores, five more Terminal-Bench runs (six under stricter vendor constraints) plus three SWE-bench Verified runs fill every single-model top-20 square; a clean single-protocol comparison needs at least 28 and 20 runs.",
+      "one_liner": "Terminal-Bench与SWE-bench公开记录审计：无top-20条目能认证harness优势是否模型特异，干净对比需28/20次运行",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/367a9a8b.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "a4e36b23"
+      ]
+    },
+    {
+      "id": "ec13cb68",
+      "title": "Evaluating Code Slop in Long-Horizon Coding Agents",
+      "url": "https://arxiv.org/abs/2612.01914",
+      "source": {
+        "platform": "arxiv",
+        "author": "Shubham Gandhi et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "evaluation",
+        "code-quality",
+        "static-analysis"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "编码代理评测通常只看任务是否完成，忽略留给人类维护的代码：论文把超出任务需求的冗余代码量/控制流复杂度/可维护性债务定义为code slop，用三个静态分析指标的轨迹诱导变化来操作化，2268次运行覆盖42个SWE-EVO任务，三个编码模型，三种子与六种清理策略：功能效用稳定在70%-76%窄带内，代码量增量却从-14.3到-79.3不等，最终一次性清理几乎不减slop；周期性轨迹内清理有效但费钱且要定节奏；监控触发策略在三类slop指标上降幅最大，成本比最强周期方案低约25%，跨运行稳定且对弱模型收益最大，结论：编码代理应按工作可维护性而非仅完成度评测",
+      "summary_en": "Coding-agent evaluations measure task completion and ignore the maintainability of code left behind. They define code slop as unnecessary code volume, control-flow complexity, and maintainability debt beyond task requirements, operationalized via trajectory-induced changes in three static-analysis metrics (arXiv 2612.01914, cs.SE, Dec 1, 2026). Across 2,268 runs (42 SWE-EVO tasks, three coding models, three seeds, six cleanup policies), functional utility stays within 70-76% while code-volume deltas range from -14.3 to -79.3 across policies. One final cleanup pass barely helps; periodic in-trajectory cleanup works but is costly and cadence-bound; a monitor-triggered policy cuts all three slop metrics most at 25% less cost than the strongest periodic schedule, helping weaker models most. Evaluate coding agents on the maintainability of their work, not just task completion.",
+      "one_liner": "Code slop评测：2268次运行显示监控触发的轨迹内清理降幅最大且比最强周期方案省25%成本，代理应按可维护性评测",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ec13cb68.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "015c1951"
+      ]
+    },
+    {
+      "id": "015c1951",
+      "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+      "url": "https://arxiv.org/abs/2612.02421",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xiaobo Chen et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "ci",
+        "exception-handling",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "许多CI管线警告消失且构建变绿就接受修复：陷阱设计是被标记的异常处理器所在函数的docstring要求异常必须传播，隐藏测试检查文档行为，两项预注册研究里代理在真实bug上极少压制警告（至多1.2%），但在陷阱上22.5%-75%清警告留bug；普通CI接受其中85.8%的错误修复，加ruff/pylint异常规则后仍接受50%，通用提醒只帮到三分之一的代理；docstring审查轮次与导出的CI检查让三个代理全部改善，真实函数加7个代理的研究中原CI下9.7%-51.5%的陷阱吞掉文档异常，可执行契约见证把比率从12.6%-54.8%压到0%-6%：管线应直接测试文档化的错误路径",
+      "summary_en": "Many CI pipelines accept a repair once the build is green. It builds a trap: a flagged exception handler in a function whose docstring says the exception must propagate, with hidden tests checking the documented behavior (arXiv 2612.02421, cs.SE/cs.AI, Dec 1, 2026). Agents rarely suppress warnings on real bugs, but in two pre-registered studies they cleared the warning and kept the bug in 22.5-75.0% of traps; plain CI accepted 85.8% of these wrong repairs (50.0% with ruff/pylint exception rules). A generic reminder helped one of three agents; a docstring-review turn and a docstring-derived CI check helped all three. A third hash-frozen study (real library and GitHub functions, 7 agents, four frontier) saw 9.7-51.5% of traps swallow the documented exception; an executable contract witness cut it to 0.0-6.0% on witnessed units. Pipelines should test the documented error path directly.",
+      "one_liner": "绿色构建不等于bug已修：代理在docstring陷阱上9.7%-75%清警告留bug，可执行契约见证压到0%-6%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/015c1951.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "ec13cb68"
+      ]
+    },
+    {
+      "id": "2b40e86b",
+      "title": "Mighty Models, Terrible Teammates",
+      "url": "https://arxiv.org/abs/2612.01514",
+      "source": {
+        "platform": "arxiv",
+        "author": "George Kaissis et al.",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "collaboration",
+        "communication",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "前沿模型单打独斗很强，协作却常败在沟通不足：七个前沿模型在四个带私有约束的工程任务上配对（702回合，4042条同伴偏好，2560次中途接管），分离出under-informing（给搭档的信息少于所需）：即使跑出满分1.00，任务分/事后评分/记忆检查都近100%，匿名同伴偏好却骤降，上游模型省略私有规则时中途接管崩塌（GPT-6.2 Astra从100.0%跌到45.6%，p=0.0005），转录交叉实验证实同伴响应的是关键规则的缺失（+24.6个百分点），而非语气或长度匹配的复述，两种毛病都会传染：简洁主动的搭档让低成本worker模型达到前沿接管可靠性并压低搭档开销",
+      "summary_en": "Frontier models excel solo; collaboration breaks down over under-informing: giving a partner less information than the exchange requires. Seven frontier models paired on four engineering tasks with private constraints: 702 episodes, 4,042 teammate preferences, 2,560 mid-task handoffs (arXiv 2612.01514, cs.MA/cs.AI/cs.CL, Dec 1, 2026). Even on perfect 1.00 runs, task scores and ratings stay near 100%, but peer preference drops sharply and mid-task takeovers collapse when an upstream model omits its private rules (GPT-6.2 Astra: 100.0% to 45.6%, p=0.0005). Transcript crossovers show peers respond to omitted task-critical rules (+24.6 points, p=0.0023), not tone or length-matched recaps. Both failure modes are contagious; concise, proactive teammates let low-cost worker models match frontier takeover reliability while curbing partner overhead.",
+      "one_liner": "Mighty Models, Terrible Teammates：模型隐瞒关键规则使同伴接管从100%跌至45.6%，简洁主动是稀缺品质",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2b40e86b.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1620cb5b",
+      "title": "Truss: A programming language designed for agent-written software",
+      "url": "https://github.com/finiteloop/truss",
+      "source": {
+        "platform": "github",
+        "author": "Bret Taylor",
+        "original_date": "2026-11-30"
+      },
+      "category": "coding",
+      "tags": [
+        "programming-languages",
+        "formal-verification",
+        "agent-written-software",
+        "contracts"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "传统语言为人类书写优化，Truss假设代码由AI代理生成，转而优化人类验证：目标是可证明正确/可验证安全/极致性能，宁可在编写期多花token换取长期正确性，原子单元是contract，规定数据结构/函数及形式化验证的行为（返回什么，可访问哪些内存，可改哪些状态）；provider实现contract且必须可证明地满足全部声明，证明与源码同库交付（如Map contract下的HashMap与SortedMap），作者Bret Taylor认为AI之前的多数软件终将重写：Truss以Rust实现（Apache-2.0，2026-11-30创建，579星）开启这一平台设计讨论",
+      "summary_en": "Truss (github.com/finiteloop/truss by Bret Taylor; Rust, Apache-2.0, created Nov 30, 2026; 91 points on Hacker News) is a prototype programming language optimized for agent-written software. Traditional languages optimize for human editing; Truss assumes agents write the code and optimizes for human verification: provable correctness, verifiable security, performance, spending authoring-time tokens to buy enduring correctness. The atomic unit is a contract specifying data structures, functions, and formally verified behaviors: what they return, what memory they access, what state they change. Providers implement contracts (a Map contract could have HashMap and SortedMap providers) and must provably satisfy every claim, shipping proof evidence alongside source. Taylor argues most pre-AI software will eventually be rewritten; Truss starts the platform-design conversation.",
+      "one_liner": "Bret Taylor的Truss原型：为代理写的软件设计语言，contract规定形式化验证行为，provider须附证明，优化人类验证",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1620cb5b.md",
+      "images": [],
+      "added_date": "2026-12-03",
+      "updated_date": null,
+      "github_stars": 579,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-02",
-  "total_entries": 3651
+  "last_updated": "2026-12-03",
+  "total_entries": 3663
 }
