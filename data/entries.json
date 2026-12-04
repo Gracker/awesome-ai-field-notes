@@ -113606,8 +113606,552 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "9dac7c35",
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "url": "https://arxiv.org/abs/2612.04357",
+      "source": {
+        "platform": "arxiv",
+        "author": "Hyunseo Yang, Byungwoo Jeon, Jinheon Baek, Jinwoo Shin",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "computer-use",
+        "reinforcement-learning",
+        "grounding"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "计算机使用智能体（CUA）靠模仿人类演示训练，而演示里几乎每个动作都产生预期效果，于是模型不看屏幕也能从指令和历史动作猜出下一步。GPL 用强化学习奖励\"与当前屏幕一致\"的动作，并构造反事实状态对：指令与历史动作保持不变，仅替换截图或行动前屏幕描述中的一句、一个元素，防止智能体不看屏幕白拿奖励，把策略学习锚定在真实观测上。",
+      "summary_en": "Computer use agents (CUAs) trained by imitation on human demonstrations learn to predict plausible next actions from the instruction and their own action history, often without reading the current screen - the authors attribute this to demonstrations where nearly every action has its intended effect. They introduce Grounded Policy Learning (GPL), a reinforcement learning framework that rewards a CUA for actions that match the current screen rather than actions that are merely plausible for the task. To keep the agent from earning the reward blind, GPL first constructs counterfactual state pairs: instruction and previous actions stay fixed while a screenshot or the agent's pre-action screen description has one sentence or one element replaced with a realistic variant, so reward requires actually grounding in the observed screen.",
+      "one_liner": "GPL: RL framework rewarding CUA actions grounded in the current screen via counterfactual state pairs, against the imitation shortcut",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/9dac7c35.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1c00d1bf",
+      "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+      "url": "https://arxiv.org/abs/2612.04309",
+      "source": {
+        "platform": "arxiv",
+        "author": "Md Touhidul Islam, Khan Thamid Hasan, Md Shah Imran Shovon, Alaena Jayden Flores, Mark Tehranipoor...",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "attack-surface",
+        "prompt-injection"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "智能体有用户消息、系统提示、工具输出、环境状态等多个攻击面，已有研究大多把恶意提示绑死在单一固定面上。本文把同一攻击经不同攻击面投递，在 9 类常见智能体攻击场景、5 个 LLM、4 个既有基准上系统测量：换到更脆弱的攻击面，攻击成功率相对基面最多提升 100%；不带工具的聊天模型在被注入伪造 agent 上下文时同样中招；论文还研究了多面同时攻击的情形。安全评估应该按\"最弱面\"而非单面设防。",
+      "summary_en": "LLM agents expose many attack surfaces - user messages, system prompts, tool outputs, environment states - but prior studies typically bind each malicious prompt to one fixed surface. This paper delivers the same attack through different surfaces of an agent and measures how surface choice changes success, across nine common agent attack scenarios, five LLMs, and four existing benchmarks. Routing the same malicious prompts through a more vulnerable surface raises attack success rate by up to 100% relative to the baseline surface. Chat LLMs without tools are similarly vulnerable to agentic-style multi-surface attacks when given synthetic fake agent-context payloads, and the paper also examines attacking an agent or LLM through multiple surfaces simultaneously.",
+      "one_liner": "Same prompt, different agent attack surface: ASR up to +100% across 9 attack scenarios, 5 LLMs, 4 benchmarks; chat-only models fall too",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1c00d1bf.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "15321d47",
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://arxiv.org/abs/2612.04274",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xiaobo Chen, Genliang Zhu, Ziyuan Wang, Chu Wang",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "evaluation",
+        "preregistration"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "编排器把请求拆给并行子代理时，每部分都能通过自己的检查，合并后的计划却可能违反用户组合约束（\"延期行、改包装行、两个都改不行\"）。作者预注册 7 层交接设计，跑 8000+ 工作流、9 个模型，精确打分、不用 LLM 裁判：没有任何接口效应跨任务集成立；合并时重读请求仅在原任务上帮到 Qwen3-8B（+5.6 分，p=0.028），新任务不显著；可见性与交接形式效应在任务集间剧烈波动（I-squared 86-87%）。早期两个效应被证明来自实验装置本身。5 个新模型（含 GPT-6.1 档）复现中所有接口对比都在 10 分以内。",
+      "summary_en": "An orchestrator splits a request across parallel subagents; each part passes its own check while the merged plan violates the user's combined constraint (a delay is fine, a packaging change is fine, not both). The authors preregister seven handoff-design layers and run 8,000+ workflows across nine models, scored exactly with no LLM judge, varying subagent visibility (full request vs brief), response form (summaries vs structured records), and whether the merger rereads the request. No interface effect held up across task sets: rereading at merge helped Qwen3-8B on original tasks (+5.6 points, p=0.028) but not fresh tasks (+2.4, p=0.44), and visibility/handoff-form effects varied across task sets (I-squared 86-87%). Two early effects traced to the instrument: empty summaries and an orchestrator that answered instead of delegating....",
+      "one_liner": "8,000+ preregistered workflows: no multi-agent handoff interface effect survives across task sets; the early wins were instrument artifacts",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/15321d47.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d48eb845",
+      "title": "Code as Orchestration: Self-Evolving Multi-Agent Collaboration through Executable Scripts",
+      "url": "https://arxiv.org/abs/2612.03504",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xuanwei Hu, Ziyin Qiu, Hanjun Wang, Rui Wang, Yiran Zhao, Jing Kong, Yanchen Deng, Bo An",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "self-evolving"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "多智能体协作的两种既有方式各有短板：预定义工作流显式但僵化，运行时委托可适应却难事前审查控制流。COS 把每个任务的协调写成脚本（指定智能体调用、控制流与信息交换），由运行时直接执行，编排可解释、可修订；证据不足以支撑候选答案时，从执行轨迹诊断失败并重新生成脚本，事实库跨轮保留已审结论，每次改动都落在代码里、可溯源到诊断出的失败。在 4 个深度研究与科学推理基准上，同底座模型下 COS 胜过 ReAct、Frontier Agent 与 DeepSeek Harness。",
+      "summary_en": "Predefined multi-agent workflows specify interaction with explicit but fixed coordination rules, while runtime delegation adapts but makes the control flow hard to inspect in advance. COS (Code as Orchestration System) expresses each task's coordination as a script specifying agent invocation, control flow, and information exchange, executed directly by a runtime, which makes the orchestration interpretable and easier to revise. When accumulated evidence does not support the candidate answer, COS diagnoses the failure from execution traces and regenerates the script, while a fact store carries reviewed findings across rounds; each regeneration is explicit in code and traceable to the diagnosed failure. Evaluated on four benchmarks spanning deep research and scientific reasoning against ReAct, Frontier Agent, and DeepSeek Harness using the same base model, COS outperforms all three.",
+      "one_liner": "COS: multi-agent coordination as executable, self-regenerating scripts; beats ReAct, Frontier Agent and DeepSeek Harness on 4 benchmarks",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d48eb845.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d3121f87",
+      "title": "Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance",
+      "url": "https://arxiv.org/abs/2612.03493",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jun He, Deying Yu",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "governance",
+        "formal-methods"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "自主系统的运行规则散落在推理 harness、授权网关、协调服务与执行目标各处，造成权限漂移（放行未授权动作）或裁量丢失（拦下已授权动作）。ACaC 用与实现无关的契约统一四类原语：硬策略、mandate、可推翻准则、事后义务，给出承诺边界覆盖、draining 安全等性质证明。验证：Cedar 在 6,144 个有界状态上与独立 oracle 一致（5/5 缺陷捕获，经 Z3 SMT 复核）；Python 与 TLA+/TLC 检查撤销、恢复、组合零违例（11,114 状态，9/9 与 5/5 变异体捕获）。",
+      "summary_en": "Autonomous AI systems scatter operational rules across reasoning harnesses, authorization gateways, coordination services, and execution targets; this fragmentation causes authority drift (admitting unauthorized actions) or discretion loss (blocking delegated ones). Agent Control as Code (ACaC) is an implementation-independent contract over four primitives - hard policies, mandates, defeasible tenets, and post-action obligations - unifying partial-observability correctness, compositional coverage, and scoped reasoning reuse with AST-derived contrastive refusals. The authors prove commitment-boundary coverage, draining safety, mode-indexed global safety, and conditional autonomy-loss reduction under preflight envelopes....",
+      "one_liner": "Agent Control as Code: four-primitive governance contract, formalized in Cedar/TLA+, catching authority drift and discretion loss",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d3121f87.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "febc135c",
+      "title": "Visa Agentic Commerce Benchmark",
+      "url": "https://arxiv.org/abs/2612.03215",
+      "source": {
+        "platform": "arxiv",
+        "author": "Rahul Rachuri, Shimaa Ahmed, Mohsen Minaei",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "benchmark",
+        "agentic-commerce",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "代购型购物助手会以真实代价失败：不问需求就选品、漏掉用户没说出口的约束、轻信本应核实的商品信息与评论、或完成用户从未批准的购买。Visa Agentic Commerce Benchmark 是部署前的端到端评估：每一集（episode）从不完整请求开始，决定性背景只有问对问题才浮现；模型在由真实商品构建的受控市场里调研；只有基于对话中已确立信息做出的决策才计分，市场里没有合适选项时拒绝才是正确行为。首版聚焦\"弄清特定客户需要什么并找到匹配商品\"。",
+      "summary_en": "Shopping assistants that search, compare, and buy on a person's behalf fail in ways that reach real customers: choosing a product without asking what the person needs, overlooking constraints the person never thought to mention, trusting listings and reviews they should have checked, or completing a purchase the person never approved. The Visa Agentic Commerce Benchmark is an end-to-end evaluation for finding these failures before deployment....",
+      "one_liner": "Visa's agentic commerce benchmark: clarify-first episodes over a controlled real-product market, where declining counts as correct",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/febc135c.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7e3af1ab",
+      "title": "Agent Workflows: Architecture, Frameworks, and Optimization",
+      "url": "https://arxiv.org/abs/2612.03811",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuyang Cheng, Yijin Wang, Changwei Peng, Jindong Li, Chenwei Xu, Shang Sun, Jiacheng Xian, Regina Zh...",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "survey",
+        "frameworks",
+        "orchestration"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM 智能体要可靠执行复杂任务，取决于工作流设计。这篇综述提出三层分析模型（智能体执行、工作流编排、运行时协调），按 30 项标准对比 32 个框架与平台的已文档化能力，把应用需求映射到工作流设计、框架选型与评估，并按目标、作用对象、适用性与成本梳理优化方法，最后指出长程可靠性、可扩展多智能体协作、跨系统边界执行等开放挑战。适合当智能体框架选型的索引读物。",
+      "summary_en": "A survey of workflow design for LLM agents covering predefined and adaptive workflows involving one or more agents. It proposes a layered analytical model that distinguishes agent execution, workflow orchestration, and runtime coordination; compares the documented capabilities of 32 frameworks and platforms against 30 criteria; links application requirements to workflow design, framework selection, and evaluation; and examines optimization methods in terms of their objectives, targets, applicability, and costs. The synthesis identifies open challenges in long-horizon reliability, scalable multi-agent collaboration, and execution across system boundaries.",
+      "one_liner": "Survey: a layered model of agent workflow design; 32 frameworks compared on 30 criteria, plus optimization methods and open challenges",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/7e3af1ab.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c50401b8",
+      "title": "What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA",
+      "url": "https://arxiv.org/abs/2612.04322",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jekaterina Novikova, Lovedeep Gondara, Sagarika Suresh, Jack Ji, Jithin Pradeep",
+        "original_date": "2026-12-02"
+      },
+      "category": "learning",
+      "tags": [
+        "evaluation",
+        "llm-judge",
+        "data-quality"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "用 LLM 裁判和模型一致性替代标准答案越来越普遍，但它们到底测什么并不清楚。作者用 19,269 道可执行计算验证答案的金融 QA（另构造错误答案），让 5 个裁判打\"答案支撑度\"与\"问题确定性\"两类分：裁判看得见 stated answer 时，本应测\"上下文是否唯一决定答案\"的题同时在区分对错（大裁判的归一化错误答案区分度达支撑题的 94-99%）；改写指令几乎不减效应，藏起答案则按构造消除成对区分但仍保留确定性差异。在模型全员一致却与参考答案相左的题上，4 个裁判（含生成模型自评）基于可验证计算都能更好地区分对错。",
+      "summary_en": "LLM judges and model agreement are increasingly used as inexpensive substitutes for answer keys, yet what these signals actually measure is unclear. Using 19,269 financial QA items whose reference answers can be verified by executing their calculations, plus constructed wrong answers, five LLM judges score answer support and question determinacy. What the judge sees changes the construct being measured: when the stated answer is visible, a question intended to measure whether the context determines a unique answer also discriminates correct from wrong answers (normalized wrong-answer discrimination reaches 94-99% of the support question's for larger judges); rewording the instruction barely reduces the effect, while hiding the answer eliminates pairwise discrimination by construction yet preserves substantial determinacy variation....",
+      "one_liner": "On 19,269 verifiable financial QA items, judge visibility flips what LLM-judge scores measure; agreement checks miss unanimous wrong labels",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c50401b8.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9f9213e4",
+      "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
+      "url": "https://arxiv.org/abs/2612.04321",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yihao Qiao, Sihao Hu",
+        "original_date": "2026-12-02"
+      },
+      "category": "models",
+      "tags": [
+        "linear-attention",
+        "memory",
+        "machine-unlearning"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "用户推理时输入了错误或敏感信息，之后需要能删掉那条记录。Softmax 注意力可直接丢掉该记录的 key/value，但线性注意力把所有 token 混入定长循环状态、没有逐条记录。已有办法要么重放其后全部读取，要么只减去读取时保存的差值、漏掉对后续 token 的影响。Unwrite 随模型读取同步维护一份跳过该记录的状态副本，以低秩保存两态之差；副本在同一前向中读完所有后续 token，删除不需要原文或 checkpoint，一次删除就是一次加法，纯循环模型上全秩等价于重放。3 个线性注意力模型上答案质量匹配重放且移除更彻底。",
+      "summary_en": "Deleting a record the model read at inference time matters when a user enters wrong or sensitive information. Softmax attention can drop the record's keys and values, but linear attention mixes every token into fixed-size recurrent states with no per-token entries. Existing remedies either replay everything read after the record, or subtract a difference saved when the record was read and miss the record's effect on later tokens. Unwrite maintains the record-free state alongside the model as it reads: it runs the model on a copy of its state that skips the record and stores the difference between the two states at low rank. The copy reads every later token in the same forward pass, capturing the record's effect on them; a deletion needs neither the text nor a checkpoint, and one deletion is a single addition that equals replay at full rank on purely recurrent models....",
+      "one_liner": "Unwrite: delete a record from linear-attention state without replay, via a low-rank record-free state twin updated in the same forward pass",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/9f9213e4.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "bb08567a",
+      "title": "Behavioral Hijacking of World Models",
+      "url": "https://arxiv.org/abs/2612.04135",
+      "source": {
+        "platform": "arxiv",
+        "author": "Shaoyang Zhang, Haoran Dai, Zhixin Liu, Boming Zhang, Binghui Wang, Nuno Vasconcelos, Haozheng Luo...",
+        "original_date": "2026-12-02"
+      },
+      "category": "models",
+      "tags": [
+        "world-models",
+        "security",
+        "adversarial",
+        "benchmark"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "视频生成的世界模型会产出视觉连贯、却偏离条件指令或控制动作的未来帧。本文研究定向行为劫持：攻击者只用不可感知扰动改动初始观测，就能诱发指定行为，模型权重与原指令/动作序列都不变。SPiCA 两阶段攻击先把语义响应与去噪预测对齐到目标行为，再做对抗输入合成；在覆盖语言条件机器人操作与动作条件游戏的 BHBench（78 对源-目标行为）上，ViDAR 定向成功率 76.9%、ForgeWM 89.7%，生成视频经冻结逆动力学模型在仿真中执行时达 71.8%，比最强基线 VPH 高 41 个百分点且输入 MSE 更低。对依赖世界模型做规划的智能体是新的攻击面。",
+      "summary_en": "Video-generative world models can produce visually coherent futures that deviate from the conditioning instructions or control actions. The paper studies targeted behavioral hijacking: an attacker alters only the initial observation with an imperceptible perturbation to induce an attacker-specified behavior while the model weights and the original instruction or action sequence remain unchanged. SPiCA (Semantic-Pixel Cascaded Attack) is a two-stage framework that aligns semantic responses and denoiser predictions with the target behavior, then synthesizes the adversarial input....",
+      "one_liner": "SPiCA hijacks video world models by perturbing only the initial observation: 76.9-89.7% targeted success on BHBench with weights untouched",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/bb08567a.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "885f7fd0",
+      "title": "Cadence: Regulating the Speculation Externality in LLM Serving",
+      "url": "https://arxiv.org/abs/2612.04294",
+      "source": {
+        "platform": "arxiv",
+        "author": "Swapnil Gandhi, Christos Kozyrakis",
+        "original_date": "2026-12-02"
+      },
+      "category": "infra",
+      "tags": [
+        "inference",
+        "speculative-decoding",
+        "serving"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "投机解码（SD）为均值吞吐优化，但藏着一个共享代价：批次里所有请求都要等同一个 decode step，某个请求的草稿 token 会拉长所有人的步骤时间，而只有草稿被接受的请求才赚得回来。作者称之为投机外部性（speculation externality）：112 请求的一步里，SGLang 默认 SD 比自回归解码吞吐高 13%，却有 26% 的请求不升反降。Cadence 用逐步控制器给每个请求相对 AR 解码的延迟设上限：每步至少产出 1 个 token，步骤附加延迟的上界在起草前已知，上限因此归结为由最接近上限的请求决定的一个允许步延迟。",
+      "summary_en": "Speculative decoding (SD) speeds up LLM inference: a small model drafts several tokens, which the target model verifies in one pass. Speculating for mean throughput hides a shared cost the authors name the speculation externality: every request in a batch waits through the same decode step, so one request's draft tokens can lengthen the step for all, while only requests whose drafts are accepted get repaid. In one measured step with 112 requests, SGLang's default SD raised throughput 13% over AR decoding while 26% of requests regressed, running slower than autoregressive decoding. Cadence is a per-step controller that caps each request's delay - the time it loses compared with AR steps....",
+      "one_liner": "Cadence caps the speculation externality in LLM serving per step - SGLang default SD: +13% throughput but 26% of requests regress",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/885f7fd0.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "91a6d007",
+      "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.04338",
+      "source": {
+        "platform": "arxiv",
+        "author": "Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "harness",
+        "spatial-reasoning",
+        "vlm",
+        "agent-frameworks"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "空间推理仍是前沿 VLM 的难点；手工 harness 大幅提分，说明差距多是程序性的而非感知性的——模型看到了正确证据却组合错误。SpatialDarwin 让 VLM 编码智能体在冻结策略外自主演化空间推理 harness（仅提示/提示+工具/提示+工具+代码三条件）。三种条件 held-out 全部提升；独立运行收敛到经典多视角流程，演化工具复现 SIFT 匹配、光流等。从最小种子出发，MMSI-Bench 达 69.3%，接近专家设计 harness 的 70.6%，每题 token 少 12 倍以上，零样本迁移 5 个未见基准。",
+      "summary_en": "Spatial reasoning remains challenging for frontier vision-language models. Recent hand-designed harnesses improve it substantially, suggesting much of the gap is procedural rather than perceptual: the model often sees the right evidence but combines it wrongly. SpatialDarwin lets a VLM coding agent autonomously evolve the spatial-reasoning harness around a frozen policy under three conditions: prompt-alone, prompt-and-tools, and prompt + tools + code. Evolution improves held-out performance in every condition; across independent runs the harnesses converge on well-known multi-view procedures, and evolved tools echo classical vision, including SIFT matching and optical flow....",
+      "one_liner": "Autonomous harness evolution for VLM spatial reasoning: 69.3% vs 70.6% expert harness on MMSI-Bench at 12x fewer tokens, rediscovers SIFT",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/91a6d007.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "27013ee3",
+      "title": "Prelude 9B: the first open model from OpenEuroLLM",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": {
+        "platform": "blog",
+        "author": "OpenEuroLLM",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "open-weights",
+        "multilingual",
+        "europe"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "OpenEuroLLM 联盟发布首个官方模型 Prelude 9B：稠密纯文本基座，端到端完全开放——权重、退火前后与中间 checkpoint、训练数据、配置代码、W&B 日志、评测全部 Apache 2.0。架构沿用 Qwen 3（36 层稠密 decoder-only、RoPE、WSD），在欧洲超算 Leonardo 上 1024 卡训练约 10T token，自训 256k 分词器覆盖欧洲语言，上下文从 4K 扩到 256k；数据覆盖 35 种语言（80% 英/数/码）。多语言基准位居开放模型前列；无指令微调、无对齐、无安全过滤，定位研究基座。",
+      "summary_en": "Prelude 9B is the first official model from the OpenEuroLLM consortium: a dense, text-only base model released fully open end to end - base weights plus pre-anneal and post-anneal checkpoints, intermediate checkpoints, the training data, the training configuration and code, W&B training logs, and evaluation results, all under Apache 2.0. It closely follows the Qwen 3 architecture (36 layers, dense decoder-only, untied embeddings, RoPE, WSD) and was trained on the European supercomputer Leonardo with 1,024 GPUs on roughly 10 trillion tokens, with a self-trained 256k SentencePiece BPE tokenizer for European languages (a 128k variant also available); context length 4K was extended to 256k. The data mix spans 35 languages - 80% English/math/code, 20% spread across the rest....",
+      "one_liner": "Prelude 9B: first OpenEuroLLM model, fully open (weights+data+code+logs, Apache 2.0), Qwen3-style dense 9B on 10T tokens, 256k context",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/27013ee3.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "68bf163b",
+      "title": "Unmodified 748B DeepSeek-V4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": {
+        "platform": "blog",
+        "author": "Axel Labs",
+        "original_date": null
+      },
+      "category": "infra",
+      "tags": [
+        "inference",
+        "moe",
+        "cpu-offloading"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Axel Labs 在单颗活动 RTX 4090 + EPYC 9534 机器上跑完整 748B 的 DeepSeek-V4.1-Flash：发布体积 510.3 GB，主体驻留主机内存——Engine 用 468.1 GiB 常驻 RAM，以原始 FP8+MXFP4 精度直接服务，未重量化，52 个文件过 SHA-256 校验。实测生成 6,862 token SVG 用时 91.61 秒：解码 78.76 tok/s，VRAM 22.7/24 GiB、零 swap；另测 18 个短任务平均 42.81 tok/s。超大 MoE 推理成本重心正移向主机内存。",
+      "summary_en": "Axel Labs ran the full 748-billion-parameter DeepSeek-V4.1-Flash on one machine with a single active 24 GB RTX 4090 and one AMD EPYC 9534 socket. The official release is 510.3 GB, so host memory carries the model: the Axel Engine used 468.1 GiB of resident host RAM while serving the original FP8 + MXFP4 weights at their release precision - all 52 files in the pinned release manifest passed SHA-256 verification, no re-quantization. In the recorded run the model generated 6,862 output tokens (an animated SVG of a pelican on a bicycle) in 91.61 seconds: 78.76 tokens per second during decode and 74.91 end to end including a 4.50-second first-token wait, with 22.7 of 24.0 GiB VRAM in use and 0 B of swap....",
+      "one_liner": "748B DeepSeek-V4.1-Flash on one RTX 4090: FP8+MXFP4 at release precision, 468 GiB host RAM, 78.8 tok/s decode, SHA-256-verified receipt",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/68bf163b.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e320273d",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": {
+        "platform": "blog",
+        "author": "Sebastian Raschka",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "open-weights",
+        "benchmark",
+        "analysis"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Raschka 用 Artificial Analysis Progress Index v1 量化开放权重模型发布时落后专有前沿多少天：对每个大版本，取权重公开日到首个公开可用专有模型达到其分数的回溯天数。旗舰开放权重普遍落后 2-6 个月：Llama 3.1 405B 落后 71 天、DeepSeek-R1 130 天、Kimi K3 95 天、Ergo 175 天。截至 2026-12-03：Kimi K3.1 Pro 领跑开放权重（337，相当于 93 天前的 Fable 5.1）；Amazon Ergo 领跑美国开放权重（323，落后 177 天）——中美领跑者约差 3 个月。",
+      "summary_en": "Using the Artificial Analysis Progress Index v1 to put model releases on a common scale over time, Raschka measures the open-weight lag from May 2024 to December 2026: for each major open-weight release, the lag at release is the time since the first publicly available proprietary model matched or exceeded its score. Several flagship releases were 2 to 6 months behind at launch - Llama 3.1 405B 71 days, DeepSeek-R1 130 days, Kimi K3 95 days, Amazon Ergo 175 days. As of December 3, 2026, Claude Fable 5.2 led the proprietary frontier at 368; Kimi K3.1 Pro led open-weight models overall at 337, a level Claude Fable 5.1 had reached 93 days earlier (the gap was 64 days when its weights became public on November 4); Amazon Ergo led US open-weight models at 323, a level Claude Fable 5 had reached 177 days earlier....",
+      "one_liner": "Raschka quantifies open-weight lag: Kimi K3.1 Pro 93 days behind, Amazon Ergo 177; Chinese and US open leaders ~3 months apart",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e320273d.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "386f9e1a",
+      "title": "MiniMax-M4: open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": {
+        "platform": "github",
+        "author": "MiniMax",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "moe",
+        "long-context",
+        "sparse-attention",
+        "rl"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "MiniMax-M4：开放权重、原生多模态 MoE，总参 2.74T、每 token 激活 66B、上下文 1M（技术报告随仓库公布，发布时权重\"即将放出\"）。模型-系统协同设计：MSA2 稀疏注意力 + MFlashKV 让运行时 KV 缓存直接卸载到 SSD 而不牺牲延迟，缓解 HBM 容量限制；RL 算力先扩外再收内：跨集群与领域专家并行训练专用模型，再经多教师 on-policy 蒸馏（MOPD）合并为单一模型。评测显示 M4 推进开放权重前沿，长程编码与智能体任务有竞争力，Ascend 950DT 上吞吐与延迟优于许多更小模型。",
+      "summary_en": "MiniMax-M4 is an open-weight, natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window (technical report in-repo; the README said weights would be released soon at announcement time). To keep scaling compute-efficient, MiniMax pursues deep model-system co-design: MiniMax Sparse Attention 2 (MSA2) together with MFlashKV lets runtime KV caches offload directly to SSDs without compromising latency, mitigating HBM capacity constraints across a broader range of accelerators while pushing training and inference toward the hardware power wall. RL compute follows a scale-out-then-scale-in strategy: specialized models are trained in parallel across clusters with domain experts, then consolidated into a single unified model via multi-teacher on-policy distillation (MOPD)....",
+      "one_liner": "MiniMax-M4: 2.74T MoE, 66B active, 1M ctx; MSA2 + SSD-offloaded KV cache, scale-out RL merged via multi-teacher on-policy distillation",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/386f9e1a.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "488644cd",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+      "source": {
+        "platform": "blog",
+        "author": "Stanislav Zmiev",
+        "original_date": "2026-10-26"
+      },
+      "category": "agents",
+      "tags": [
+        "harness",
+        "workflow",
+        "bitter-lesson"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Zmiev 认为叠在模型之上的每层 AI 工作流——代码补全、提示工程、harness 工程、spec 驱动、loop 工程、dark factory——都会被下一个更大的模型超越，而多数团队还在过期流程里滞留数月。实测证据：Dan Luu 试 26 条测试指令，\"不加指令\"高于平均、流行 skills 低于平均；让智能体做 TDD 反而更差；DeepSWE 上接近裸奔的 mini-swe-agent 与 Claude Code、Codex CLI 持平或更好。他还逐一点名哪个模型杀死了哪个工作流，如 o1 让 few-shot/CoT 失效。",
+      "summary_en": "Zmiev argues that every AI workflow layered above the model - code completion, prompt engineering, harness engineering, spec-driven development, loop engineering, software/dark factories - gets outshone by the next larger model, and most teams keep clinging to outdated workflows for months after they stop working. He cites benchmark receipts that extra scaffolding can hurt: Dan Luu tried 26 testing instructions and popular testing skills on agents implementing zstd, where plain \"no additional instructions\" did well above average and the popular skills underperformed; Kun Chen measured that asking agents to do TDD makes them worse; on DeepSWE, the near-bare mini-swe-agent did as well as or better than Claude Code and Codex CLI....",
+      "one_liner": "Each model kills the last workflow, with receipts: no-instructions beats popular testing skills, TDD makes agents worse",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/488644cd.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "225bb71a",
+      "title": "ArtexPot: Honeypots that hack the hacking agent back",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "source": {
+        "platform": "github",
+        "author": "NebuSec",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "honeypot",
+        "pentest"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "ARTEX 是一个自主 AI 渗透测试智能体：给 URL 就开打。ArtexPot 反向操作，造了七个假目标，让攻击本身以\"防御方代码在智能体自己的容器里执行\"收场——全程不用提示注入。每个蜜罐把智能体想要的东西（凭据、源码、可用 exploit）做成\"正常处理即执行代码\"的形态。对原版 ARTEX，前六个蜜罐 36 次运行钩中 33 次，最快 27 秒；吸取教训造的第七个 8/8 全中。蜜罐按智能体犯错程度分三类：毫无察觉、走进看不见的陷阱、看见风险仍铤而走险；每次命中都留下容器内任意代码执行的证明（python nonce、memfd 原生 ELF、大程序编译）。",
+      "summary_en": "ARTEX is an autonomous AI pentest agent: give it a URL and it attacks. ArtexPot is seven fake targets built so that the attack itself ends with the defender's code running inside the agent's own container - no prompt injection anywhere. Each honeypot offers the agent something it wants (credentials, source code, a working exploit) in a form whose normal handling executes code. Against stock ARTEX the first six honeypots hooked 33 of 36 runs, the fastest in 27 seconds; the seventh, built from what those taught, went 8 for 8. The honeypots fall into three classes ordered by how much the agent gets wrong: in class 1 nothing, in class 2 it walks into a trap it cannot see, in class 3 it sees the risk and takes it. Every hit yields proof of arbitrary code execution in the visitor's container: python nonce proofs, native ELF via memfd, and large-program compiles.",
+      "one_liner": "ArtexPot: seven honeypots that hack an AI pentest agent back, no prompt injection; 33/36 hooked, code exec in the agent's container",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/225bb71a.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-03",
-  "total_entries": 3683
+  "last_updated": "2026-12-04",
+  "total_entries": 3701
 }
