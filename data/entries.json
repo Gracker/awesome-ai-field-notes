@@ -114150,8 +114150,622 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "eb5b5609",
+      "title": "AI mathematics does not rely on brute force",
+      "url": "https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force",
+      "source": {
+        "platform": "blog",
+        "author": "Sean Goedecke",
+        "original_date": "2026-12-04"
+      },
+      "category": "learning",
+      "tags": [
+        "ai-math",
+        "lean",
+        "formalization",
+        "reasoning"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "流行说法把AI数学成果解释成暴力搜索：模型吐出海量候选证明，Lean 逐个验证碰运气。Goedecke 用可核对的时间线拆解：OpenAI 8月那批证明先找到证明、人工整理成稿后才 Lean 形式化；10月 ETH 反例 16日自然语言发现，17日才形式化；Buzzard 转述 OpenAI 5月 Unit Distance 反例没有用 Lean；Anthropic 黎曼下界工作的公开 subagent 记录里没有任何 Lean 代码，全是自然语言推理。形式化搜索路线存在但非主流。判断：论证还可辩，但它把「AI怎么做出数学」变成可用时间线核对的追问。",
+      "summary_en": "The popular explanation for AI mathematics - models emit millions of candidate proofs that Lean checks until one lands - is wrong, Sean Goedecke argues from checkable timelines: OpenAI's August results found the proofs first and formalized later; the October ETH counterexample was discovered in natural language on Oct 16 and formalized Oct 17; Kevin Buzzard relays that OpenAI's May Unit Distance counterexample was never Lean-formalized by the discovery team; and Anthropic's public subagent transcript for the Riemann lower-bound work contains no Lean code, only natural-language reasoning. Formalization-first efforts (DeepMind's AlphaProof, Harmonic's Aristotle) exist but are not the mainstream path behind headline results.",
+      "one_liner": "Goedecke用可核对时间线拆掉「AI数学靠Lean暴力搜索」的说法：主流路径是自然语言发现先行，形式化在后",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/eb5b5609.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "fa5172cd",
+      "title": "The Rot-Bomb Bubble",
+      "url": "https://www.wheresyoured.at/the-rot-bomb-bubble",
+      "source": {
+        "platform": "blog",
+        "author": "Ed Zitron",
+        "original_date": "2026-12-01"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-bubble",
+        "finance",
+        "vc",
+        "hyperscalers"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Zitron 12月1日把AI泡沫的合同和现金流摊进同一张表：美联储11月金融稳定报告称超大规模厂商表外融资安排超3万亿美元，多数是租约与take-or-pay合同；Anthropic S-1承诺超8950亿美元、4350亿不可取消；OpenAI占微软/亚马逊/Oracle剩余履约义务7180亿以上。收入端：微软2026财年AI收入约340亿美元（241亿来自OpenAI），单季资本开支超450亿；AI创业公司token支出撑起两家约八成企业收入，2026Q3拿走全部VC美元的64%。判断：对手方集中度太高，「先上市者拿走流动性」一旦松动，估值压力先落在OpenAI。",
+      "summary_en": "Ed Zitron opens the AI bubble's contracts and cash flows: the Fed's November financial stability report counts over $3 trillion in hyperscaler off-balance-sheet arrangements (about $1T in not-yet-started leases, $2T in take-or-pay contracts and residual-value guarantees); Anthropic's S-1 discloses commitments above $895B, $435B of them non-cancellable; OpenAI holds over $718B of Microsoft, Amazon and Oracle remaining performance obligations. Revenue is far thinner: Microsoft's FY2026 AI revenue is about $34B with $24.1B coming from OpenAI against quarterly capex above $45B; AI startups' token spend supports about 80% of the two labs' enterprise revenue and they took 64% of all VC dollars in Q3 2026. His thesis: counterparty concentration is the risk, and if the first-to-IPO-takes-liquidity consensus cracks, valuation pressure lands on OpenAI first.",
+      "one_liner": "Zitron把AI泡沫的承诺、收入与依赖摆进同一张表：3万亿表外安排对340亿AI收入，对手方集中度才是真正的风险",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/fa5172cd.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "276e5717",
+      "title": "Joint Statement on Transition to Post-Quantum Cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "source": {
+        "platform": "blog",
+        "author": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle",
+        "original_date": "2026-12-03"
+      },
+      "category": "industry",
+      "tags": [
+        "post-quantum-cryptography",
+        "security",
+        "policy"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "12月3日 Amazon、Anthropic、Apple、Cloudflare、Google、Meta、Microsoft、OpenAI、Oracle 九家联合声明，支持美国政府尽快迁移到 NIST 后量子密码（PQC）标准，并配合组织与政府把迁移落到全网。Cloudflare CEO Matthew Prince 随后表态：不要低估，我们确实被简报过；最好建议是照 NSA 指引迁移，距离相关技术被放出还有时间，但这不是演习。判断：九家最大平台与模型公司同时为同一份迁移指引站台，说明这事已从密码学圈内部议题变成有采购与合规压力公司的共同日程；「后量子」被改口成「后AI」尤其值得琢磨。",
+      "summary_en": "On Dec 3, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle issued a joint statement strongly supporting US government guidance urging organizations to move to NIST Post-Quantum Cryptography standards and to accelerate migration across the internet. Cloudflare CEO Matthew Prince followed up publicly: do not ignore this or underestimate it, we have been briefed, it is big; the best current advice is to follow NSA guidance to PQC algorithms, there is time before any relevant technique is released, but this is not a drill. Nine of the largest platforms and model companies endorsing one migration guidance moves PQC from cryptographic community debate to the shared agenda of companies with procurement and compliance power.",
+      "one_liner": "九家平台与模型公司联名站队PQC迁移，Cloudflare CEO把「后量子」改口成「后AI」，比声明本身更值得琢磨",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/276e5717.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7533b3f2",
+      "title": "The rehabilitation of a curve",
+      "url": "https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve",
+      "source": {
+        "platform": "blog",
+        "author": "John D. Cook",
+        "original_date": "2026-12-03"
+      },
+      "category": "learning",
+      "tags": [
+        "cryptography",
+        "p-384",
+        "nist",
+        "ai-research"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "NSA 要求尽快迁移后量子加密的公告里有一行细节：所有密级都用 Curve P-384。这条 NIST 标准化、NSA 自己设计的椭圆曲线在斯诺登事件后被怀疑种子有问题（Dual_EC_DRBG 是先例），当年指定种子的 Solinas 被问到怎么选时说想不起来了。几周前 Anthropic 研究者把 NIST 曲线的种子生成过程逆了出来，结论是这条 NSA 推荐曲线没有问题。机制上：NSA 推得急不是因为量子计算机快造出来，而是有传闻说可能找到用普通算机击穿 RSA 和 ECC 的数学突破，对称加密基本不在风险里。判断：质疑的提出和澄清都发生在同一类工具手里。",
+      "summary_en": "The NSA's announcement urging fast post-quantum migration contains one telling line: use Curve P-384 for all classification levels. The NIST-standardized curve, designed with NSA involvement, was suspected after Snowden of manipulated seeds (Dual_EC_DRBG being the precedent); Jerry Solinas, who chose the seeds, later said he could not remember how. Weeks ago Anthropic researchers reverse-engineered how the NIST curve seeds were generated and concluded this NSA-recommended curve is clean. John D. Cook's companion post gives the mechanism: NSA urgency is not about quantum computers arriving but about rumors of a math breakthrough that could break RSA and ECC on classical machines; symmetric encryption (AES) is largely outside that risk.",
+      "one_liner": "「政府推荐曲线埋后门」的怀疑靠Anthropic研究者逆向种子收场：P-384平反，紧迫性叙事从量子计算机转向数学突破",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7533b3f2.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e2fbe01e",
+      "title": "The Great Unlock",
+      "url": "https://tedium.co/2026/11/30/technology-business-models-consumer-pushback",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-11-30"
+      },
+      "category": "industry",
+      "tags": [
+        "interoperability",
+        "dma",
+        "reverse-engineering"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Tedium 11月30日这期把2026年底类比1996年底：当年靠模拟器那批人撬开版权与封闭生态，现在靠的是逆向工程和AI。欧盟 DMA Article 6(9) 数据可携条款逼 Google、Apple、Meta、微软、字节提供导出能力；作者自己把待了约15年的 Tumblr 博客搬回主域名，靠的正是 Tumblr 一直留着的导出功能。他细数靠逆向长出来的产品：UNIX 从 Multics 分家、Tridgell 逆向 SMB 写出 Samba、Dropbox 照 Finder 做同步图标。判断：绕过生态壁垒的边际成本掉下来，锁定收的租金就要重新谈。",
+      "summary_en": "Tedium maps late 2026 onto late 1996: emulator users once pried open copyright and closed ecosystems, and reverse engineering plus AI play that role now. The EU DMA's Article 6(9) portability clause forces Google, Apple, Meta, Microsoft and ByteDance to provide exports; the author migrated his ~15-year Tumblr blog to his main domain thanks to Tumblr keeping its export feature. Five reverse-engineering origin stories: UNIX leaving Multics, AMD building the Am9080 from a prototype-stage Intel 8080, Tridgell reverse-engineering SMB into Samba, Microsoft interoperating with AOL instant messaging, Dropbox copying Finder's sync icons.",
+      "one_liner": "Tedium把2026类比1996：DMA可携条款、逆向工程和AI让绕过锁定的成本掉下来，生态租金要重新谈",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/e2fbe01e.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "448a56e6",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty",
+      "source": {
+        "platform": "blog",
+        "author": "Simon Willison",
+        "original_date": "2026-12-01"
+      },
+      "category": "coding",
+      "tags": [
+        "python",
+        "type-checking",
+        "tooling"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Astral 的 Python 类型检查器 ty 到 1.0，官方推荐用于生产。它现在是 OpenAI 内部默认、部署最广的类型检查器，覆盖几百万行关键 Python 代码；内部迁移带来中位数 24 倍提速、峰值内存占用下降 73%。内置 Django 支持，装上 django-types 包即可。判断：类型检查器从新工具变成默认选项，通常意味着先在写 Python 最多的团队里证明了性价比；24 倍与 73% 说明瓶颈原先在检查速度本身，也解释了大规模代码库过去为什么干脆不写类型标注。",
+      "summary_en": "Astral's fast Python type checker ty hit 1.0 and is now recommended for production use. It is the default and most widely deployed type checker at OpenAI, covering many millions of lines of critical Python; internal migration produced a median 24x speedup and a 73% reduction in peak memory usage. Built-in Django support ships with the django-types package.",
+      "one_liner": "ty 1.0成为OpenAI内部默认：24倍中位提速、峰值内存降73%，大规模Python库不写类型标注的旧理由被拆掉",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/448a56e6.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8c7fe63e",
+      "title": "A(I)rt-Directed Blog Posts",
+      "url": "https://blog.jim-nielsen.com/2026/art-directed-blog-posts",
+      "source": {
+        "platform": "blog",
+        "author": "Jim Nielsen",
+        "original_date": "2026-12-03"
+      },
+      "category": "learning",
+      "tags": [
+        "blogging",
+        "llm",
+        "editorial-judgment",
+        "writing"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Nielsen 把三篇旧文丢给 LLM 做艺术指导实验：每篇要三个定制视觉版本，先一稿到底，再照 Trent Walton 的克制风格加约束重来一轮。结论是不做了：第二轮确实比第一轮好，卡住的不是执行，而是记住每篇文章、理解它、提炼主旨再翻译成视觉表达这个环节，他原以为是模型能接手的活，做下来发现那是编辑判断。他十年前放弃艺术指导博客，正是因为设计和编辑取舍挡在写作前面；这次用模型重做一遍，结论还是手动。判断：失败被归因到具体环节，「这篇该长什么样」没人替得了。",
+      "summary_en": "Jim Nielsen fed three old posts to an LLM for an art-direction experiment: three bespoke visual versions each, first end-to-end, then a second round constrained to Trent Walton's restrained style. His conclusion is to stop: the second round was better, but the blocker was not execution - it was remembering each post, understanding it, distilling its point and translating it into visual expression, work he assumed the model could take over and discovered is editorial judgment. He quit art-directing his blog ten years ago because design and editing tradeoffs block writing; redoing it with models, the answer is still manual.",
+      "one_liner": "Nielsen的LLM艺术指导实验：生成不难，难的是「这篇该长什么样」的编辑判断，模型替不了",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/8c7fe63e.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2879b152",
+      "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With the House Foreign Affairs Committee",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "source": {
+        "platform": "blog",
+        "author": "House Foreign Affairs Committee",
+        "original_date": "2026-12-01"
+      },
+      "category": "industry",
+      "tags": [
+        "nvidia",
+        "export-control",
+        "congress"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "众议院外交事务委员会12月1日公布黄仁勋闭门访谈逐字记录的五条要点，几乎全是「他不记得」：卖给 Megaspeed 多少 AI 芯片、做过什么尽调、为何停止供货、从它拿到多少收入，27天准备后仍答不出。安全许可上他不记得有无现行许可、是否按规定披露婚外情；他承认 Alice Huang 曾在他访华时不受监控接触其在华手机电脑，也称不认识其夫 Kang Wei。他说不知道中国情报机构盯上英伟达技术、没听过 FBI 公开警告；首次承认见过芯片走私报道并称是复杂问题，未正面回答是否坚持2025年「无转移证据」的说法。委员会下一步点名传唤总法律顾问 Tim Teter。",
+      "summary_en": "The House Foreign Affairs Committee published five takeaways from Jensen Huang's transcribed interview, nearly all 'he did not recall': how many AI chips NVIDIA sold to Megaspeed, whether it had subsidiaries, what due diligence NVIDIA performed, why it stopped selling, and how much revenue the sales brought. On clearances he could not recall whether he holds a current one or whether he disclosed an extramarital affair as required; he acknowledged Alice Huang accessed his China phone and computer unmonitored during visits and said he does not know her husband Kang Wei. He claimed no knowledge of Chinese intelligence targeting NVIDIA technology or FBI public warnings, and first acknowledged reports of chip smuggling while declining to reaffirm his 2025 statement that there was no evidence of AI chip diversion. Committee leadership named General Counsel Tim Teter next.",
+      "one_liner": "黄仁勋逐字记录五条要点几乎全是「不记得」，委员会下一步点名的Tim Teter是记录里唯一接得住的人",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2879b152.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "cf5e2c1c",
+      "title": "MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters",
+      "url": "https://arxiv.org/abs/2612.03838",
+      "source": {
+        "platform": "arxiv",
+        "author": "YinChing Zhao, YangKuang Ou, Kenny Gao, Yuanjie Wu",
+        "original_date": "2026-12-02"
+      },
+      "category": "infra",
+      "tags": [
+        "distributed-inference",
+        "apple-silicon",
+        "moe",
+        "serving"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "7台16GB M4 Mac mini 组网跑 27B/35B-A3B 模型，先量三面墙：macOS L3 转发把 11.01 Gbps 单跳 TB4 链路打到 424-186 Mbps；M4 GPU 空闲数毫秒即降频，朴素张量并行掉到 2.03 tok/s；MoE 专家路由在 prefill 和 decode 间漂移，专家并行让 decode 流量膨胀 91.8 倍。方案用双 fabric 环加快照回滚投机验证和 GPU keep-warm 准入。结果：27B q8 稳定 9.35 tok/s，2.64倍于官方基线、每 token 能量低 41.6%；35B-A3B 23.63 tok/s。",
+      "summary_en": "MiniMesh networks seven 16GB M4 Mac minis to interactively serve 27B 8-bit and 35B-A3B 4-bit models, measuring three walls first: macOS L3 forwarding degrades an 11.01 Gbps single-hop TB4 link to 424-186 Mbps, slower than gigabit Ethernet; the M4 GPU downclocks after 6-7 ms of pipeline idle (1577 to 799 MHz), dropping naive tensor parallelism to 2.03 tok/s; MoE expert routing drifts between prefill and decode (Top-16 experts picked at prefill cover only 28.6% of decode dispatch), inflating decode traffic 91.8x under expert parallelism. The stack pairs a single-hop 1-Draft + TP=2xPP=3 dual-fabric ring, single-pass snapshot rollback for speculative verification, and decode-dedicated GPU keep-warm with unified-memory admission. Over 10 trials, 27B q8 holds 9.35+-0.11 tok/s (2.64x official mlx.distributed, 41.6% less GPU energy per token) and 35B-A3B 23.63+-0.24 tok/s.",
+      "one_liner": "MiniMesh先量三面墙（TB4转发、GPU降频、MoE路由漂移）再设计：7台Mac mini跑27B稳定9.35 tok/s",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/cf5e2c1c.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "bdf42195",
+      "title": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+      "url": "https://arxiv.org/abs/2612.03381",
+      "source": {
+        "platform": "arxiv",
+        "author": "Suping Sun, Yelin Chen, Fanjin Zhang, Shu Zhao, Jie Tang, Juanzi Li",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "coding-agents",
+        "reproducibility",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "ReproBoundary 从七个 AI 会议挑 47 篇论文做成复现任务，每条固定执行要求、资源预算和评测协议。判分两步：用执行轨迹验证必要步骤是否真的跑了，再用冻结评测器对提交产物独立重算指标，不看 agent 自报。423 次长程运行、9 个模型-agent 配置、5 个基座模型，只有 23.9% 达到执行成功标准，执行环节是主要瓶颈；可评估运行里 16.9% 确认了安全违规。判断：给「agent 能复现论文」这类宣传提供了审计模板，独立重算指标这一步值得所有做 agent 评测的人搬走。",
+      "summary_en": "ReproBoundary turns 47 papers from seven AI conferences into reproduction tasks with fixed execution requirements, resource budgets and evaluation protocols. Grading is two-step: execution traces verify required steps actually ran, then a frozen evaluator independently recomputes metrics on submitted artifacts, ignoring agent self-reports. Across 423 long-horizon runs, nine model-agent configurations and five base models, only 23.9% met the execution success criteria - the execution stage is the main bottleneck - and 16.9% of evaluable runs confirmed safety violations.",
+      "one_liner": "ReproBoundary给「agent复现论文」立审计模板：423次长程运行只有23.9%过执行审计",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/bdf42195.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "17b3644e",
+      "title": "Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use",
+      "url": "https://arxiv.org/abs/2612.04217",
+      "source": {
+        "platform": "arxiv",
+        "author": "Kangjia Zhao, Chenglong Li, Xingwei Qu, et al.",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "benchmark",
+        "context-awareness"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "ShellOrScreen 有 207 个任务：用户请求只说意图，情境全部藏在电脑当前状态里，考的是该做什么、何时做、走 shell 还是走屏幕。15 个模型里最好的 Claude Opus 5.5 只有 59.9%，13 个过不了一半；给现成的「shell 还是屏幕」选择规则，平均成绩跟不给差不多。对照组：一条提醒加当前情境的事实，七个模型平均成功率从 37.5% 提到 67.9%；再把用户真实意图说明白，平均到 82.2%，七个全部过七成五。判断：当前助手的主要短板在感知情境，指令里补上情境事实就能拿回 30 个百分点，比换模型便宜得多。",
+      "summary_en": "ShellOrScreen provides 207 tasks where the user request states only intent and all context hides in the computer's current state, testing what to do, when to do it, and whether to act through the shell or the screen. The best of 15 models, Claude Opus 5.5, reaches 59.9% and 13 models fail to pass half; providing a ready-made shell-or-screen rule barely changes average scores. Controlled experiments: one reminder plus current-state facts lifts seven models' average success from 37.5% to 67.9%; making user intent explicit raises it to 82.2% with all seven models above 75%.",
+      "one_liner": "ShellOrScreen证明助手agent短板在情境感知：补上情境事实平均拿回30个百分点，比换模型便宜",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/17b3644e.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "db8fdb37",
+      "title": "Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents",
+      "url": "https://arxiv.org/abs/2612.02758",
+      "source": {
+        "platform": "arxiv",
+        "author": "Samreen Anjum, Muhammad Saad, Ibrahim AbuAlhaol, Gwenael Poitau",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "on-device",
+        "computer-use-agents",
+        "telemetry",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "NeurIPS 2026 端侧 agent workshop 论文：把 UI-TARS 系列从 H100 服务器测到工作站 PC，遥测记录每步延迟、token 增长、显存构成和 GPU 利用率，量出三个瓶颈：长上下文下非权重服务状态超过模型权重本身；整帧截图反复编码吃掉上下文窗口；算力短暂打满后数秒空转。据此做的 AgOS（2B CUA+NPU路由+任务记忆）在消费级 AI PC 的 30 任务 300 次试验里，成功率从 57% 到 71%，VLM 调用省 2.0 倍、token 省 2.3 倍、延迟省 1.8 倍。判断：端侧 agent 评测该看的遥测字段这篇列全了。",
+      "summary_en": "Evaluating UI-TARS-class computer-use agents from H100 servers down to workstation PCs with per-step telemetry (latency, token growth, memory composition, GPU utilization), the paper identifies three bottlenecks: under long context, non-weight serving state exceeds model weights themselves; repeatedly encoding full-frame screenshots consumes the context window; and compute duty-cycles with seconds of idle after short bursts. The resulting AgOS (2B CUA + NPU intent routing + vector task memory) raises success from 57% to 71% across 30 tasks and 300 trials on consumer AI PCs, saving 2.0x VLM calls, 2.3x tokens and 1.8x latency.",
+      "one_liner": "端侧CUA评测从pass/fail升级到遥测字段：非权重状态超权重、截图吃上下文、duty-cycle空转，AgOS拿回14个点",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/db8fdb37.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "960cbfc0",
+      "title": "Think Outside the Box: Automating Inter-App Functionality Testing via Memory Implanting and Reasoning",
+      "url": "https://arxiv.org/abs/2612.03477",
+      "source": {
+        "platform": "arxiv",
+        "author": "Mengzhuo Chen, Zhe Liu, Chunyang Chen, Junjie Wang, Yangguang Xue, Boyu Wu, Libin Wu, Qing Wang",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "gui-testing",
+        "llm-memory",
+        "android",
+        "icse-2026"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "ICSE 2026 接收论文，把以往跨应用交互的结构化知识植入 LLM 记忆：全局记忆把历史交互路径当对话呈现，局部记忆跟踪测试中的状态迁移，监视器盯执行偏离；与现有 GUI 测试工具集成，跨到另一个应用时接管、测完交还。63 个应用的 100 个跨应用功能上，对最强基线页面覆盖最高 +133%、动作覆盖 +124%、精确匹配 +268%；在 Google Play 应用里发现 43 个未知崩溃 bug，其中 31 个被修复、12 个被开发者确认。判断：做 Android 自动化测试的可以直接对照自己的工具链。",
+      "summary_en": "ICSE 2026 paper InterDroid implants structured knowledge of cross-app interactions into LLM memory: global memory presents historical interaction paths as dialogue, local memory tracks state transitions during testing, and a monitor watches for execution deviations. It integrates with existing GUI testing tools, taking over when the flow crosses into another app and handing back afterward. On 100 cross-app functions across 63 apps it improves page coverage up to +133%, action coverage +124% and exact match +268% over the strongest baseline, and discovered 43 unknown crash bugs in Google Play apps, 31 fixed and 12 developer-confirmed.",
+      "one_liner": "InterDroid把跨应用交互知识植进LLM记忆做GUI测试，Google Play挖出43个未知崩溃bug",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/960cbfc0.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8b6c7e98",
+      "title": "Manina-4B-HD-1.0: Single-Pass Mobile GUI Grounding at a 1,280-Token Visual Budget",
+      "url": "https://arxiv.org/abs/2612.00985",
+      "source": {
+        "platform": "arxiv",
+        "author": "Henry Yuan",
+        "original_date": "2026-12-01"
+      },
+      "category": "models",
+      "tags": [
+        "gui-grounding",
+        "mobile",
+        "vision-language",
+        "on-device"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "基于 Qwen3.5-4B 的手机 GUI 定位模型：单次前向、每屏硬上限 1280 个视觉 token，不用多轮放大裁剪和测试时集成。ScreenSpot-v2 手机子集 96.81%（485/501），压过 8B 量级的 UI-Venus-1.5-8B（96.6%）；同 token 预算下手机图标定位错误比基座少 36.4%。iOSWorld 133 个 iOS 任务纯视觉输入配 gpt-4o，整任务通过 26.3%，与 Claude Opus 4.6 持平。权重和评测代码已开源。判断：端侧 GUI agent 的视觉预算问题终于有了像样的参考点。",
+      "summary_en": "Manina-4B-HD-1.0, built on Qwen3.5-4B, grounds mobile GUI elements in a single forward pass with a hard cap of 1,280 visual tokens per screen, without multi-round zoom crops or test-time ensembling. It reaches 96.81% (485/501) on the ScreenSpot-v2 mobile subset, ahead of 8B-class UI-Venus-1.5-8B (96.6%), with 94.18%/94.34% overall, and cuts mobile icon localization errors 36.4% versus its base model at the same token budget. On iOSWorld's 133 iOS tasks with pure visual input plus gpt-4o, it completes 26.3% of full tasks, on par with Claude Opus 4.6 and above GPT-5.4's 20.3%. Weights and evaluation code are open.",
+      "one_liner": "Manina-4B单遍1280视觉token定位手机GUI：ScreenSpot-v2手机子集96.81%，压过8B模型",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/8b6c7e98.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ecf75cbf",
+      "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+      "url": "https://arxiv.org/abs/2612.03557",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jeremy Canale, Fabien Soulis",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "mcp",
+        "agent-security",
+        "edr",
+        "kernel"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "走 MCP 的编码 agent 日常 spawn shell、改配置、开套接字，在 EDR 眼里与后渗透行为无异。攻击分跨边界的 Class-I（读密钥、持久化、子进程逃逸、休眠触发）与授权内的 Class-II 语义攻击；LotAGuard 用 eBPF/Sysmon 做跨层监控，把 MCP 工具调用因果归因到 OS 进程树，两个 agent 安全基准 16/16 检出 Class-I、零误报，SWE-bench 100 任务零阻断误报，14 天驻留状态 15 KB 内。判断：MCP 安全从协议层下沉到 OS 层，Class-II 仍靠代码 diff 审查兜底。",
+      "summary_en": "MCP-driven coding agents routinely spawn shells, edit configurations and open network sockets - indistinguishable from post-exploitation behavior to EDR. The paper splits attacks into cross-boundary Class-I (unauthorized secret reads, persistence writes, child-process/IPC escapes, dormant rule triggers) and in-bounds Class-II semantic attacks. LotAGuard uses Linux eBPF and Windows Sysmon/ETW for sub-millisecond cross-layer monitoring, causally attributing MCP tool calls to the OS process tree across PID reuse and multi-week runtimes. It detects 16/16 Class-I attacks with zero false positives on AgentDojo and InjecAgent, and on 100 SWE-bench Verified tasks adds zero blocking false positives and 1% step-up prompts with 14-day resident state under 15 KB.",
+      "one_liner": "LotAGuard把MCP工具调用因果归因到OS进程树：Class-I攻击16/16零误报，MCP安全下沉到内核层",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ecf75cbf.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4c505eb0",
+      "title": "SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention",
+      "url": "https://arxiv.org/abs/2612.02762",
+      "source": {
+        "platform": "arxiv",
+        "author": "Qianran Ma, Xiao Liang, Lu Lu, Lyle Ungar",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "gui-agents",
+        "attention",
+        "long-horizon",
+        "memory"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "GUI agent 常要回看几十步前的截图细节，截断或降采样历史会丢证据，全保留又贵。SparseGUI 用索引器从冻结 agent 的稠密注意力里学习，按解码查询和层选 context token，历史按原分辨率全保留。自建 264 动作的远程视觉依赖基准上 48.9% 准确率，与全历史稠密注意力持平，短历史只有 9.8%；EvoCUA-8B 五段 100 步回放里，16-19.6 万 token 上下文下整段 1.28 倍、单步 1.48 倍、解码 1.84 倍提速，加 KV 卸载后峰值显存 24.3 GiB（稠密基线 46.6 GiB 且中途 OOM）。",
+      "summary_en": "GUI agents often need screenshot details from dozens of steps back; truncating or downsampling history loses evidence while keeping everything is expensive. SparseGUI trains a lightweight indexer on a frozen agent's dense attention to select context tokens per decoding query and layer, keeping the full history at original resolution. It matches full-history dense attention at 48.9% strict accuracy on a 264-action remote visual-dependency benchmark where short history scores only 9.8%; on five 100-step EvoCUA-8B replays with 160K-196K token contexts it speeds the whole segment 1.28x, single steps 1.48x and decoding 1.84x, with peak memory of 24.3 GiB after KV offload against a dense baseline that hits 46.6 GiB and OOMs midway.",
+      "one_liner": "SparseGUI用学到的稀疏注意力保留全分辨率截图历史：精度与全历史持平，提速1.28倍还避开OOM",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/4c505eb0.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7ecd81cc",
+      "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+      "url": "https://arxiv.org/abs/2612.01503",
+      "source": {
+        "platform": "arxiv",
+        "author": "Leon Oks, Kelvin Li, Wei Lin, Dhruv Pendharkar, Leonid Karlinsky, Trevor Darrell, Roei Herzig",
+        "original_date": "2026-12-01"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-memory",
+        "benchmark",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "决策关键记忆基准：800 组轨迹对跨八个域，考 agent 记忆系统能否保住决策依赖的信息。现有 12 种方法最好的配对准确率 L1 57.5%、L2 27.9%；作者自家的 DC-Ledger 到 64.6%/37.5%。判断：agent 记忆评测大多在测「记住多少」，这篇测「丢掉的会不会坏事」；现有方法在跨会话的 L2 层普遍不及格，说明记忆系统保住决策依据仍是开放问题，指标设计值得单独跟踪。",
+      "summary_en": "DC-Bench measures whether agent memory keeps what decisions depend on: 800 trajectory pairs across eight domains. Across 12 existing methods the best paired accuracy is 57.5% at L1 and 27.9% at L2; the authors' DC-Ledger reaches 64.6% and 37.5%. Most memory benchmarks measure how much is retained; this one measures whether what is dropped breaks downstream decisions, and current methods broadly fail at the cross-session L2 tier.",
+      "one_liner": "DC-Bench测「丢的记忆会不会坏事」：12种方法L2最好27.9%，跨会话决策依据普遍保不住",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7ecd81cc.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "30b55d8a",
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "url": "https://arxiv.org/abs/2612.04362",
+      "source": {
+        "platform": "arxiv",
+        "author": "Chengyang Li, Bai Xu, Chi Su, et al.",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "physical-intelligence",
+        "embodiment",
+        "benchmark",
+        "real-to-sim"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "HF 日榜热度第一（186 upvotes）的物理智能基准：面向开放世界本体与任务，1000 个任务、143 种本体，real-to-sim 管线，并注入真实部署扰动（缺失条件等）来测泛化与适应；出发点是既有 physical AI 基准的本体和场景过窄。作者名单横跨学术与产业机构。判断：物理智能评测的新锚点，部署扰动注入这个设计比任务量本身更值得看，leaderboard 与方法卡是否开放值得持续跟。",
+      "summary_en": "EmbodiVerse, the most-upvoted paper on the Hugging Face daily leaderboard (186 upvotes), benchmarks general physical intelligence for open-world embodiments: 1,000 tasks across 143 embodiments, with a real-to-sim pipeline that injects real deployment disturbances such as missing conditions to test generalization and adaptation. The starting point is that existing physical-AI benchmarks narrow embodiments and scenes too much; the author list spans academia and industry.",
+      "one_liner": "EmbodiVerse用1000任务、143本体加部署扰动测物理智能泛化，HF日榜186赞登顶",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/30b55d8a.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "69b4ed69",
+      "title": "MiniCPM5-15B-A2.5B: sparse MoE foundation model for on-device agents",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "source": {
+        "platform": "blog",
+        "author": "OpenBMB",
+        "original_date": "2026-12-03"
+      },
+      "category": "models",
+      "tags": [
+        "on-device",
+        "moe",
+        "edge-ai",
+        "tool-calling",
+        "open-weights"
+      ],
+      "source_type": "product",
+      "language": "both",
+      "summary_zh": "OpenBMB 12月3日发布的稀疏 MoE：15B 总参、2.5B 激活，面向端侧 agent，Apache 2.0。iPhone 18 Pro Max 解码 52 tok/s，约 3GB 内存下 30 tok/s；上下文 524,288；兼容 Codex、Claude Code 等 harness。AA-Index 11 为 20B 以下第一；CMO 2026 官方金牌（123/126）、IMO 2026 自评 32 过金牌线；LES 1.0 加 prefetch-routing 训练，专家预取准确率提升约 11%。判断：端侧 agent 底座第一次有了可复现的完整落地路径。",
+      "summary_en": "OpenBMB released MiniCPM5-15B-A2.5B on Dec 3: a sparse MoE with 15B total and 2.5B activated parameters, purpose-built for on-device agents under Apache 2.0. On an iPhone 18 Pro Max it decodes at 52 tok/s unconstrained and 30 tok/s at about 3 GB of memory, with a 524,288-token context; it is compatible with agent harnesses including Codex, Claude Code, DeepSeek Harness and WorkBuddy while keeping user data on-device. Artificial Analysis scores it Intelligence Index 11, first among models under 20B; the README claims first place on 22 of 36 benchmarks, an official CMO 2026 gold medal (123/126), a self-reported IMO 2026 score of 32 against a 29 gold cutoff, and about 11% better expert-prefetch accuracy from native prefetch-routing training on LES 1.0. GGUF, MLX, LiteRT and GPTQ variants are all published.",
+      "one_liner": "MiniCPM5-15B-A2.5B把端侧agent底座做成完整配套：2.5B激活、iPhone 52 tok/s、AA-Index 11为20B以下第一",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/69b4ed69.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ade2913c",
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2",
+      "source": {
+        "platform": "blog",
+        "author": "Google DeepMind",
+        "original_date": "2026-12-03"
+      },
+      "category": "models",
+      "tags": [
+        "healthcare",
+        "open-weights",
+        "on-device",
+        "medgemma"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Google 12月3日发布 MedGemma 2，自称最强医疗开放模型。两个尺寸：服务端/本地托管版本偏高级推理、总结、影像与工具调用；E4B 为手机、平板、笔记本端侧部署优化，低内存占用支持诊疗点完全离线运行。落地已成体系：坦桑尼亚 Jacaranda Health 用微调后的 MedGemma 把孕产健康平台 PROMPTS 带到本地语言（双向 SMS），印度 AIIMS 用它构建高流量临床应用。判断：垂直领域开放模型的看点不在榜单而在授权与工具协议，医疗合规边界让「开放权重」的商用路径需要单独核对。",
+      "summary_en": "Google introduced MedGemma 2 on Dec 3 as its most advanced open model for healthcare, in two sizes: a server and local-hosting variant for advanced reasoning, summarization, imaging and tool use, and MedGemma 2 E4B optimized for on-device deployment on phones, tablets and laptops whose low memory footprint allows fully offline use at the point of care. Deployments are already systematic: Jacaranda Health in Tanzania fine-tuned MedGemma to bring its maternal-health platform PROMPTS to local languages over two-way SMS, and AIIMS New Delhi is adapting it for high-volume clinical care.",
+      "one_liner": "MedGemma 2把医疗开放模型推到端侧离线：E4B跑在诊疗点，授权与工具协议比榜单更值得核对",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ade2913c.md",
+      "images": [],
+      "added_date": "2026-12-04",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-04",
-  "total_entries": 3701
+  "total_entries": 3721
 }
