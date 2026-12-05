@@ -114980,8 +114980,504 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "ddf319a5",
+      "title": "TensorLean: Formal Verification of Production GPU Kernels Finds 66 Unknown Bugs",
+      "url": "https://arxiv.org/abs/2612.05654",
+      "source": {
+        "platform": "arxiv",
+        "author": "Wei Qiang, Ganxiang Yang (co-first), Yi Rong, Ronghui Gu",
+        "original_date": "2026-12-03"
+      },
+      "category": "infra",
+      "tags": [
+        "formal-verification",
+        "gpu-kernels",
+        "ptx",
+        "compilers"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "形式验证第一次做到生产级 GPU kernel：验编译后的 PTX 而非源码，在形式化 PTX 语义上建符号 happens-before 图，证无数据竞争和终止，把并发执行归约成有限的顺序执行，再用 SMT 按实数语义证功能正确，归纳舍入界把保证延伸到真实浮点 PTX。覆盖 FlashAttention-2/3/4、DeepGEMM、Liger Kernel 全部 143 个 kernel 共 2078 实例：1180 个证出正确，888 个里挖出 66 个此前未知的正确性 bug 并已上报。判断：AI 框架底层「测得多、证得少」被撕开口子，kernel 生态远比想象中不稳。",
+      "summary_en": "TensorLean verifies compiled PTX rather than source code: on formalized PTX semantics it builds a symbolic happens-before graph, proves data-race freedom and termination, reduces concurrent execution to a finite set of sequential executions, proves functional correctness with SMT over real-number semantics, then extends the guarantee to real floating-point PTX with inductive rounding bounds. Across all 143 kernels (2,078 instances) of FlashAttention-2/3/4, DeepSeek DeepGEMM and LinkedIn Liger Kernel, 1,180 instances are proven correct and 66 previously unknown correctness bugs were dug out of the remaining 888, all reported to developers. Formal PTX semantics and the reliability proofs are mechanized in Lean 4.",
+      "one_liner": "TensorLean把形式验证做到生产级GPU kernel：143个kernel里证出1180实例正确、挖出66个未知bug",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ddf319a5.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "906f91ea",
+      "title": "HarnessTax: How Coding-Agent Harnesses Drive Cost More Than Success Rates",
+      "url": "https://arxiv.org/abs/2612.05657",
+      "source": {
+        "platform": "arxiv",
+        "author": "Melissa Z. Pan, Shuo Yang, Negar Arabzadeh, Wei-Lin Chiang, Ion Stoica, Matei Zaharia",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "coding-agents",
+        "evaluation",
+        "cost",
+        "harness"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "首次系统量化 coding agent harness 对成本和成功率的影响：八个模型放进 Claude Code、Codex、Pi 三个 harness，跑 SWE-bench 和 Terminal-Bench。固定模型时 harness 对成功率影响很小、对成本影响巨大：Claude Fable 5 在 Terminal-Bench 4.0 上走 Claude Code 花的钱是 Pi 的 2.1 倍，成功率测不出差距。多出的钱在每次调用都重发的提示、工具定义和上下文里；给 Codex 开 subagent 成本涨 3 倍而成功率不动。判断：比成绩先问用的哪个 harness、花了多少钱。",
+      "summary_en": "First systematic quantification of how coding-agent harness components affect cost versus success rate: eight models in three production harnesses (Claude Code, Codex, Pi) across SWE-bench Lite, Terminal-Bench 2.0/4.0 and Terminal-Bench Science 0.1. With the model fixed, harness choice barely moves success rates but moves cost enormously: Claude Fable 5 on Terminal-Bench 4.0 costs 2.1x more via Claude Code than via Pi with no statistically detectable success gap, and the four-tool Pi sits on the cost-success Pareto frontier on every benchmark. The extra spend lives in system prompts, tool definitions and accumulated context resent on every model call, including tools the model never invokes; enabling subagents for Codex triples Terminal-Bench 2.0 cost at flat success rate.",
+      "one_liner": "HarnessTax量化coding agent harness：成功率几乎不动、成本差2.1倍，钱烧在每次重发的提示和工具定义上",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/906f91ea.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0c2eb826",
+      "title": "Compose: Microsoft's Contract-Driven Coding Agents Coordinate a 350-Repo Code Migration",
+      "url": "https://arxiv.org/abs/2612.06202",
+      "source": {
+        "platform": "arxiv",
+        "author": "Pantazis Deligiannis, Rahee Ghosh Peshawaria, Gabriela Martinez Sanchez, Galen Hunt",
+        "original_date": "2026-12-03"
+      },
+      "category": "coding",
+      "tags": [
+        "code-migration",
+        "coding-agents",
+        "cross-repo",
+        "contracts"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Microsoft 发布的大规模代码迁移系统，管的是跨仓库协调这个最贵的部分：用户指令先固化成记录迁移目标和约束的契约，各仓库由 coding agent 做上下文相关的修改；Compose 收集每个仓库的改动和验证证据，把重复出现的编辑聚成组、相关组聚成簇供跨仓库审查，审查意见进入下一轮用户授权的迭代。十个历史开源迁移六个第一轮满足全部核心要求，其余四个靠审查反馈完成；内部 350 个仓库的 parser SDK 迁移第一轮 285 个过构建和语料回归，再两轮收尾；4036 次编辑最终聚成 11 个编辑组。判断：迁移瓶颈从写代码移到跨仓库审查，重复编辑聚组是审查能扩展的关键。",
+      "summary_en": "Microsoft's Compose attacks the most expensive part of large-scale code migrations: cross-repo coordination. User intent is first fixed into a contract recording migration goals and constraints; coding agents make context-appropriate changes per repository; Compose collects each repo's edits and verification evidence, clusters recurring edits into groups and related groups into clusters for cross-repo review, and feeds review feedback into the next user-authorized iteration. Six of ten historical open-source migrations met all core requirements in the first round and the rest finished with review feedback; Microsoft's internal 350-repo parser SDK migration passed builds and corpus regression in 285 repos on round one and wrapped up in two more; 4,036 edits ultimately clustered into 11 edit groups.",
+      "one_liner": "Compose用契约加agent协调350仓库迁移：4036次编辑聚成11组，瓶颈从写代码移到跨仓库审查",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/0c2eb826.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "575e16d3",
+      "title": "Cancellation Is Not Reclamation: Agent Evaluation Containers Outlive Cancellation",
+      "url": "https://arxiv.org/abs/2612.04803",
+      "source": {
+        "platform": "arxiv",
+        "author": "You Liu, Quanchao Lu",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-evaluation",
+        "containers",
+        "resource-management",
+        "benchmarking"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "盯 agent 评测环境的资源边界：取消一个容器不等于它真的被回收。用操作级契约记录对比 15 个执行组件和 8 个测量场景，OpenSandbox Docker 上的受控实验独立复现并扩展了取消滞留现象：18 次主试验里，12 次正常销毁和已知 ID 的对照全部在返回后首次检查就确认容器消失，而 6 次在后端已受理、ID 还没送回时取消的创建，容器全部存活超过 30 秒；默认生命周期的过期回收约 600 秒。同一组对比还显示更快的获取可能伴随更大的预留容量，rollout 提速不等于全周期提速。判断：「任务结束」和「资源回收」是两个时刻，大评测的清理路径和成本核算要按事件边界分开设计。",
+      "summary_en": "Cancelling a container does not mean it is actually reclaimed in agent evaluation environments. Comparing 15 execution components and 8 measurement scenarios via operation-level contract records, controlled experiments on OpenSandbox Docker independently reproduce and extend cancellation stranding: across 18 main trials, all 12 normal destroys and known-ID controls confirmed container disappearance on first check after return, but all 6 creations cancelled after backend acceptance yet before the ID was returned survived past 30 seconds, with default-lifecycle expiry reclamation around 600 seconds. The same comparison shows faster acquisition can come with larger reserved capacity, so rollout speedup is not whole-cycle speedup.",
+      "one_liner": "取消的容器没死：agent评测里6次取消创建全部存活超30秒，默认过期回收约600秒才轮到",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/575e16d3.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f9e38f95",
+      "title": "Reflex: Real-Time Serving for Interactive World Models with KV Rollback and GPU Borrowing",
+      "url": "https://arxiv.org/abs/2612.05223",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xiaoxiao Jiang, Hanfeng Lu, Wei Wang",
+        "original_date": "2026-12-03"
+      },
+      "category": "infra",
+      "tags": [
+        "world-models",
+        "serving",
+        "gpu-scheduling",
+        "kv-cache"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "世界模型按用户实时控制连续生成视频，难点成对：新会话要立刻拉起 worker 又不能拖慢首播，提前生成的播放缓冲又会被控制变化作废。运行时层用 GPU 间 RDMA 并行权重传输加本地 all-gather 拉起新 worker，控制变化时 stage 边界暂停加 KV 原地回滚，GPU 借用走三步序列并行转换；调度层把新会话在活跃与启动中的 worker 间路由压首块时间。32 卡 H800 跑 LingBot-World 2.0（14B）：首块时间最多降 44.0%，播放卡顿比降 66.3%，动作到画面延迟降 65.3%。判断：KV 回滚和三步 GPU 借用都是能直接搬的部件。",
+      "summary_en": "Interactive world models continuously generate video under live user control, and their serving difficulties come in pairs: new sessions must spin up workers without hurting first-chunk latency, while prefetched playback buffers get invalidated by control changes. The runtime layer brings up new workers with inter-GPU RDMA parallel weight transfer plus local all-gather, pauses at stage boundaries with in-place KV rollback on control changes, and performs GPU borrowing via three-step sequence-parallel transforms; the scheduler routes new sessions between active and starting workers to compress first-chunk time. On 32 H800 GPUs running LingBot-World 2.0 (14B): first-chunk time drops up to 44.0%, playback stall ratio 66.3%, action-to-frame latency 65.3%.",
+      "one_liner": "Reflex给交互式世界模型做实时服务：KV原地回滚加三步GPU借用，首块时间最多降44%",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/f9e38f95.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1b6765a1",
+      "title": "XPool: GPU-as-Capacity Tiering for Sparse-Attention KV Histories",
+      "url": "https://arxiv.org/abs/2612.05921",
+      "source": {
+        "platform": "arxiv",
+        "author": "Donghua Jiang, Yuqing Yang, Yangjia Hu, Wei Liu, Kai Liu, Jianchen Zhu",
+        "original_date": "2026-12-03"
+      },
+      "category": "infra",
+      "tags": [
+        "kv-cache",
+        "sparse-attention",
+        "memory-tiering",
+        "inference"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "稀疏注意力省了每步计算和 KV 读取，但完整 KV 历史照存，长上下文下 HBM 先耗尽；GPU-as-Cache 方案里 GPU 条目和 DRAM 副本重复，HBM 涨了也换不来可用容量。XPool 稳态下每个主 KV 条目只存一层，容量从 C 扩到 C+G；用图内 Token 级 KV 管理器（prefill 热度放置、桶驱逐等）配 PCIe 管理器，把回写召回挪出关键路径。八卡节点上 HY4 和 DeepSeek-V3.2：活跃 decode batch 最大 3.44 倍，对同引擎 GPU-only 吞吐高 62.6%。判断：GPU-as-Capacity 的范式替换值得精读。",
+      "summary_en": "Native sparse attention saves per-step compute and KV reads but still stores the full KV history, so HBM runs out before compute on long contexts; existing GPU-as-Cache schemes duplicate entries between GPU cache and host DRAM, so adding HBM buys no usable capacity. XPool keeps only one layer per primary KV entry at steady state, expanding capacity from C to C+G with linear HBM scaling; an in-graph token-level KV manager (prefill-hotness placement, bucket eviction, MoE window swap on the index-shared layer) pairs with a PCIe manager (pause gating, chunking, dual streams) to move the bidirectional writeback-recall chain off the critical path. On an 8-GPU node with HY4 and DeepSeek-V3.2: active decode batch up to 3.44x, throughput 62.6% higher than the same engine GPU-only, and 1.46x concurrency / 2.51x throughput over SGLang+HiSparse.",
+      "one_liner": "XPool把KV分层从GPU-as-Cache换成GPU-as-Capacity：每条目只存一层，活跃decode batch最大3.44倍",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/1b6765a1.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "151163e7",
+      "title": "Shape-Aware Operator Placement: A 3,000-Line Rockchip NPU Backend for llama.cpp",
+      "url": "https://arxiv.org/abs/2612.05714",
+      "source": {
+        "platform": "arxiv",
+        "author": "Hanzhang Ma et al. (8 authors)",
+        "original_date": "2026-12-03"
+      },
+      "category": "infra",
+      "tags": [
+        "on-device",
+        "npu",
+        "llama-cpp",
+        "inference"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "端侧 CPU+NPU 异构 SoC 跑 LLM，矩阵乘性能随张量几何大幅波动，NPU 还受可寻址内存限制。两段式框架：先对每个唯一 MM 几何在 CPU 和 NPU 配置上画像，再在内存预算内挑实例上 NPU，同几何共享的激活缓冲也计入。落在 llama.cpp 的 3000 行 Rockchip NPU 后端，支持细粒度放置和多核 NPU 执行。18 组模型-量化对上，形状感知放置对先来先服务平均 prefill/decode 吞吐 +32.9%/+20.2%，对纯 CPU +253.8%/+12.6%。判断：端侧 NPU 收益的关键不在把算子丢给 NPU，而在逐形状排座。",
+      "summary_en": "On CPU+NPU heterogeneous SoCs running LLMs, matmul performance swings wildly with tensor geometry and accelerator configuration, and NPUs face addressable-memory limits. A two-stage framework first profiles every unique matmul geometry across CPU and NPU configurations, then selects instances for the NPU within a memory budget, accounting for activation buffers shared by same-geometry matmuls. It lands as a 3,000-line Rockchip NPU backend for llama.cpp supporting fine-grained placement, multi-core NPU execution and memory layout management. Across 18 model-quantization pairs, shape-aware placement averages +32.9%/+20.2% prefill/decode throughput over shape-agnostic first-come-first-serve and +253.8%/+12.6% over pure CPU, winning every pair (accepted at DATE 2027).",
+      "one_liner": "llama.cpp上3000行Rockchip NPU后端：端侧NPU收益关键在逐形状排座，prefill吞吐对纯CPU最高+253.8%",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/151163e7.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c0671400",
+      "title": "SPACE: Auxiliary-Model-Free Fine-Grained Credit Assignment for GUI-Agent RL",
+      "url": "https://arxiv.org/abs/2612.05569",
+      "source": {
+        "platform": "arxiv",
+        "author": "Run Liu et al. (9 authors)",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "gui-agents",
+        "reinforcement-learning",
+        "credit-assignment",
+        "mobile"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "长程 GUI 任务里 outcome GRPO 会把成功 rollout 的错误动作一起强化、失败 rollout 的有用步骤一起惩罚；现成步级过程奖励要加辅助模型，且给合理规划和错误执行记一样的分。SPACE 不加辅助评分模型：按任务进度跨步记分（See/Plan），再用每步内视觉执行反馈校准动作更新（Act）。自建 844 个可执行状态检查的 GUI 任务，四个移动基准上训练稳定在 4B，成功率对 GRPO 平均 +14.3（4B）和 +5.7 点（9B），9B 超过全部对比模型已报告成绩，代码数据开源。判断：移动 GUI agent 的 RL 训练开始有可复用配方。",
+      "summary_en": "Outcome GRPO on long-horizon GUI tasks reinforces wrong actions inside successful rollouts and punishes useful steps inside failed ones, while identical group returns zero out all advantages; off-the-shelf step-level process rewards require auxiliary models and still score sound planning and erroneous execution alike. SPACE adds no scorer model: it credits steps across task progress from online-rollout evidence (See/Plan), then calibrates per-step action updates with visual execution feedback (Act). On a self-built suite of 844 GUI tasks with executable state checks, training is stable at 4B across four interactive mobile benchmarks; task success rate rises +14.3 points (4B) and +5.7 points (9B) over GRPO on average, the 9B model beats all reported baselines, and code and training data are open.",
+      "one_liner": "SPACE给GUI agent RL做细粒度记分不加辅助模型：844个GUI任务，成功率对GRPO平均+14.3点",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c0671400.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0cb717be",
+      "title": "FoveaFocus: Training-Free Test-Time Scaling Lifts GUI Grounding by Up to 18 Points",
+      "url": "https://arxiv.org/abs/2612.05094",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zihang Li, Kean Shi, Baobao Chang",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "gui-grounding",
+        "test-time-scaling",
+        "vlm",
+        "multimodal"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "高分辨率界面上的 GUI grounding，单遍预测有区域级歧义和点击不准，朴素裁剪放大又会切掉消歧用的远处标签。FoveaFocus 是训练自由的测试时扩展：只用冻结模型预测的坐标，聚类全屏采样点击得候选区，每簇密度形变在放大局部行列的同时保留全屏上下文，局部验证加一致性门控细化深度。四个冻结 backbone（7B-32B）上，ScreenSpot-Pro 最高 +18.47 点（Qwen3-VL-32B 到 76.79%），OSWorld-G 最高 +7.06 点，代码开源。判断：不微调就能抬 grounding，对端侧小模型尤其有意义。",
+      "summary_en": "GUI grounding on high-resolution screens suffers region-level ambiguity and imprecise clicks with single-pass prediction, while naive crop-and-zoom cuts away the distant labels needed for disambiguation. FoveaFocus is a training-free test-time scaling method: using only coordinates predicted by the frozen model, it clusters full-screen sampled clicks into candidate regions, applies per-cluster density warping that magnifies local rows and columns while preserving full-screen context, and gates refinement depth with local verification plus consistency checks. Across four frozen backbones (7B-32B, open and API), ScreenSpot-Pro rises up to +18.47 points (Qwen3-VL-32B-Instruct to 76.79%, non-reasoning GPT-6 Luna to 72.55%) and OSWorld-G up to +7.06 points; code is open source.",
+      "one_liner": "FoveaFocus不动权重抬GUI grounding：ScreenSpot-Pro最高+18.47点，冻结模型加测试时扩展",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/0cb717be.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "db66edfc",
+      "title": "Afterglow: Test-Time Detection of Visually Triggered Backdoors in GUI Agents",
+      "url": "https://arxiv.org/abs/2612.05190",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zhifang Zhang et al. (7 authors)",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "gui-agents",
+        "backdoor-detection",
+        "security",
+        "test-time"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "GUI agent 直接在用户设备上执行，视觉触发的后门能让它执行攻击者指定的动作，而干净步和触发步在扰动稳定性、注意力集中度上都分不开。作者量的是视觉证据持续性（VEP）：把截图注意力强压之后，后门动作的证据还在（对无截图基线的对数似然增益为正），正常动作的证据会消退。Afterglow 据此做测试时检测：不重训、不需要有毒样本，对预测的动作类型和点击在多个抑制因子下算 VEP，用一小撮无标注干净步定参考界、标准化分数并校准阈值，异常高的步在执行前标记给人审。多基准、多攻击、多架构多规模上比现有检测器更可靠。判断：GUI agent 部署前的安检第一次有了不动权重方案，VEP 值得记下。",
+      "summary_en": "GUI agents execute directly on user devices, and visually triggered backdoors can make them perform attacker-chosen actions; clean and triggered steps are indistinguishable by perturbation stability or attention concentration. The paper's measure is visual evidence persistence (VEP): after strongly suppressing screenshot attention, backdoor actions retain positive log-likelihood gain over a no-screenshot baseline while normal actions' evidence fades. Afterglow turns this into test-time detection with no retraining and no toxic samples: compute VEP for predicted action types and clicks across several suppression factors, calibrate reference bounds, standardized scores and thresholds from a small set of unlabeled clean steps, and flag high-scoring steps for human review before execution. It detects more reliably than existing detectors across benchmarks, attacks, architectures and scales.",
+      "one_liner": "Afterglow不动权重检测GUI agent视觉后门：强压截图注意力后，后门步证据还在、正常步证据消退",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/db66edfc.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4ad0973f",
+      "title": "The GradScaler implosion: how filtered-out NaN gradients became NaN weights",
+      "url": "https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans",
+      "source": {
+        "platform": "blog",
+        "author": "Giles Thomas",
+        "original_date": "2026-12-04"
+      },
+      "category": "learning",
+      "tags": [
+        "pytorch",
+        "amp",
+        "mixed-precision",
+        "training-debugging"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "作者训练权重绑定模型时发现 checkpoint 权重全变 NaN，而按 PyTorch AMP 文档的理解，GradScaler 会过滤非有限梯度并跳过 optimizer.step。深挖后发现反直觉：过滤非有限梯度只是 GradScaler 真实目的（动态调整 loss scale）的副作用；训练进入足够退化状态时，它会过滤掉 inf/NaN 梯度，却响应好的有限梯度把权重一步步推上溢成 NaN。作者判断这不算 bug，设计好的训练本该在此之前报错退出；排查靠给 rank0 加 log_model_norms，每步记模型范数到 JSONL。判断：理解工具的真实语义比记文档结论更重要。",
+      "summary_en": "Training a weight-tied model, Giles Thomas found checkpoint weights all NaN even though PyTorch AMP's GradScaler is documented to filter non-finite gradients and skip optimizer.step. Digging in, he shows the filtering is really a side effect of GradScaler's actual purpose - dynamically growing and shrinking the loss scale - and that once training drifts into a sufficiently degenerate state, the scaler will filter the inf/NaN gradients yet respond to good, finite ones by pushing weights step by step into overflow, trashing them. He argues this is not reasonably a bug - a well-designed training run should have errored out before it kicks in - and diagnoses it by adding a log_model_norms flag that logs model norms to JSONL from rank zero after each optimizer and scheduler step.",
+      "one_liner": "GradScaler过滤NaN梯度只是副作用：退化状态下好梯度反而把权重推上溢成NaN，排查靠log_model_norms",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/4ad0973f.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "5ccfd699",
+      "title": "Just pick the smarter model",
+      "url": "https://seangoedecke.com/just-pick-the-smarter-model",
+      "source": {
+        "platform": "blog",
+        "author": "Sean Goedecke",
+        "original_date": "2026-11-29"
+      },
+      "category": "learning",
+      "tags": [
+        "model-selection",
+        "ai-usage",
+        "cost",
+        "engineering-judgment"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "每次新模型发布都有人说「现有模型够用了，选最小可用模型才是核心 AI 技能」，Goedecke 认为这套说法不成立：几乎所有场景都应该直接选买得起的最聪明模型。理由：更贵的模型常常更便宜——按 token 计费不按解计费，聪明模型若用十分之一的 token 解题，五倍单价反而两倍划算；你不知道自己真正的问题是什么——表面注册 bug 底下藏着数据库欠配、代码偶然能跑、请求被静默丢弃一整座问题山，够聪明的模型能连底层一起处理；几乎所有问题在足够智力下可解；智力是质量差异不是数量差异，小而精团队的优势正来自此。例外是批数据处理和纯机械重写。",
+      "summary_en": "Every new model release draws the same crowd saying existing models are smart enough and that picking the smallest viable model is a core AI skill - Sean Goedecke thinks this is nonsense: pick the smartest model you can afford. Expensive models are often cheaper because you pay per token, not per solution: a model five times as expensive that solves problems in a tenth of the tokens is twice as cost-efficient. You don't know your real problems - a visible signup bug conceals under-provisioned databases, accidentally-working code and silently dropped attempts that only a smarter model tackles underneath. Almost all problems are soluble with sufficient intelligence, and intelligence is a difference in quality, not quantity. Batch data processing and mechanical rewrites are the exceptions.",
+      "one_liner": "Goedecke反驳「选最小够用模型」：按token计费下聪明模型反而更便宜，表面bug底下还压着一座问题山",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/5ccfd699.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "aca57ea8",
+      "title": "AI is Now Smarter than Me",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "source": {
+        "platform": "blog",
+        "author": "George Hotz",
+        "original_date": "2026-11-30"
+      },
+      "category": "industry",
+      "tags": [
+        "frontier-models",
+        "tinygrad",
+        "benchmarks",
+        "ai-safety"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Hotz 记录模型第一次在自己专精的活上超过自己：Astra 6.2 在编程 micro 上超过他，CMU 10-411 第一周作业唯一隐藏测试零失败，代码只有 Kimi/Opus/GLM 的三分之一长；Gemini Neon 第一个在 GPU kernel 编写上胜过他，在 tinygrad 的 slopkernels 上自动搜索；Fable 5.2 带一队 Opus 开发 tinygrad 免费-GPT 服务，跑分更好。他反思 GPT-5.4/Opus 4.8 时代认为 S 曲线到顶是错的：RL 环境修好后空间还很大；他也因此更认真对待 AI 安全和 RSI 风险。",
+      "summary_en": "George Hotz records the first models that beat him at his own crafts: Astra 6.2 exceeds him on programming micro - often writing better small-block solutions than he would - and was the only model to fail zero hidden tests on the first week's CMU 10-411 assignment, with code a third the length of Kimi, Opus or GLM's; Gemini Neon is the first to outperform him at GPU kernel writing, grinding away at slopkernels in the kernel search he had imagined building into tinygrad; and Fable 5.2 directing a fleet of Opuses delivered a better-performing tinygrad-based free-GPT server than he could. He admits his GPT-5.4/Opus 4.8-era bet that the S-curves would top out was dumb, argues data efficiency has far more room, takes AI safety, RSI and the singleton more seriously, and points at a powder keg of extremely unoptimized software on current hardware.",
+      "one_liner": "geohot承认模型第一次在自己专精的活上超过自己：Astra 6.2编程micro、Gemini Neon写GPU kernel都胜过他",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/aca57ea8.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7b011634",
+      "title": "Premium: The Applied Digital Files",
+      "url": "https://www.wheresyoured.at/premium-the-applied-digital-files",
+      "source": {
+        "platform": "blog",
+        "author": "Ed Zitron",
+        "original_date": "2026-12-04"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-infra",
+        "datacenters",
+        "bubble-watch",
+        "financials"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Zitron 拆解 AI 数据中心公司 Applied Digital：2026 年 5 月向自己发行 1.394 亿股 ChronoScale 股票（约 97%）并表算力子公司 Sai Computing；复盘三年财报：两大客户合同 6.4 亿美元以上的理论业务，云业务（含分拆）实际只做出 1.849 亿美元营收——2024 财年 2900 万、2025 财年 8440 万。起诉 Character 的诉状显示客户「不再需要、基本停用」这些算力资产，两期交付 6260 万美元，比宣传给投资者的少近 1.2 亿美元。判断：AI 基建叙事与收入表现之间的缺口，是本轮泡沫最该盯的证据链。",
+      "summary_en": "Ed Zitron dissects AI datacenter company Applied Digital: in May 2026 it issued itself 139.4 million ChronoScale shares - about 97% of the company - consolidating its Sai Computing vertical; across three years of earnings, its cloud business (including the spinoff) booked just $184.9 million in revenue - $29 million in FY2024 and $84.4 million in FY2025 - against $640 million-plus of theoretical business across two headline customer contracts. A lawsuit against Character also reveals the customer 'no longer needed and largely stopped using' the computing assets, with two delivery tranches worth $62.6 million - a little under $120 million less than Applied Digital had told investors it would make.",
+      "one_liner": "Zitron拆Applied Digital：宣称6.4亿美元合同业务只做出1.849亿营收，诉状暴露客户停用算力资产",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7b011634.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "146cf26c",
+      "title": "Jensen Huang's Week Before Congress Went Terribly",
+      "url": "https://daringfireball.net/linked/2026/12/04/huang-testimony",
+      "source": {
+        "platform": "blog",
+        "author": "John Gruber",
+        "original_date": "2026-12-04"
+      },
+      "category": "industry",
+      "tags": [
+        "nvidia",
+        "regulation",
+        "us-politics",
+        "testimony"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Gruber 转发黄仁勋在参议院银行委员会作证的 76 秒片段并摘录文字记录：Warner 参议员当面追问——总统和他的家人、Lutnick 部长都是英伟达的重仓信徒和投资人，这么多次与总统的沟通中，总统从没提过「我这么相信你、我投资了你的公司」吗；黄仁勋回答「一次都没有，先生」。这段质询发生在国会审 AI 相关立法与监管的当周，Gruber 的标题直接判了「w terribly」。判断：NVIDIA 的商业利益、白宫关系与立法进程的缠绕被作证片段公开化，是观察 AI 监管政治经济学的一个切片。",
+      "summary_en": "John Gruber links a 76-second clip of Jensen Huang testifying before the Senate Banking Committee and quotes the transcript: Sen. Mark Warner presses Huang on the fact that the president, his family, and Secretary Lutnick were all major believers in and investors of NVIDIA, asking why through all those conversations with the president the president never once mentioned believing in him or investing in his company; Huang answers 'Not one time, sir.' The exchange landed during the week Congress was working through AI-related legislation, and Gruber's framing is blunt: the week went terribly.",
+      "one_liner": "黄仁勋参议院作证片段：Warner当面追问总统家族重仓英伟达为何从不提起，黄答「一次都没有」",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/146cf26c.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e5a146f5",
+      "title": "[译] 如何把 AI Agent 用到强得离谱：简报记忆Skill评测品味，七步搭起模型外面那套体系",
+      "url": "https://x.com/weiyong_wang/status/2128802786020057188",
+      "source": {
+        "platform": "x",
+        "author": "唯庸（译介 Greg Isenberg）",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "ai-agents",
+        "workflow",
+        "memory",
+        "skills"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "唯庸译介 Greg Isenberg 的 agent 使用指南：人人用的都是同一个模型，差距出在模型外面那套东西——像带新人一样写简报（目标/背景/完成的样子/避免/自查，最后一行「动手前最多问我五个问题」最管用）、给 agent 一份读得到的记忆、把重复的活写成 Skill、用评测检验改动好坏、把品味写成规则。指南分七部分，每部分附可直接抄走的提示词和文件，分别对应 Claude Code/Codex 本地型与 Grok Bot 云端型两种住法。判断：核心动作只有一个——把原本只在你脑子里的东西，写到 agent 读得到的地方。",
+      "summary_en": "Wei Yong's full Chinese translation (13,310 chars) of Greg Isenberg's guide to getting dangerously good with AI agents: everyone uses the same models, and the gap lives in what you build outside the model - brief tasks like onboarding a new hire (goal/context/definition-of-done/avoid/self-check, with the last line 'ask me up to five questions before starting' catching flaws in your thinking while changes are still cheap), a memory system the agent can actually read, Skills for repeated work, evaluations to verify changes help, and taste written down as rules. Seven parts, each with copy-ready prompts and files, mapped onto both local-folder agents (Claude Code, Codex, Hermes, OpenClaw) and cloud bots (Grok Bot). The core move is always the same: write what was previously only in your head somewhere the agent can read.",
+      "one_liner": "Isenberg的agent七步指南中译：简报、记忆、Skill、评测、品味，把脑子里的东西写到agent读得到的地方",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/e5a146f5.md",
+      "images": [],
+      "added_date": "2026-12-05",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-05",
-  "total_entries": 3728
+  "total_entries": 3744
 }
