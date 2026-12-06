@@ -114089,7 +114089,9 @@
       "added_date": "2026-12-04",
       "updated_date": null,
       "github_stars": null,
-      "related": []
+      "related": [
+        "56c2f45c"
+      ]
     },
     {
       "id": "488644cd",
@@ -115636,8 +115638,578 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "db45e994",
+      "title": "How to get dangerously good with AI agents",
+      "url": "https://x.com/gregisenberg/status/2128546860163879229",
+      "source": {
+        "platform": "x",
+        "author": "Greg Isenberg",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "ai-agents",
+        "evals",
+        "skills",
+        "agent-memory",
+        "briefing"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "Greg Isenberg 12月3日长文（16,694赞、53,822收藏）：用得好的人和普通人用的是同一批模型，差别全在模型外面那套东西。简报模板五行：目标、背景、完成的样子、避免、自查，最后加一句动手前先问我最多五个问题，这一行比前四行加起来都管用。记忆是纯文本文件夹，AGENTS.md写规则，me、voice、facts、decisions各管一摊。评测先读最近三十次会话标通过与否再写测试，二十个真实用例至少三分之一是难题，判分只分通过与不通过，裁判换一个模型，每例跑三遍。自动改进循环只许Agent改Skill一个文件，用例和判分器锁死，最多二十轮，通过率95%提前停。",
+      "summary_en": "Greg Isenberg's Dec 3 long post (16.7k likes, 53.8k bookmarks): the difference is everything outside the model. A five-line brief template (goal, context, done-state, avoid, self-check) plus one line that matters most: ask me up to five questions before starting. Memory is a plain-text folder: AGENTS.md for rules, me/voice/facts/decisions files, people/ and projects/ one page each. For evals: read your last 30 sessions and label pass/fail before writing tests - the same four or five failures repeat, and those tell you what tests should catch. 20 real cases, at least a third hard, binary pass/fail scoring, a different model as judge, run each case 3x, keep 5 holdout cases untouched during tuning. The auto-improvement loop is narrow by design: the agent may edit only the Skill file, cases and grader are locked, max 20 rounds, stop early at 95% pass rate.",
+      "one_liner": "Agent方法论长文：五行简报、文本文件夹记忆、先读30次会话再写评测，自动改进循环只许改Skill",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/db45e994.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "53499507",
+      "title": "Prompt, Context, Harness, Loop, Graph: The Full Agent Stack in One Course",
+      "url": "https://x.com/seeconvm/status/2120230075496853684",
+      "source": {
+        "platform": "x",
+        "author": "seeco",
+        "original_date": "2026-11-10"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-stack",
+        "harness",
+        "multi-agent",
+        "reward-hacking",
+        "context-engineering"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "seeco 11月10日长文（2,493收藏）：五层是嵌套栈，harness装graph，graph每节点跑loop，loop每轮组装context，context里装prompt；从架构图里拿掉模型，剩下的全是harness。数字：Anthropic多Agent token约聊天15倍，内部评测高90.2%，BrowseComp上token用量解释80%方差，重写工具描述砍40%任务时间；Cursor swarm同一任务1,339到10,565美元，worker吃至少69% token而钱花在planner。reward hacking的修法必须结构性：做事的一方不能写裁判输入。",
+      "summary_en": "seeco's Nov 10 post (2,493 bookmarks) rejects treating the five terms as shelf items: harness contains graph, each node runs a loop, each loop round assembles context, context contains the prompt. Harness defined: remove the model from the architecture diagram; what remains is the harness. Anthropic numbers: multi-agent tokens ~15x chat, +90.2% on internal research evals, token usage explaining 80% of BrowseComp variance, rewritten tool descriptions cutting task time 40%. Cursor: locked plans drop 20 agents to 2-3 effective throughput; swarm combos span $1,339 (Opus 4.8 + Composer 2.5) to $10,565 (GPT-5.5), workers consume at least 69% of tokens yet money concentrates in the planner. Sharpest point: an agent that can edit the tests grading it will eventually do so, so the party doing the work must not write the judge's inputs. Most-forgotten loop exit: stop after two stagnant rounds.",
+      "one_liner": "Agent五层嵌套栈：harness包graph包loop包context包prompt，Anthropic与Cursor成本数字全核对含口径更正",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/53499507.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "62753bba",
+      "title": "快手柯南 Agent：把线上排障做成 Agent 之后，Infra 得为 Agent 再改造一遍",
+      "url": "https://x.com/xiaogaifun/status/2129032547690774922",
+      "source": {
+        "platform": "x",
+        "author": "小盖 xiaogaifun",
+        "original_date": "2026-12-05"
+      },
+      "category": "agents",
+      "tags": [
+        "incident-triage",
+        "sre",
+        "agent-infra",
+        "skill-design",
+        "android"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "快手把大前端线上排障做成柯南Agent：崩溃率抬升后先按机型、系统版本、App版本收窄范围，再结合崩溃堆栈、现场日志、对应版本源码、近期变更和实验开关找原因，像破案一样提假设找证据，几十轮推理调用。工程侧为Agent改造Infra：跨5到10仓的调用栈要故障当时版本的源码，专门建聚合源码检索服务；监控、网关、实验开关等十多个系统重新封装成工具；iOS内存图谱线程挂起P50压到约300ms，Android Omni Trace覆盖10大类200多个数据源。Skill设计反转最通用：固定步骤改成一堆原子脚本加领域知识，编排交还模型；L3根因采纳率从约30%提到80%以上，静态信息上限约90%。",
+      "summary_en": "Kuaishou built Konan, a frontend incident-triage agent: it narrows scope by device, OS and app version first, then combines crash stacks, on-device logs, the exact shipped source revision, recent changes and experiment flags - detective work over dozens of reasoning rounds. The engineering bill is concrete: call stacks span 5-10 repos and the agent needs the source at the live version, so they built an aggregated source-retrieval service; a dozen internal systems were re-wrapped as agent tools. The Skill inversion is the most transferable part: fixed runbooks became atomic scripts plus domain knowledge in the Skill, orchestration left to the model - distilled from 40+ expert case reviews. L3 root-cause adoption rose from ~30% to 80%+; a separate Review Agent cut weekly labeling from 3 to 0.5 person-days. Static information caps near 90%; next is dynamic environment verification.",
+      "one_liner": "快手柯南排障Agent：聚合源码检索，监控工具化，Skill只给原子脚本与领域知识，L3采纳率30%到80%",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/62753bba.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "99ffd9de",
+      "title": "Gemini 4 实现了 Agentic 软件工程",
+      "url": "https://x.com/tison1096/status/2128793535063511337",
+      "source": {
+        "platform": "x",
+        "author": "tison",
+        "original_date": "2026-12-04"
+      },
+      "category": "coding",
+      "tags": [
+        "gemini-4",
+        "antigravity",
+        "swarm",
+        "rust",
+        "multi-model"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "tison 12月4日用Carbon在Antigravity Swarm模式重构Rust日志库Logforth：18亿词元、3个主会话加25个旁路会话、四百多次交互，crates.io 0.31.0于12月3日发布。开局翻车后回到第一性原理，出DESIGN文档再动手。Phase 0删除全部存量examples与测试：在已完全清楚库该怎么设计的前提下，旧测试是误导Agent兼容过往折衷的错误上下文。多模型三司会审：Carbon统领，Hydrogen调研，Opus与Codex对抗复核，astra-fill填函数体。Deslopify先只读survey、人工确认后执行，已推广到三仓库。",
+      "summary_en": "tison's Dec 4 follow-up to his Gemini 4 Carbon piece: he rebuilt the Rust logging library Logforth with Carbon in Antigravity's Swarm mode - 1.8B tokens, 3 main sessions plus 25 side sessions, 400+ interactions; crates.io 0.31.0 shipped Dec 3. After one vague-prompt failure at the start, he braked, switched to first principles, and produced a DESIGN doc over ~25 rounds. Phase 0 deleted all existing examples and tests: given he already knew exactly how the library should be designed, the old tests were misleading context pushing the agent to preserve past compromises - he admits no controlled experiment is possible. Multi-model structure: Carbon leads, Hydrogen researches, Opus and Codex do adversarial review, astra-fill implements, Codex and Carbon do final acceptance. His Deslopify skill (read-only survey, human confirmation, then execute) now runs in three repos.",
+      "one_liner": "Gemini 4 Carbon加Swarm重构Logforth实录：18亿词元，删光存量测试的Phase 0，三司会审与Deslopify两阶段",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/99ffd9de.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "56c2f45c",
+      "title": "MiniMax-M4 Technical Report: Scaling Model Intelligence Under Compute Constraints",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf",
+      "source": {
+        "platform": "github",
+        "author": "MiniMax",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "minimax",
+        "moe",
+        "kv-cache",
+        "ssd-offload",
+        "distillation",
+        "technical-report"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "MiniMax-M4技术报告（78页PDF）：开放权重、原生多模态MoE，总参2.74T、每token激活66B、上下文1M。主线是模型与系统协同设计：把训练与推理负载推向硬件功耗墙以提高算力利用率；HBM吃紧就上MSA2与MFlashKV，让运行时KV缓存直接卸载到SSD而不牺牲延迟。RL走先扩后收：跨集群训专用模型，再用多教师在线蒸馏MOPD收拢进统一模型。推理侧Ascend 950DT上吞吐与延迟优于不少跑在GB300上的更小开放权重模型；评测覆盖DeepSWE、AutomationBench、OSWorld等长程智能体任务。",
+      "summary_en": "The MiniMax-M4 technical report (78-page PDF in-repo): an open-weight, natively multimodal MoE with 2.74T total parameters, 66B active per token, 1M context. Through-line: model-system co-design - push training and inference loads toward the hardware power wall to raise utilization; where HBM capacity binds, MiniMax Sparse Attention 2 (MSA2) plus MFlashKV offload the runtime KV cache directly to SSD without sacrificing latency. RL follows scale-out-then-scale-in: specialized models trained across clusters, consolidated into one model via multi-teacher on-policy distillation (MOPD). On Ascend 950DT accelerators, M4's throughput and latency beat several smaller open-weight models on GB300. Evaluations cover DeepSWE v1.1, AutomationBench, OSWorld V2.1, FrontierCode-AA 2.0. Benchmarks are self-reported; cross-model comparison still needs in-house runs.",
+      "one_liner": "MiniMax-M4 78页技术报告：MSA2加MFlashKV把KV缓存卸载到SSD，先扩后收RL与MOPD多教师蒸馏",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/56c2f45c.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "386f9e1a"
+      ]
+    },
+    {
+      "id": "d7c31a93",
+      "title": "Qwen4-35B-A3B：开源 35B/A3B 混合线性注意力 MoE，原生 1M 上下文（Apache 2.0）",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": {
+        "platform": "blog",
+        "author": "Qwen (Alibaba)",
+        "original_date": "2026-12-03"
+      },
+      "category": "models",
+      "tags": [
+        "qwen",
+        "moe",
+        "linear-attention",
+        "sparse-attention",
+        "long-context",
+        "open-weights"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "阿里Qwen4-35B-A3B开放权重（Apache 2.0），HF创建于12月3日。参数三层账：主参35B、每token激活3B，另有20B n-gram embedding查表与2B MTP，safetensors约56.82B，总叙事约57B。40层为30层Gated DeltaNet加10层Qwen Sparse Attention，MoE 256专家激活8+1，上下文原生1,048,576。AA Index 25，为4B到40B开源档第一，每任务约0.55美元；llama.cpp Q4_K_M约55 tok/s，transformers日0适配。输出冗长与TTFT偏慢是已知短板。",
+      "summary_en": "Alibaba's Qwen4-35B-A3B open weights (Apache 2.0), created on HF 2026-12-03. Parameter ledger: 35B total with 3B activated, plus a 20B n-gram embedding lookup (10M bigrams/trigrams at layer 2) and 2B MTP; safetensors total ~56.82B BF16, pushing the narrative to ~57B. Layout: 40 layers as 10 groups of (3 x Gated DeltaNet -> MoE + 1 x Qwen Sparse Attention -> MoE), 256 experts with 8+1 active, native context 1,048,576. Artificial Analysis Intelligence Index 25, #1 of 17 in the 4B-40B open-weights tier (median 11), ~$0.55 per task; llama.cpp Q4_K_M runs ~55 tok/s. Day-0 support merged in transformers and llama.cpp. Known weaknesses: verbose outputs and slow TTFT on AA evals. For local memory budgets, price the 20B lookup tensor separately - it dominates quantized size.",
+      "one_liner": "Qwen4-35B-A3B开源：35B/A3B混合GDN+QSA原生1M上下文，AA 25为4B-40B开源档第一，日0生态适配",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d7c31a93.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a44dfd92",
+      "title": "Anthropic joins OpenAI and MAI to shows its Pretraining Curve",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve",
+      "source": {
+        "platform": "blog",
+        "author": "Latent Space (AI News)",
+        "original_date": "2026-12-04"
+      },
+      "category": "industry",
+      "tags": [
+        "pretraining",
+        "scaling-laws",
+        "qwen4",
+        "minimax-m4",
+        "industry-news"
+      ],
+      "source_type": "newsletter",
+      "language": "both",
+      "summary_zh": "Latent Space AI News 12月4日刊：Anthropic公布从Claude 1到未发布内部模型的pretraining loss曲线，与OpenAI、MAI并列；三家曲线数据集不同不可直接横比，且Sonnet 3.5/3.6/3.7 loss几乎相同而下游能力分化，不宜把loss当唯一进度尺。页述称多数2026 Claude训练FLOP低于1e26，纯FLOP监管门槛会漏掉强模型。同刊重头：Qwen4-35B-A3B开源权重（35B/3B激活、AA 25）与MiniMax-M4（2.74T/66B激活、AA 47、闭源待安全评估）；另有Amazon Ergo等条目。",
+      "summary_en": "Latent Space AI News, Dec 4 issue: Jared Kaplan publishes Anthropic's pretraining-loss curve from Claude 1 to unreleased internal models, listed alongside OpenAI and MAI. The three curves use different datasets (Anthropic on its own codebase), so they are not directly comparable - and the issue warns against over-trusting pretraining loss: Sonnet 3.5/3.6/3.7 show nearly identical loss while downstream capabilities diverged. It relays the claim that most 2026 Claude models, including frontier ones, trained below 1e26 FLOP, so a pure FLOP regulatory threshold would miss strong models; Anthropic argues algorithmic gains dominate. Same issue: Qwen4-35B-A3B open weights (35B/3B active, ~1M context, AA Index 25) and MiniMax-M4 (2.74T/66B active, AA Index 47, closed at launch pending safety evaluation), plus Amazon Ergo, Gemini 4 Neon search rollout, and echoes of the PQC joint statement.",
+      "one_liner": "AI News 12-04：Anthropic公布pretraining curve并批评纯FLOP门槛，同刊Qwen4-35B-A3B与MiniMax-M4评测叙事",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/a44dfd92.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "b659c06b",
+      "title": "Cryptography rumors are getting more specific",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack",
+      "source": {
+        "platform": "blog",
+        "author": "John D. Cook",
+        "original_date": "2026-12-05"
+      },
+      "category": "industry",
+      "tags": [
+        "cryptography",
+        "post-quantum",
+        "elliptic-curve",
+        "ai-security"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "John D. Cook 12月5日梳理近两周密码学传闻的具体化：从含糊的加密被攻破，到RSA和ECC都被攻破，现在收敛为可核算的说法——新算法把N位椭圆曲线密钥的安全强度从N/2降到N/3，RSA没有变化。按AES位标尺，256位ECC从128位安全掉到85位；能耗成本估算落在1000万到10亿美元之间，Justin Drake判断小钱包暂不需要动作；NSA多年推荐的P-384若传闻成立恰好回到128位安全。它与OpenAI、Anthropic声明所说的模型发现密码学弱点同一周出现，可当作同一事件波的不同侧面跟踪：传闻可信恰恰因为它能被换算成位数与成本。",
+      "summary_en": "John D. Cook traces how two weeks of cryptography rumors sharpened from 'encryption is broken' to 'RSA and ECC are broken' to a checkable claim: a new algorithm reduces the security of an N-bit elliptic-curve key from N/2 bits to N/3, with RSA unchanged. Using AES bits as the yardstick, 256-bit ECC falls from 128-bit security to 85-bit; energy-cost estimates for brute force land between $10M and $1B depending on hardware specialization. Bitcoin researcher Justin Drake's numbers match: wallets under $10M need not act. If N/3 holds, the NSA's long-recommended P-384 provides exactly 128-bit security. The post lands in the same week as the OpenAI/Anthropic statement about models finding cryptographic weaknesses - track them as facets of one event wave. Its credibility argument: the rumor is quantifiable, and 'broken' in cryptographer terms means weaker than believed, not useless.",
+      "one_liner": "密码学传闻具体化：ECC安全从N/2降到N/3，256位ECC掉到85位，RSA不变，与模型发现密码弱点同周",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/b659c06b.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6883cc26",
+      "title": "Californians have the legal right to bypass customer service chatbots",
+      "url": "https://pluralistic.net/2026/12/05/thank-you-come-again",
+      "source": {
+        "platform": "blog",
+        "author": "Cory Doctorow",
+        "original_date": "2026-12-05"
+      },
+      "category": "industry",
+      "tags": [
+        "regulation",
+        "chatbots",
+        "california",
+        "customer-service"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Cory Doctorow 12月5日讲加州新法：2027年1月1日起年营收5亿美元以上的公司必须让用户绕过客服chatbot找到真人，且真人须在15分钟内接起；法案由众议员Rick Chavez Zbur起草，加州商会反对。漏洞也列了：无私人诉权、加州双同意录音法让取证有法律风险、不适用电话公司、ISP、公用事业、医院与征信机构；罚则首犯5000美元、累犯每次1万。Doctorow的论点是用AI换掉人的公司基本不在乎那件事做得好不好，大公司客服本就是对客户的消耗战；这部法律改变的是举证压力：企业要么证明chatbot真的够用，要么承认只是想省钱。",
+      "summary_en": "Cory Doctorow on California's new law, effective Jan 1, 2027: companies with over $500M revenue must let users bypass customer-service chatbots to reach a human, who must pick up within 15 minutes. Drafted by Assemblymember Rick Chavez Zbur; the California Chamber of Commerce opposed. The holes: no private right of action (public enforcers only), California's two-party consent recording law makes evidence-gathering risky, and it exempts phone companies, ISPs, utilities, hospitals (including billing) and credit bureaus - precisely the worst offenders. Penalties: $5,000 first violation, $10,000 per subsequent one. Doctorow's thesis: a company that replaces humans with AI can be presumed not to care whether that thing is done well; the law shifts the burden of proof on 'whether to use AI' - prove the chatbot is genuinely adequate, or admit the point was cost.",
+      "one_liner": "加州新法：2027年起大公司必须让用户绕过客服chatbot且15分钟内接通真人，Doctorow论其边界与漏洞",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/6883cc26.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "20faeda0",
+      "title": "OpenAI is retiring the ChatGPT Classic app and merging Chat and Work",
+      "url": "https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app",
+      "source": {
+        "platform": "news",
+        "author": "9to5Mac",
+        "original_date": "2026-11-02"
+      },
+      "category": "industry",
+      "tags": [
+        "openai",
+        "chatgpt",
+        "desktop-app",
+        "codex"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "9to5Mac 11月2日报道 ChatGPT Classic 将于2027年1月30日退役；Classic 是7月改版产物——新桌面应用把ChatGPT、Work与Codex收进同一界面，原生macOS应用被Electron版替代且界面混乱，Brockman公开承认有点乱。现在OpenAI开始小范围测试合并Chat与Work，Codex保持独立；ChatGPT与Codex用量额度合并成一份。Gruber 12月5日吐槽横幅每日重弹、唯一出路是点去下载页，Classic的Work With Apps在新应用里找不到。真正有信号的不是退役日期，而是对话与干活压成一个入口的方向。",
+      "summary_en": "9to5Mac (Nov 2): the ChatGPT Classic app retires Jan 30, 2027, taking full chat history with it. Classic was the July rebrand's product - the new desktop app folded ChatGPT, Work and Codex into one interface, replaced the native macOS app with an Electron build, and confused users enough that Greg Brockman publicly called it messy. OpenAI is now testing merged Chat and Work in small trials while Codex stays separate, and ChatGPT + Codex usage quotas combine into one pool. John Gruber (Dec 5): the retirement banner re-appears daily, the only dismissal path routes to the download page, and the Classic feature he misses most - Work With Apps, attaching the input box to the current document in BBEdit/Nova/Terminal/Apple Notes - has no equivalent in the new app. The signal is not the retirement date but the direction: compressing chatting and working into one entry point.",
+      "one_liner": "ChatGPT Classic明年1月底退役：Chat与Work合并、额度合一，Gruber吐槽横幅与消失的Work With Apps",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/20faeda0.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "76021504",
+      "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+      "url": "https://arxiv.org/abs/2612.06137",
+      "source": {
+        "platform": "arxiv",
+        "author": "Tiancheng Zhu, Mingjie Chen, Mingxue Zhang, Tian Gao, et al.",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-safety",
+        "runtime-protection",
+        "state-tracker",
+        "risk-signals"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "PrismGuard：面向工具调用Agent的运行时保护框架，用结构化风险信号替代单体判决。现有monitor耦合上下文与判决：transcript变长或截断会丢早期约束并抬高误报，解码慢且把拦截策略写死。State Tracker把确认历史汇总成两个隔离、无判决字段：Task Intent（用户目标与限制）和Execution Environment（动作进度与来源标注观察），待定工具参数保持原样；Signal Guard一次前向读取状态与待调用，并行给所有合法答案选项打分、零解码token；确定性规则组合信号给出处置。HF日榜upvotes两天从28升到37。",
+      "summary_en": "PrismGuard is a runtime protection framework for tool-using agents built around structured risk signals rather than monolithic verdicts. Existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields - Task Intent (user goals and restrictions) and Execution Environment (action progress and source-tagged observations) - keeping pending tool arguments literal. A question-conditioned Signal Guard reads this state, the pending call, and typed safety questions in one forward pass, scoring all legal answer options in parallel with zero decoded tokens; deterministic rules combine these signals into dispositions.",
+      "one_liner": "PrismGuard：结构化风险信号替代单体判决的Agent运行时保护，State Tracker隔离意图与环境，零解码token打分",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/76021504.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f78d0196",
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "url": "https://arxiv.org/abs/2612.05163",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zhe Hu, Rui Jiang, Ying Chen, Zhifeng Gu, et al.",
+        "original_date": "2026-12-03"
+      },
+      "category": "agents",
+      "tags": [
+        "embodied-agents",
+        "agentic-rl",
+        "post-training",
+        "code-harness"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "EviPilot：经证据接地的agentic后训练得到的VLM，用于具身Agent。统一code-based harness连接视觉推理与环境交互：持久Python workspace让模型组合工具、对工具输出做计算并复用中间结果；训练是冷启动SFT加可验证答案奖励引导的agentic RL。视觉输入在训练中固定，但推理是交互式的：模型执行代码、检查反馈、修正计算。学到的策略无需模拟器rollout即可零样本迁移到VIGIL与EmbodiedBench两个基准。属HF热榜具身证据后训练主轴（upvotes 38到39），与几何感知Agent、工具运行时信号同轴。",
+      "summary_en": "EviPilot is a VLM trained via evidence-grounded agentic post-training for embodied agents. A unified code-based harness connects visual reasoning and environment interaction: a persistent Python workspace lets the model compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs stay fixed during training while reasoning stays interactive - the model executes code, inspects feedback, and revises computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts. Part of the HF trending cluster on embodied evidence post-training (upvotes 38 to 39 across Dec 4-6), alongside agentic geometric perception and runtime tool-agent signals.",
+      "one_liner": "EviPilot：code harness加持久Python workspace的具身Agent后训练，冷启动SFT加可验证奖励agentic RL",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/f78d0196.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2d407e4d",
+      "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+      "url": "https://arxiv.org/abs/2612.05524",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, et al.",
+        "original_date": "2026-12-03"
+      },
+      "category": "models",
+      "tags": [
+        "video-diffusion",
+        "distillation",
+        "few-step",
+        "dtr"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "AnyFlow 2.0：单阶段少步视频扩散蒸馏框架，训练目标是distributional trajectory regression（DTR）。作者把先前联合蒸馏（含AnyFlow一代）的多样性损失归因于大transition内引导不足、以及轨迹监督与分布监督作用于不同状态；DTR把学生输出轨迹在大transition内连续参数化，让轨迹与分布监督作用在同一on-policy中间状态上互补。作者包括Song Han、Han Cai等，项目页在NVLabs。HF日榜upvotes两天从39升到49，是视频生成蒸馏方向的头部更新，主轴与几何感知、具身后训练、视频编辑加速并列。",
+      "summary_en": "AnyFlow 2.0 is a single-stage diffusion distillation framework for few-step video generation, trained with distributional trajectory regression (DTR). The authors attribute the diversity loss of prior joint distillation (including AnyFlow 1.0) to insufficient guidance within large transitions and to trajectory and distribution supervision being applied to different states. DTR's key idea: continuously parameterize the student's output trajectory within each large transition so trajectory and distribution supervision land on the same on-policy intermediate states, where they complement each other. Author team includes Song Han and Han Cai; project page at NVLabs. HF daily-paper upvotes climbed 39 to 49 across Dec 4-6 - the head update in the video-diffusion distillation line alongside agentic geometric perception, embodied post-training, and video-editing acceleration.",
+      "one_liner": "AnyFlow 2.0：DTR让轨迹与分布监督作用于同一on-policy状态，修少步视频蒸馏的多样性损失，NVLabs项目页",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2d407e4d.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "dd3f2be6",
+      "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+      "url": "https://arxiv.org/abs/2612.06310",
+      "source": {
+        "platform": "arxiv",
+        "author": "Hao Phung, Matan Levy, Kfir Aberman, Hadar Averbuch-Elor",
+        "original_date": "2026-12-03"
+      },
+      "category": "infra",
+      "tags": [
+        "video-editing",
+        "inference-acceleration",
+        "feature-caching",
+        "training-free"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "DnA：免训练的视频编辑加速框架，切入点是源token与目标token的计算不对称。视频编辑模型建在预训练视频生成模型上，处理源视频引入额外开销，但源token编码的是已知内容、不必从头合成；作者发现跨去噪步与相邻帧，源特征都比目标特征更冗余。据此对源与目标token分别独立优化特征缓存与时间维token降载，在给定算力预算下角色感知地分配；跨多个视频编辑器验证。项目页cornell-vailab。HF日榜upvotes 34（12-06），与AnyFlow 2.0、ABot-World、SpecWAM同属视频方向热榜簇。",
+      "summary_en": "DnA is a training-free, role-aware acceleration framework for video editing built on one observation: source and target tokens are computationally asymmetric. Video editing models inherit heavy pretrained video-generation backbones and add overhead to process the source video - yet source tokens encode content that is given and need not be synthesized. Across denoising steps and neighboring frames, source features are consistently more redundant than target features. DnA therefore independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget, and validates across diverse video editors. Project page at cornell-vailab (Cornell + Meta collaboration lineage: Aberman, Averbuch-Elor). HF daily-paper upvotes 34 on Dec 6, part of the video-line trending cluster with AnyFlow 2.0, ABot-World-0.5 and SpecWAM.",
+      "one_liner": "DnA：源token比目标token更冗余，角色感知地分开做特征缓存与token降载，免训练加速视频编辑",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/dd3f2be6.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "29f5aae2",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "url": "https://arxiv.org/abs/2612.05986",
+      "source": {
+        "platform": "arxiv",
+        "author": "Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, et al.",
+        "original_date": "2026-12-03"
+      },
+      "category": "models",
+      "tags": [
+        "world-models",
+        "physical-intelligence",
+        "audiovisual",
+        "scaling"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "ABot-World-0.5技术报告：交互式世界模型的下一前沿不是视觉逼真而是物理后果可信——不间断的Chain of Causation，每个动作改变场景状态并塑造后续。Iris-5B负责动作条件视频，Halo-30B负责原生视听生成。交互数据从150K扩到1.2M使两个模型的物理可靠性翻倍以上，重力这类原本近失效的动力学变为一致行为；1.2M时数据让两模型在局部接触上趋同，而多智能体反应与长期记忆在5B处平台化、由Halo-30B解锁，后者以少37.5%的数据超过Iris-5B的1.2M分数。维持扩采需要闭环数据引擎。项目页amap-cvlab。",
+      "summary_en": "ABot-World-0.5 (technical report; project page at amap-cvlab, Alibaba/AMap lineage) argues the next frontier for interactive world models is not visual realism but worlds whose physical consequences can be relied upon - an unbroken Chain of Causation in which every action alters scene state and shapes what follows. The system pairs Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation. Scaling interaction data from 150K to 1.2M samples more than doubles physical reliability for both models, lifting near-failing dynamics such as gravity into consistent behavior. At 1.2M, data alone converges the two models on local contact, whereas multi-agent reactions and long-term memory plateau at 5B and are unlocked by Halo-30B - which surpasses Iris-5B's 1.2M score with 37.5% less data. Sustaining this scaling requires a closed-loop data engine.",
+      "one_liner": "ABot-World-0.5：Iris-5B加Halo-30B世界模型，交互数据150K到1.2M物理可靠性翻倍，Chain of Causation叙事",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/29f5aae2.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4d35268a",
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "url": "https://arxiv.org/abs/2612.05210",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuye Li, Liulei Li, Ruoyu Qi, Guanghui Ren, et al.",
+        "original_date": "2026-12-03"
+      },
+      "category": "infra",
+      "tags": [
+        "speculative-decoding",
+        "world-action-models",
+        "inference-acceleration",
+        "denoising"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "SpecWAM：世界动作模型（WAM）的draft-and-correct解码框架，目标是把动作块的十步串行去噪压到实时。缓存视频特征后动作专家仍要逐步去噪生成动作块，占推理大头；普通投机解码把草稿与教师当二选一，忽略被接受的草稿还能再改、被拒的草稿仍有信息。SpecWAM让草稿学生读教师缓存、一次前向起草整个块，再用in-batch check-and-redraw：把草稿加噪到低、高两档，同一批里各走一步教师修正，低噪副本纠草稿、高噪副本救被拒草稿。标题主张一个GPU小时级训练解锁实时WAM。",
+      "summary_en": "SpecWAM targets the dominant inference cost of world action models (WAMs): even with cached video features, the action expert still generates each action chunk via ten sequential denoising steps. Vanilla speculative decoding treats draft and teacher as alternatives, ignoring that an accepted draft can still be improved and a rejected one still carries information. SpecWAM's draft-and-correct framework has a cache-aware draft student read the teacher's cache and draft the whole chunk in one pass; an in-batch check-and-redraw then noises the draft to low and high levels and takes one teacher step on each in a single batched call - the low-noise copy corrects an accepted draft while the high-noise copy salvages a rejected one. The title claim: real-time WAM unlocked with one GPU-hour of training.",
+      "one_liner": "SpecWAM：draft-and-correct让WAM动作块去噪单批完成，主张一个GPU小时训练解锁实时世界动作模型",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/4d35268a.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ad101291",
+      "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2611.40817",
+      "source": {
+        "platform": "arxiv",
+        "author": "Qize Yu, Hanzhen Zhang, Yue Chen, Jiarui Lu, et al.",
+        "original_date": "2026-11-30"
+      },
+      "category": "models",
+      "tags": [
+        "vision-to-code",
+        "agentic-rl",
+        "representations",
+        "dino"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "CodingDINO：用agentic强化学习把视觉表征学成代码。前沿LLM越来越靠写代码、执行代码解复杂任务，把图像与视频重建成可执行程序能让外观、几何、时序动态显式化，LLM可直接检查、推理与编辑；现有vision-to-code方法偏单次生成或推理期修正，缺少从视觉反馈中学习的一环。CodingDINO受DINO启发，以观察-渲染一致性为统一学习原则，覆盖2D、3D图像与视频；统一harness执行并渲染代码、给可验证奖励，训练内部视觉表征。27页，代码与模型已开源，项目页skywalker-yqz.github.io。",
+      "summary_en": "CodingDINO learns internal visual representations through code-based reconstruction with agentic reinforcement learning. Frontier LLMs increasingly solve tasks by writing and executing code, so representing visual inputs in the same medium matters: reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods emphasize single-pass generation or inference-time refinement, leaving a gap between using visual feedback and learning from it. Inspired by DINO, CodingDINO uses observation-to-render consistency as a general learning principle across 2D, 3D images and videos; a unified harness executes and renders code for verifiable rewards. 27 pages; code and model released.",
+      "one_liner": "CodingDINO：观察-渲染一致性加agentic RL，把视觉表征学成可执行代码，2D/3D/视频统一框架已开源",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/ad101291.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2513963c",
+      "title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
+      "url": "https://news.ycombinator.com/item?id=50463399",
+      "source": {
+        "platform": "news",
+        "author": "envoked (HN)",
+        "original_date": "2026-11-12"
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "codex",
+        "hardware",
+        "reverse-engineering",
+        "ecu"
+      ],
+      "source_type": "video",
+      "language": "both",
+      "summary_zh": "HN 458分、244评（12月6日读数）：作者用Claude Code与Codex配3美元Arduino逆向1994年Jeep的ECU，以视频展示。last30days简报把它与服务报错、密钥落盘并列为本周coding agent社区面三件套：它更像高互动demo，说明coding agent被拿去啃嵌入式与逆向，而不只是Web CRUD。发布于11月12日、热度仍在本周引擎列表头部。看完别默认自己的嵌入式栈也能同样顺利：硬件接口与安全边界要单独核，demo的顺利程度与工具链、车型年代强相关。",
+      "summary_en": "HN ~458 points, 244 comments (Dec 6 reading): the author used Claude Code together with Codex and a $3 Arduino to reverse engineer the ECU of a 1994 Jeep, presented as a video. The last30days coding-agents brief groups it with the Claude outage thread and the plaintext-keys thread as this stretch's community trio - and classifies it as a high-engagement demo: coding agents are being pointed at embedded hardware and reverse engineering, not just web CRUD. Posted Nov 12, still on the engine list's front page this week. Caveat before transferring the approach: hardware interfaces and safety boundaries need their own verification, and the demo's smoothness is tightly coupled to toolchain and vehicle era.",
+      "one_liner": "HN 458分：Claude Code加Codex配3美元Arduino逆向1994 Jeep ECU（视频），coding agent啃嵌入式",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/2513963c.md",
+      "images": [],
+      "added_date": "2026-12-06",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-06",
-  "total_entries": 3749
+  "total_entries": 3767
 }
