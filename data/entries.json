@@ -25213,9 +25213,11 @@
       "local_path": "content/b0d10e8d.md",
       "images": [],
       "added_date": "2026-06-19",
-      "updated_date": "2026-06-25",
+      "updated_date": "2026-12-07",
       "github_stars": null,
-      "related": [],
+      "related": [
+        "977b13d5"
+      ],
       "local_path_valid": false,
       "content_generated": true,
       "content_file": "content/b0d10e8d.md"
@@ -116210,6 +116212,6 @@
       "related": []
     }
   ],
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "total_entries": 3767
 }
