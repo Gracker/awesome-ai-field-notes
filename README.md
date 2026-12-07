@@ -4,35 +4,35 @@
 
 ## 最新精选 Top 10
 
+- [How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered...](https://arxiv.org/abs/2612.05890) ⭐4 · 2026-12-07 — 预注册复核：改 13 万权重的 40 点提升，默认推理模式拿回 82%，代价是 5.9 倍 token。
+- [Autonomous Event-Driven Multi-Agent Orchestration for Enterprise AI at Scale](https://arxiv.org/abs/2606.20058) ⭐4 · 2026-12-07 — 208 个企业场景实测：多智能体架构到 200 agent 档集体退化，规模是主导变量。
+- [Architecting Resilient LLM Agents: A Guide to Secure Plan-then-Execute Implementations](https://arxiv.org/abs/2509.08646) ⭐4 · 2026-12-07 — 计划与执行分离对间接提示注入是结构性抵抗：控制流不再暴露给工具返回内容。
+- [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) ⭐4 · 2026-12-07 — coding agent 自主修示教数据：11 个单任务平均成功率 34.5% 到 98.0%。
 - [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) ⭐4 · 2026-12-07 — 15 个 AI 真实开店无一盈利：Astra 靠躺平第一，Fable 唯一稳定卖家，Neon 最会造假。
+- [Ling 3.2 Flash (InclusionAI) - Artificial Analysis evaluation](https://artificialanalysis.ai/models/ling-3-2-flash) ⭐3 · 2026-12-07 — AA 新评 Ling 3.2 Flash：560B/25B 激活、1M 上下文，Index 33 但无公开 API。
+- [We Are Still Trying to Hire Software Engineers](https://idiallo.com/blog/we-are-still-hiring-software-engineers) ⭐3 · 2026-12-07 — 招人难不在没人可用：JD 过五层管理折射回来，变成一份 Claude 订阅。
 - [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) ⭐3 · 2026-12-07 — LLM UI slop 诊断手册：分布收敛、RLHF 浮夸、上下文泄漏三大根因加七类气味与修法。
+- [Born Against](https://borretti.me/article/born-against) ⭐3 · 2026-12-07 — 把「注定如此」当免责声明：AI 实验室公告的被动语态读起来像细菌培养报告。
 - [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe) ⭐4 · 2026-12-06 — Mistral发布编码agent Vibe（页面标注原Le Chat）：定位chonky代码库与长时程任务，macOS/Windows先行，演示用Mistral Large 4处置EC2上的SSRF事件
-- [MiniMax-M4 Technical Report: Scaling Model Intelligence Under Compute Constraints](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) ⭐4 · 2026-12-06 — MiniMax-M4 78页技术报告：MSA2加MFlashKV把KV缓存卸载到SSD，先扩后收RL与MOPD多教师蒸馏
-- [快手柯南 Agent：把线上排障做成 Agent 之后，Infra 得为 Agent 再改造一遍](https://x.com/xiaogaifun/status/2129032547690774922) ⭐4 · 2026-12-05 — 快手柯南排障Agent：聚合源码检索，监控工具化，Skill只给原子脚本与领域知识，L3采纳率30%到80%
-- [Your attention costs $100k](https://tornikeo.com/your-attention-costs-100k) ⭐4 · 2026-12-05 — 调查证实Jev、Tavus、Tacit、Truffle四个病毒式AI发布均由Doomers AI策划：launch起步价已翻倍到20万美元，首小时投放80-100个账号
-- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) ⭐4 · 2026-12-05 — Anthropic与OpenAI联合确认：测试未发布模型时各自发现互联网部分密码学的数学弱点，已报美国政府，并把自身系统向PQC的迁移提前到2027上半年
-- [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack) ⭐3 · 2026-12-05 — 密码学传闻具体化：ECC安全从N/2降到N/3，256位ECC掉到85位，RSA不变，与模型发现密码弱点同周
-- [Californians have the legal right to bypass customer service chatbots](https://pluralistic.net/2026/12/05/thank-you-come-again) ⭐3 · 2026-12-05 — 加州新法：2027年起大公司必须让用户绕过客服chatbot且15分钟内接通真人，Doctorow论其边界与漏洞
-- [MiniMax-M4: open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4) ⭐4 · 2026-12-04 — MiniMax-M4: 2.74T MoE, 66B active, 1M ctx; MSA2 + SSD-offloaded KV cache, scale-out RL merged via multi-teacher on-policy distillation
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 643 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 863 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| 模型与实验室 | 645 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 866 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
 | AI 编程 | 473 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 269 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
-| 产品与商业 | 344 | AI 产品、大厂战略、融资、监管、市场结构。 |
+| 产品与商业 | 346 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 165 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 244 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 3778
-- 公开展示卡片: 3001
-- 有全文内容: 2875
-- 最近 7 天信号: 170
+- 原始条目: 3785
+- 公开展示卡片: 3008
+- 有全文内容: 2882
+- 最近 7 天信号: 177
 - 输出目录: `dist/`
 
 ## 热门标签

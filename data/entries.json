@@ -116551,8 +116551,226 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "ff364cd0",
+      "title": "Born Against",
+      "url": "https://borretti.me/article/born-against",
+      "source": {
+        "platform": "blog",
+        "author": "Fernando Borretti",
+        "original_date": null
+      },
+      "category": "industry",
+      "tags": [
+        "ai-culture",
+        "responsibility",
+        "fatalism",
+        "industry-critique"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Borretti 从《安提戈涅》anti- 的双义（反对/相称）切入 AI 行业批评：一位 Anthropic 工程师谈网络安全危机时说「事情注定会这样，我们试过警告世界」，作者认为造 AI 的人在这种悲剧宿命叙事里获得反常满足——既然是历史必然性的载体，就不必为结果负责。他引 Tanner Greer 的观察：领先 AI 研究者的定义性特征是缺乏能动性；证据是实验室公告的被动语态（「随着我们的模型达到可能导致真正失控的能力水平」），读起来像生物学家报告细菌培养。判断：公司一边否认 handoverism，一边早已向历史必然性投降。",
+      "summary_en": "Borretti reads the Antigone double meaning of anti- (against / comparable with) into AI lab rhetoric: an Anthropic engineer calling the cybersecurity crisis inevitable (it was always going to be this way, we tried to warn the world) exemplifies what he sees as a perverse comfort in fatalism - if you are merely the vehicle of historical inevitability, you bear no responsibility for outcomes. Citing Tanner Greer's observation that leading AI researchers characteristically lack agency, he points to passive-voice announcements (as our models reach capability levels that could permit genuine loss of control) that read like a biologist reporting bacterial growth rather than scientists building an unprecedented artifact. Labs deny handoverism while already surrendering to historical inevitability.",
+      "one_liner": "把「注定如此」当免责声明：AI 实验室公告的被动语态读起来像细菌培养报告。",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/ff364cd0.md",
+      "images": [],
+      "added_date": "2026-12-07",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c6f5cb26",
+      "title": "We Are Still Trying to Hire Software Engineers",
+      "url": "https://idiallo.com/blog/we-are-still-hiring-software-engineers",
+      "source": {
+        "platform": "blog",
+        "author": "Ibrahim Diallo",
+        "original_date": null
+      },
+      "category": "industry",
+      "tags": [
+        "hiring",
+        "junior-developers",
+        "ai-replacement",
+        "industry-critique"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Diallo 写给开发者的短信：我们仍想招你，只是中间隔了五层管理。对「AI 会取代初级开发者」他感到困惑——初级能做的 AI 都能做，资深的现在也能。他记得团队的初级在裁员中被裁掉时管理层觉得毫无影响，但按指标看解决工单数明显下滑。真正的问题在流程：职位描述经过几层招聘经理折射回来时，已经变成一份 Claude 订阅。三层叠加：AI 顶掉初级他就用 AI 干初级的活；因为订了 Claude 不招资深他就用 AI 干资深的活；管理者自动化了自己的工作，他只能把 AI 生成的文档再喂回 AI 才能看懂。省下的时间全被用来干「我们没招你来做的工作」。",
+      "summary_en": "Diallo's open letter to developers: companies still want to hire you, there are just five layers of management in between. He is puzzled by the claim AI will replace junior developers - everything a junior does AI can do, and he argues everything a senior does can also be done with AI now. When his team's junior was laid off, management felt no impact, but ticket-resolution metrics dipped visibly. The real failure is process: by the time a job description travels through hiring managers it refracts back as a Claude subscription. Stack the three cases - doing the junior's job with AI, doing the senior's job with AI because nobody was hired, and feeding a manager's AI-generated document back into AI to understand it - and you get why everyone is exhausted: all the time gained goes to work nobody is hiring for.",
+      "one_liner": "招人难不在没人可用：JD 过五层管理折射回来，变成一份 Claude 订阅。",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/c6f5cb26.md",
+      "images": [],
+      "added_date": "2026-12-07",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e0a9ecab",
+      "title": "Architecting Resilient LLM Agents: A Guide to Secure Plan-then-Execute Implementations",
+      "url": "https://arxiv.org/abs/2509.08646",
+      "source": {
+        "platform": "arxiv",
+        "author": "Ron F. Del Rosario, Klaudia Krawiecka, Christian Schroeder de Witt",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "plan-then-execute",
+        "prompt-injection",
+        "agent-security",
+        "architecture"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "牛津团队的安全架构指南：Plan-then-Execute 把战略规划与战术执行拆开，相对 ReAct 这类反应式模式，在可预测性、成本与推理质量上有结构性优势。核心安全论点是控制流完整性——计划文本不暴露给工具返回内容，因此对间接提示注入的抵抗是结构性的。作者同时强调这只是地基：需要最小权限、任务域工具访问、沙箱代码执行等纵深防御补齐，并给出 LangChain 等三个主流框架的实现蓝图与可运行代码参考。",
+      "summary_en": "A security-focused architecture guide to the Plan-then-Execute (P-t-E) pattern from an Oxford team: separating strategic planning from tactical execution gives structural advantages over reactive patterns like ReAct in predictability, cost-efficiency, and reasoning quality. The central security claim is control-flow integrity - because the plan is not exposed to tool-returned content, P-t-E is inherently resilient to indirect prompt injection. The authors still call it only a foundation: defense-in-depth requires least privilege, task-scoped tool access, and sandboxed code execution, detailed with implementation blueprints and working code for three leading frameworks including LangChain.",
+      "one_liner": "计划与执行分离对间接提示注入是结构性抵抗：控制流不再暴露给工具返回内容。",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e0a9ecab.md",
+      "images": [],
+      "added_date": "2026-12-07",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "eeb27ea3",
+      "title": "Autonomous Event-Driven Multi-Agent Orchestration for Enterprise AI at Scale",
+      "url": "https://arxiv.org/abs/2606.20058",
+      "source": {
+        "platform": "arxiv",
+        "author": "Harsh Rao Dhanyamraju, Leonidas Raghav, Aaron Lee",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "enterprise-ai",
+        "event-driven",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "企业规模多智能体编排的受控仿真：基于脱敏企业快照构造 208 场景、393 事件、1,051 预期 agent 调用，按 10 / 20-80 / 200 三档 registry 对比 DAG Plan & Execute 与 ReAct。小规模两者都好，到最大档明显退化，简单场景退化更狠——工具与子 agent 一多，发现空间更大更易混淆，规模是主导变量而非任务复杂度。DAG 保持更高调用精度，ReAct 在多个企业条件下召回与答案完整度更强；最小 Task Manager 把高优队列延迟降 14-75%，相关事件答案完整度提升 20 个百分点以上。",
+      "summary_en": "A controlled simulation of enterprise-scale multi-agent orchestration: 208 scenarios, 393 events, and 1,051 expected agent calls built from a sanitized enterprise research snapshot, comparing DAG Plan & Execute against ReAct across Persona (<10), Department (20-80), and Enterprise (200) registries. Both architectures do well at small scale but degrade at Enterprise scale - Simple scenarios degrade most, implicating a larger, more confusable discovery space; scale dominates task complexity. The tested DAG implementation holds higher agent-call precision while ReAct shows stronger recall and Expected Answer Completeness in several Enterprise conditions. A minimal Task Manager (priority inference, related-event merging, preemption) cuts high-priority queue latency by 14-75% and lifts related-event answer completeness by over 20 points.",
+      "one_liner": "208 个企业场景实测：多智能体架构到 200 agent 档集体退化，规模是主导变量。",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/eeb27ea3.md",
+      "images": [],
+      "added_date": "2026-12-07",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "10e893e2",
+      "title": "How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Check on Qwen3.5-0.8B",
+      "url": "https://arxiv.org/abs/2612.05890",
+      "source": {
+        "platform": "arxiv",
+        "author": "Theodore O. Cochran",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "weight-space-editing",
+        "preregistration",
+        "inference-config",
+        "replication",
+        "qwen3.5"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "对 MIT CSAIL 权重空间编辑的预注册复核：原实验改 131,072 个权重把 Qwen3.5-0.8B 的 MATH-500 从 7.9% 提到 48.1%（thinking 模式），未报告默认 non-thinking 模式。复核者把设计与 5 点等价边界预注册到 OSF 后跑四条件共 8,000 条答案。两个 thinking-on 分数都复现；未编辑模型默认配置下得 43.4%，拿回差距的 82%；编辑后 thinking-on 领先 7.85 点，代价每条 5.9 倍 token；thinking 关闭后两者等价。编辑收益集中在 thinking 配置，多数提升换配置可逼近。",
+      "summary_en": "A preregistered check on MIT CSAIL's November 2026 weight-space edit that raised Qwen3.5-0.8B MATH-500 accuracy from 7.9 to 48.1 percent (thinking mode) by subtracting 131,072 weights - an evaluation that never reported the model's default non-thinking mode. The author preregistered the design and a 5-point equivalence margin on OSF (Nov 6), then ran edit/unedited x thinking on/off: 500 questions, 4 samples, 8,000 answers. Both thinking-on scores reproduced; the unedited model under the model card's non-thinking configuration reached 43.4 percent, recovering 82 percent of the thinking-mode gap; the edited thinking-on configuration kept a 7.85-point lead beyond the preregistered margin while generating 5.9x tokens per answer; with thinking off, edited and unedited were statistically equivalent....",
+      "one_liner": "预注册复核：改 13 万权重的 40 点提升，默认推理模式拿回 82%，代价是 5.9 倍 token。",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/10e893e2.md",
+      "images": [],
+      "added_date": "2026-12-07",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1047b275",
+      "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+      "url": "https://arxiv.org/abs/2612.06252",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "agentic-robotics",
+        "imitation-learning",
+        "data-curation",
+        "coding-agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "仿真 imitation learning 常用 privileged code（直接读真值状态的 teacher 代码）生成示教，但学出的 policy 大幅落后于生成数据的代码——作者称为 teacher-student performance gap。解法 Agentic Data Curation 让 coding agent 全自主迭代：写示教代码、训 policy、评失败、改代码，自主修复长停顿、策略含糊、易错动作等缺陷。在 9 基准 25 任务上（BC-RNN 到 SmolVLA、pi-0.5 等 VLA），11 个单任务平均成功率从已发表数据的 34.5% 提到 98.0%。",
+      "summary_en": "Simulation imitation learning typically trains on demonstrations from privileged teacher code that reads ground-truth object states and contacts, yet the resulting policies substantially underperform the code that generated their data - the teacher-student performance gap. The proposed Agentic Data Curation has coding agents autonomously iterate: write demonstration-generating code, train policies, evaluate and analyze failures, refine the code - autonomously discovering and fixing subtle data flaws like long pauses, ambiguous strategies, and error-prone motions. Across 25 tasks on nine benchmarks (policies from state-based BC-RNN to the VLAs SmolVLA and pi-0.5), average single-task success on the eleven single tasks rises from 34.5 percent with published data and recipes to 98.0 percent.",
+      "one_liner": "coding agent 自主修示教数据：11 个单任务平均成功率 34.5% 到 98.0%。",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1047b275.md",
+      "images": [],
+      "added_date": "2026-12-07",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "5dd52930",
+      "title": "Ling 3.2 Flash (InclusionAI) - Artificial Analysis evaluation",
+      "url": "https://artificialanalysis.ai/models/ling-3-2-flash",
+      "source": {
+        "platform": "news",
+        "author": "InclusionAI (creator); Artificial Analysis (evaluation)",
+        "original_date": null
+      },
+      "category": "industry",
+      "tags": [
+        "model-release",
+        "benchmark",
+        "proprietary",
+        "multimodal"
+      ],
+      "source_type": "product",
+      "language": "both",
+      "summary_zh": "Artificial Analysis 12 月 5 日新评 InclusionAI 的 Ling 3.2 Flash：专有模型，Intelligence Index 33（页述第 75/167，中位 31），560B 总参数/25B 激活，reasoning 开启，输入 text+image+video 输出 text，1M 上下文；无公开 API，成本与时延 N/A。Index 评测产出约 178M output tokens（中位 83.9M），明显偏冗长。当日 AA changelog 唯一新增语言模型评测条目。",
+      "summary_en": "Artificial Analysis added Ling 3.2 Flash (InclusionAI) to its changelog on December 5: a proprietary model scoring Intelligence Index 33 (page-listed 75th of 167, median 31), 560B total parameters with 25B active, reasoning enabled, text+image+video input to text output, 1M context. No publicly available API, so cost and latency are N/A. Its index evaluation produced about 178M output tokens versus an 83.9M median - notably verbose. The only new language-model evaluation in that day's changelog.",
+      "one_liner": "AA 新评 Ling 3.2 Flash：560B/25B 激活、1M 上下文，Index 33 但无公开 API。",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/5dd52930.md",
+      "images": [],
+      "added_date": "2026-12-07",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-07",
-  "total_entries": 3778
+  "total_entries": 3785
 }
