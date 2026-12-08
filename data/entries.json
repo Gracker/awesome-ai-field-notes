@@ -31212,11 +31212,11 @@
       "one_liner": "Claude Code Auto Mode：用分类器替代人工审批的安全跳过权限方案",
       "one_liner_author": "openclaw",
       "quality_score": 3,
-      "status": "active",
+      "status": "archived",
       "local_path": "content/antautomd.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-12-02",
+      "updated_date": "2026-12-09",
       "github_stars": null,
       "related": [
         "02d392ab",
@@ -117366,6 +117366,6 @@
       "related": []
     }
   ],
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "total_entries": 3804
 }
