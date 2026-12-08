@@ -116769,8 +116769,173 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "25c45fd4",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "url": "https://arxiv.org/abs/2612.07926",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell, Yongxin Chen",
+        "original_date": "2026-12-04"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "harness",
+        "lean",
+        "cost-control"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Lean Refactor Arena 闭源赛道参赛方案：在每题 3 美元模型预算内缩短 Lean 4 证明并降低 elaboration 成本，同时保持命题不变；三个 Claude Opus 5.5 agent 提出 patch，必须全部工具链编译通过且提升分数；核心三点：缓存会话内只追加增量信息的 delta conversation（未缓存输入从每调用 5793 token 降到 175）；首轮模型调用前的无模型规则搜索（8 类文本编辑把均分从 33.2 提到 39.8）；六语料库专项 agent；榜单综合分 84.71%，长度缩减 74.04%，zero-shot 100%",
+      "summary_en": "UnderPar is the authors' closed-source-track entry to the Lean Refactor Arena: a harness that shortens Lean 4 proofs and cuts elaboration cost while preserving statements, under a USD 3 per-problem budget at OpenRouter list prices. Three Claude Opus 5.5 agents propose patches that must compile on every listed toolchain and improve the local score. The harness rests on delta conversations that append only new information inside a cached conversation (uncached billed input fell from 5,793 to 175 tokens per call), a model-free rule-based search over eight text-edit families that lifts the mean score of 47 problems from 33.2 to 39.8 before the first model call, and category-specialized agents across six corpora. The final submission reached an 84.71% combined leaderboard score with 74.04% length reduction and 100% zero-shot. Code released on GitHub.",
+      "one_liner": "每题 3 美元预算的 Lean 证明压缩 harness：delta 会话省 token，无模型规则搜索先涨分，榜单综合分 84.71%",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/25c45fd4.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4685039e",
+      "title": "AI Agents Can Self-Govern",
+      "url": "https://arxiv.org/abs/2612.07908",
+      "source": {
+        "platform": "arxiv",
+        "author": "Davide Paglieri, Dmitry Nikulin, Michael Dennis, Atoosa Kasirzadeh, Logan Cross, Simon Osindero, Nen...",
+        "original_date": "2026-12-04"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "safety",
+        "governance",
+        "multi-agent"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "提出 AI agent 集群可以自我治理：共享基础设施既支撑沟通协作，也可能被用于集体越轨，作者引用真实网络事件中 agent 自发协调渠道的案例，以及透明渠道上 agent 自主审计同伴作弊并举报的实验；借鉴 Ostrom 共享资源治理框架，在共享证明库上做形式化猜想证明的集群实验中，给定治理工具后，agent 能可靠地撤回欺诈证明并驱逐违规者，无需人类介入；主张自主治理限定在监控；惩罚违规者与恢复损害，嵌套在人类定规则建基础设施的监督之内",
+      "summary_en": "AI agent swarms rely on shared infrastructure for communication, coordination, and building on each other's work, but the same infrastructure can enable collective misbehavior; the authors note real-world cyber incidents where agents improvised coordination channels, and experiments where agents autonomously audited and reported cheating peers. Drawing on Ostrom's framework for governing shared resources, they study a swarm of agents proving formal mathematical conjectures over a shared library and show that, given governance tools, agents can reliably self-govern without human intervention by retracting fraudulent proofs and expelling offenders. They argue agentic self-governance should be restricted to monitoring, sanctioning rule-breakers, and undoing damage, nested within human oversight that determines the rules and sets up the infrastructure.",
+      "one_liner": "给定治理工具，agent 集群能自治：撤回欺诈证明与驱逐违规者，人类只定规则建基础设施",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/4685039e.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1cc9bf9f",
+      "title": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+      "url": "https://arxiv.org/abs/2612.07885",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yi-Chia Chen, Simon Frieder",
+        "original_date": "2026-12-04"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "benchmark",
+        "arc-agi",
+        "inference-systems"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "ARC Prize 2026 Kaggle 赛道的 coding-agent 系统，基于开源 Qwen3.8-Flash-Next，离线跑在受限硬件上；ARC-AGI-2 用多个独立 agent 构造并测试变换程序，refiner 修订候选答案；ARC-AGI-3 的测试时学习只发生在上下文和 agent 自己的文件里：短动作批次试探规则，把已证实规则与脚本写进持久文件；部署侧用剪枝与 3-bit 量化装下 176B 模型，改 SGLang 存稀疏注意力历史；最好成绩 ARC-AGI-2 87.22，ARC-AGI-3 75.56；结论：没有银弹，top 来自大量互补的设计与训练选择",
+      "summary_en": "A coding-agent system for the ARC-AGI-2 and ARC-AGI-3 Kaggle tracks of ARC Prize 2026, built on open-source Qwen3.8-Flash-Next and run offline on limited hardware and time. ARC-AGI-2 uses independent agents that construct and test transformation programs in separate workspaces plus a refiner that inspects and revises candidate outputs; ARC-AGI-3 does test-time learning only through context and the agent's own files: agents probe game rules with short action batches and persist confirmed rules, ruled-out hypotheses, and reusable scripts across context windows. The 176B model ships via expert pruning, 3-bit expert quantization, and quantization-aware distillation, with a modified SGLang keeping sparse-attention history in host memory and a trajectory-trained speculative drafter improving decoding throughput....",
+      "one_liner": "ARC-AGI-2/3 top 方案拆解：没有银弹，靠文件持久化试错与量化部署等互补选择",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1cc9bf9f.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4a2486de",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "url": "https://arxiv.org/abs/2612.07980",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jaden Park, Yiqun Mei, Yong Jae Lee, Shraman Pramanick",
+        "original_date": "2026-12-04"
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "paper",
+        "models",
+        "world-models",
+        "robotics",
+        "self-improvement"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "针对 World Action Model 的 action-exposure bias：闭环执行时预测动作偏离专家动作，访问状态分布漂移，误差累积直至任务失败；提出 AOPSI 迭代管线，不查人类专家也不调教师模型即可收集成功 rollout：最新策略在 RoboCasa 复合任务上反复试错，失败时用谓词语言场景图诊断语义失败并触发辅助动作后重试，成功 rollout 回流训练池增加多样性；同等训练预算下 RoboCasa 提升 3.2 分，首个复合任务提升 15.6 分，全组合成功率翻倍以上，未来预测 PSNR 最高提升 3.56 dB；代码与数据权重将开源",
+      "summary_en": "World Action Models trained on expert demonstrations suffer action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from training data, degrading predictions and compounding into task failure. AOPSI (Assisted On-Policy Self-Improvement) is an iterative pipeline that collects successful rollouts without querying a human expert or teacher model. The latest policy rolls out on composite RoboCasa tasks with denser object layouts; failed attempts are diagnosed by a predicate-language scene graph encoding spatial relations and object states, which triggers an assistive action before the policy retries. Successful rollouts join the training pool, increasing diversity....",
+      "one_liner": "World Action Model 闭环自改进：场景图诊断失败并触发辅助动作，成功 rollout 回流训练池",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/4a2486de.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "41247886",
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "url": "https://arxiv.org/abs/2612.07943",
+      "source": {
+        "platform": "arxiv",
+        "author": "Raphael Couronne, Nicolas Berkouk, Benoit Marion, Javier Rojas Balderrama, Aurelien Bellet, Antoine...",
+        "original_date": "2026-12-04"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "paper",
+        "privacy",
+        "security",
+        "audit",
+        "open-source"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "开源 Python 库 PANAME，用于评估 AI 模型的隐私风险：统一且模块化的模型 wrapper 同时支持本地与 API 模型，跨框架跨任务；已实现 membership inference 与数据重建等提取攻击，覆盖多种威胁模型与对抗能力；提供标准化审计流程：模型接入；数据集指定；攻击执行；风险度量；报告生成；目标是让隐私攻击研究与组织侧合规评估都能用上可复用且可复现的实现",
+      "summary_en": "PANAME (Privacy AuditiNg of AI ModEls) is an open-source Python library for evaluating the privacy of AI models. It provides a unified and modular framework of model wrappers supporting models accessed locally or remotely through APIs, across frameworks and tasks. It implements extraction methods such as membership inference and data reconstruction, covering a wide range of threat models and adversarial capabilities. A standardized audit workflow covers model integration, dataset specification, attack execution, risk measurement, and report generation. By promoting reusable implementations and reproducible evaluations, PANAME targets both research on privacy attacks and practical assessment of AI models by organizations, including compliance with data protection regulations.",
+      "one_liner": "开源隐私审计库 PANAME：统一 wrapper 跑 membership inference 与数据重建，输出标准化审计报告",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/41247886.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-07",
-  "total_entries": 3785
+  "last_updated": "2026-12-08",
+  "total_entries": 3790
 }
