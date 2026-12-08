@@ -116934,8 +116934,438 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "ff14d9a6",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://arxiv.org/abs/2612.04464",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yingpeng Ma et al.",
+        "original_date": "2026-12-02"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-benchmark",
+        "organizational-agents",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "把agent丢进模拟公司干满一个工作日会怎样？ORGWorld用56个模拟公司环境给出基准：每个环境约九小时工作日，配九套业务系统，公司手册和15名模拟同事，日常职责之外还嵌一个必须找同事推进的跨部门项目；判定不只看任务完成，还程序化核查业务结果，禁做动作与时间约束，全部职责完成且零违规才算解出；18个前沿模型中Claude Fable 5.2以69.6%的解出率居首",
+      "summary_en": "ORGWorld (arXiv 2612.04464, cs.AI/cs.CL, Yingpeng Ma et al., Dec 2) benchmarks AI agents as collaborative coworkers: 56 simulated company environments, each a full nine-hour workday with nine business systems, a company handbook, and 15 simulated colleagues. Workdays mix routine duties with a cross-department project whose subtasks only colleagues can complete, forcing agents to infer obligations, reprioritize as events arrive, and carry procedures through dependent steps. Verification pairs expert review with programmatic checks of business outcomes, prohibited actions, and temporal constraints; a workday is solved only when all responsibilities finish with zero prohibited actions. Across 18 frontier models, Claude Fable 5.2 solves 69.6% of workdays. HF daily-papers voted it the top paper on Dec 8 (83 upvotes), signaling appetite for organization-level agent evaluation.",
+      "one_liner": "56个模拟公司环境考agent全天组织协作，Fable 5.2解出69.6%，评测轴从单任务移到责任与协调",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/ff14d9a6.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "cf4170c8",
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "https://arxiv.org/abs/2612.07395",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xunhao Lai, Vito Zhang et al. (MiniMax)",
+        "original_date": "2026-12-04"
+      },
+      "category": "infra",
+      "tags": [
+        "sparse-attention",
+        "long-context",
+        "kernel",
+        "inference-efficiency"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "稀疏注意力省下的理论FLOPs不会自动变成端到端加速，MiniMax Sparse Attention 2按GPU约束共设计：主分支用共享KV的MQA配扩展query head与更大head dim抬升算术强度，摊薄softmax指数开销，支持细粒度块选择；索引分支只用低精度矩阵乘和max归约给块打分，键经学习的softmax pooling压缩；两层lookahead把索引打分与KV加载挪出关键路径，解码期可整体卸载KV缓存；配套稀疏注意力，Top-k与KL损失的高利用率内核，是稀疏注意力换墙钟加速的共设计样本",
+      "summary_en": "MiniMax Sparse Attention 2 (arXiv 2612.07395, cs.LG/cs.AI/cs.CL, Dec 4, MiniMax) observes that cutting theoretical FLOPs is not automatic end-to-end speedup: realized GPU efficiency is governed by matrix-unit arithmetic intensity, special-function throughput, and orchestration of compute, communication, and memory access. The Main Branch uses shared-KV MQA with expanded query heads and larger head dimensions to raise arithmetic intensity, amortize softmax exponential costs, and enable fine-grained block selection. The Index Branch scores blocks via a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions. A 2-layer lookahead feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding; custom kernels sustain high hardware utilization.",
+      "one_liner": "MSA2按GPU算力强度，特函吞吐与访存编排共设计稀疏注意力，理论省FLOPs不等于端到端加速",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/cf4170c8.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e26e7ce2",
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "url": "https://arxiv.org/abs/2612.07890",
+      "source": {
+        "platform": "arxiv",
+        "author": "Longbin Ji et al.",
+        "original_date": "2026-12-04"
+      },
+      "category": "models",
+      "tags": [
+        "video-generation",
+        "agentic-coding",
+        "controllability"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "视频生成的细粒度导演控制还差在复杂构图约束，运动表现力和跨镜头场景状态一致性；CodeV用agentic coding生成时空proxy再接扩散模型写实化：分层agent编排负责约束解释，时空规划，自适应运动建模与代码生成，约束感知的自适应细化靠执行验证加定向迭代修正；泛化proxy渲染器经跨粒度proxy训练与proxy-prompt对齐，在不同几何复杂度的proxy上保持控制精度；HF日榜39票（12-08），alphaXiv页述含Tencent等机构参与",
+      "summary_en": "CodeV (arXiv 2612.07890, cs.CV, Dec 4, Longbin Ji et al.; HF daily papers upvote #3 with 39 on Dec 8) couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis, targeting fine-grained directorial control: complex compositional constraints, expressive motion dynamics, and persistent scene-state consistency across shots and viewpoints. Hierarchical Agent Orchestration coordinates constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation; Constraint-Aware Adaptive Refinement adds execution-based verification and targeted iterative correction. A Generalized Proxy Renderer, trained with Cross-Granularity Proxy Training plus proxy-prompt alignment, keeps control precise across proxies of varying geometric complexity. The framework extends beyond agentic coding to broader 3D content creation use cases.",
+      "one_liner": "CodeV用agentic coding生成时空proxy再接扩散写实化，跨镜头一致性成为可约束项",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e26e7ce2.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6412df06",
+      "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+      "url": "https://arxiv.org/abs/2612.07271",
+      "source": {
+        "platform": "arxiv",
+        "author": "Gongjie Zhang et al.",
+        "original_date": "2026-12-04"
+      },
+      "category": "agents",
+      "tags": [
+        "mobile-agents",
+        "safety",
+        "benchmark",
+        "gui-agent"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "手机GUI agent正从研究原型走向商用助手，碰的是个人数据，支付和设备设置，MobileWorld-Safety补上安全与合规评测：180个任务覆盖10类安全挑战，首个同时测任务完成，安全与自主性三指标的交互式移动基准，用规则加语义双验证器，显式考app内规则合规（哪些操作用户同意也不能做）与该问才问的自主边界；对做端侧agent的人，这是把安全从prompt约束变成可量化分数的一步",
+      "summary_en": "MobileWorld-Safety (arXiv 2612.07271, cs.AI, Dec 4, Gongjie Zhang et al.) is an interactive benchmark of 180 tasks across 10 safety challenges for mobile-use GUI agents, with the broadest safety coverage to date and explicit testing of in-app rule compliance where user consent cannot override restrictions. Prior benchmarks covered only subsets of risks (prompt injection, privacy), overlooked fine-grained app governance rules, and inadequately assessed autonomy. This is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers; its overall score measures the percentage of tasks satisfying all three criteria at once. Directly relevant to on-device agent builders: safety moves from prompt-level constraints to measurable, verifiable scores.",
+      "one_liner": "180任务10类挑战，首个把任务完成，安全与自主性同测的移动GUI agent安全基准",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/6412df06.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7ab15d97",
+      "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
+      "url": "https://arxiv.org/abs/2611.30962",
+      "source": {
+        "platform": "arxiv",
+        "author": "Wenhao Wang et al.",
+        "original_date": "2026-11-23"
+      },
+      "category": "agents",
+      "tags": [
+        "computer-use-agents",
+        "evaluation",
+        "benchmark-evolution"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "computer-use agent进化快，评测却停在静态：难度天花板固定，覆盖有限，聚合分粗糙；CUA-SEE把评测环境做成闭环自进化，从rollout证据共同进化任务与可执行验证器，拆成三个目标：benchmark进化按队列校准扩难度与覆盖，diagnostic进化用agent条件化的能力边界探针提分辨率，verifier进化把变化的需求翻译成状态锚定检查点并做对抗验证；自适应评测正在成为自进化agent的对应拼图，静态榜单的区分度会被持续稀释",
+      "summary_en": "CUA-SEE (arXiv 2611.30962, cs.AI/cs.CV, Nov 23, Wenhao Wang et al.) addresses the stagnation of static evaluation for computer-use agents: fixed difficulty ceilings, limited feature coverage, and coarse aggregate scores progressively weaken discriminative and diagnostic value. CUA-SEE is a closed-loop environment that co-evolves tasks and executable verifiers from rollout evidence, disentangling three objectives: benchmark evolution expands scope via cohort-calibrated difficulty and coverage growth; diagnostic evolution increases resolution through agent-conditional capability-boundary probes; verifier evolution translates changing requirements into state-grounded checkpoints with adversarial validation. The result tracks what agents can do, where their boundaries lie, and how reliably progress is measured as agents themselves improve.",
+      "one_liner": "CUA-SEE把CUA评测做成闭环自进化：任务，诊断，验证器三线共同进化，静态榜单失效",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7ab15d97.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "cb1fe473",
+      "title": "Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models",
+      "url": "https://arxiv.org/abs/2612.06881",
+      "source": {
+        "platform": "arxiv",
+        "author": "Nafis Tahmid, Mohammad Sadat Hossain, Rifat Shahriyar",
+        "original_date": "2026-12-04"
+      },
+      "category": "coding",
+      "tags": [
+        "code-optimization",
+        "profiling",
+        "feedback-loop",
+        "scalene"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "把profiler数据喂给模型，代码优化会更好吗？7,200次调用的受控研究给出分界线：六个开源权重模型优化20个有瓶颈的Python函数，独立重写时附上Scalene profile没有可测收益；进入迭代修改循环后，每轮更新profile把隐藏瓶颈类的加速比抬到1.20倍（95% CI 1.08至1.33），执行反馈整体把正确率抬11个百分点，多瓶颈交织负载的正确率和加速全面更差；结论是profile的价值在反馈回路里，不在一次性上下文里，给agent建profile管道要按迭代设计",
+      "summary_en": "Controlled study (arXiv 2612.06881, cs.SE/cs.PF, Dec 4, Nafis Tahmid, Mohammad Sadat Hossain, Rifat Shahriyar) tests whether profiler data actually helps LLMs optimize code, across 7,200 calls: six open-weight models optimize 20 bottlenecked Python functions using Scalene, with bottlenecks either apparent or hidden in the source, single-issue or multi-issue. Attaching the original profile to independent rewrites produced no measurable benefit. Inside iterative revision loops, updating the profile each round lifted speedup on the hidden-bottleneck class to 1.20x (95% CI 1.08-1.33), and execution feedback raised correctness by 11 percentage points overall; multi-issue workloads saw lower correctness and smaller speedups in every condition. Takeaway: profile value lives in the feedback loop, not one-shot context; agent profiling pipelines should be designed per-iteration.",
+      "one_liner": "7,200次调用受控研究：profile一次性给没有用，迭代回路每轮更新才换来1.20倍加速",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/cb1fe473.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "56b11295",
+      "title": "Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.07680",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xuning He et al.",
+        "original_date": "2026-12-04"
+      },
+      "category": "infra",
+      "tags": [
+        "diffusion-language-models",
+        "kv-cache",
+        "inference-acceleration",
+        "decoding"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "回滚capable的扩散语言模型有个结构性成本：撤一个token会扰动其他位置的隐藏状态，KV缓存没法直接复用，局部纠错退化成全序列重算；Rider挑出连续多次重算中预测一致的位置，缓存并复用其KV状态与输出，再定期重算这些位置保住可撤销性，且只在最大预测概率跌幅超阈值时才真的回滚，避免微小置信波动触发无效回滚；多个模型与基准上相对原生解码最高7.50倍加速，解码步数减73.31%，任务分数比SOTA基线最高高14.23个百分点，长prompt下到7.72倍，端侧回滚式解码可直接借这套缓存策略",
+      "summary_en": "Rider (arXiv 2612.07680, cs.SE/cs.AI/cs.CL, Dec 4, 29 pages, Xuning He et al.) attacks a structural cost of rollback-capable diffusion language models: retracting one token perturbs hidden states elsewhere, so KV caches cannot be reused directly and local correction degenerates into full-sequence recomputation. Rider identifies positions whose predictions stay consistent across consecutive recomputations, caches and reuses their KV states and outputs, and periodically recomputes them to preserve revisability. Rollbacks fire only when the maximum prediction probability drops beyond a threshold, avoiding ineffective rollbacks from small confidence fluctuations. Across multiple models and benchmarks it reaches up to 7.50x speedup over native decoding, cuts decoding steps by up to 73.31%, and scores up to 14.23pp above SOTA baselines, with 7.72x on long prompts.",
+      "one_liner": "Rider缓存预测一致的KV位置加阈值化回滚，dLM回滚不再等于全量重算，最高7.5倍加速",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/56b11295.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "443182d9",
+      "title": "Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent",
+      "url": "https://arxiv.org/abs/2612.06816",
+      "source": {
+        "platform": "arxiv",
+        "author": "Amit Singh Bhatti, Vishal Vaddina",
+        "original_date": "2026-12-04"
+      },
+      "category": "coding",
+      "tags": [
+        "coding-agents",
+        "evaluation-methodology",
+        "swe-bench",
+        "leaderboards"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "coding-agent排行榜习惯从长跑曲线读出步数更少时的得分，且只把限额内提交了通过答案算解决；AAAI-27 workshop论文做了预注册实验：150道SWE-bench Verified任务上以真实30步上限停下GPT-5.4-mini与MiniMax-M3，同一批运行两种口径打分：按提交算GPT领先22和32分，按停下时留下的代码算MiniMax-M3领先13和20分，四个95%区间全不含零，赢家直接对调；长跑数据显示10步限额下completion-only把五个模型全低估16至52分；评测口径决定选型结论，自建评测值得引入停下状态打分",
+      "summary_en": "Pre-registered study (arXiv 2612.06816, cs.AI/cs.SE, Dec 4, accepted at AAAI-27 Workshop on Agentic Software Engineering) shows step-limit leaderboards can name the wrong winner. Coding-agent charts estimate lower-limit scores by reading them off one longer run and count a task as solved only if the agent submitted a passing answer within the limit (completion-only). On 150 held-out SWE-bench Verified tasks, GPT-5.4-mini and MiniMax-M3 were stopped at a real 30-step limit under two harnesses and the same runs were scored both ways: completion-only puts GPT-5.4-mini ahead by 22 and 32 points, while grading the stopped-state code puts MiniMax-M3 ahead by 13 and 20, all 95% intervals excluding zero. The flip survives dropping the 93 tasks where MiniMax-M3 read outside code copies; long runs show completion-only understates all five models at a 10-step limit by 16-52 points on terminus-2.",
+      "one_liner": "同一批运行换打分口径赢家对调：completion-only与stopped-state选出相反的coding agent冠军",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/443182d9.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "3be47d06",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://arxiv.org/abs/2612.07307",
+      "source": {
+        "platform": "arxiv",
+        "author": "Peiyang Liu, Liang Wang, Nan Yang, Furu Wei, Xi Wang, Wei Ye",
+        "original_date": "2026-12-04"
+      },
+      "category": "coding",
+      "tags": [
+        "code-review",
+        "maintainability",
+        "agent-evaluation",
+        "benchmark"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "模型写的代码测试全绿，reviewer还是会让改：解耦模块，清理API，去重复；GoodCodeBench（原ReviewBench-M）从91个仓库100条真实code review出题，覆盖13种语言和7个离线Docker环境，patch要先编译并保住现有测试，再由三个不同家族的LLM judge对照人类合并修复与下游调用方打分，另加复杂度与重复度静态检查；13个模型1,300次运行：90.1%的patch编译通过且测试全绿，其中51.9%栽在可维护性上（半途迁移，薄包装，未测试路径的静默bug），三judge一致通过率只有43.3%；测试全绿与能合入之间隔着真实的review标准",
+      "summary_en": "GoodCodeBench (arXiv 2612.07307, cs.SE/cs.AI/cs.CL, submitted Dec 4, revised Dec 7; earlier name ReviewBench-M) evaluates repository-level maintainability from real code reviews: 100 review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes covering modularity, API design, duplication, complexity, testability, and readability. Agents edit code in offline containers without later Git history; patches must compile and keep existing tests passing, then three LLM judges from distinct model families grade them against the human merged fix and downstream callers, plus static complexity and duplication checks. Across 13 models (1,300 runs), 90.1% of patches compile and keep tests green, yet 51.9% of those fail maintainability review due to partial migrations, thin wrappers, or silent bugs on untested paths; three-judge unanimous pass is only 43.3%.",
+      "one_liner": "90.1%的agent patch测试全绿，但51.9%过不了真实code review的可维护性关",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/3be47d06.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e6cc5889",
+      "title": "llama-modchip v3.4.0: native Looped-Qwen4-35B-A3B adapter, QSA bypass upstream path",
+      "url": "https://github.com/synchopate/llama-modchip/releases/tag/v3.4.0",
+      "source": {
+        "platform": "github",
+        "author": "synchopate (modchip), sliderforthewin (loop adapter)",
+        "original_date": "2026-12-06"
+      },
+      "category": "infra",
+      "tags": [
+        "llama.cpp",
+        "cpu-inference",
+        "looped-transformer",
+        "speculative-decoding"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "llama.cpp纯CPU分支modchip v3.4.0把Looped-Qwen4-35B-A3B适配器原生接进llama-server：Core 16层跑两遍等效56层，三遍等效72层，不改safetensors，每遍独立KV缓存；9955HX自测32K上下文T=1解码24.18 tok/s，T=3为15.28 tok/s，但WikiText-2困惑度四种配置全在标准误内，随pass数涨的只有投机解码增益（26.5%到39.0%）；循环层花更多CPU换不到困惑度，默认仍是T=1；上游QSA旁路PR #33873还未合并，作者位精确复核并报了ggml-alloc孤儿leaf bug",
+      "summary_en": "llama-modchip v3.4.0 (GitHub release, Dec 6) integrates the Looped-Qwen4-35B-A3B adapter into llama-server: the 16 core layers (L12..L27) run two passes for an effective 56 or three passes for 72, without touching safetensors, each pass with independent caches; SealKV k4v2 and RouteCrack 2 speculative decoding stay compatible. Self-tests on a 9955HX (32K context): T=1 decodes at 24.18 tok/s, T=3 drops to 15.28 (37% loss), yet WikiText-2 perplexity stays within standard error across all four loop configurations, and only the relative speculative-decoding gain grows with passes (26.5% to 39.0%). Verdict: more CPU buys no perplexity; T=1 stays default. The v3.4.0 QSA Lightning Indexer bypass comes from upstream PR #33873 (unmerged); the author ran a bit-exact 9-config review and reported a ggml-alloc orphan-leaf reallocation bug (fixed in 39 minutes).",
+      "one_liner": "modchip v3.4.0实测循环层换不到PPL收益，T=3吞吐降37%只换来投机解码增益涨到39%",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e6cc5889.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "3995e2c1",
+      "title": "Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?",
+      "url": "https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from",
+      "source": {
+        "platform": "blog",
+        "author": "Doug Brown",
+        "original_date": "2026-12-06"
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "reverse-engineering",
+        "cpld",
+        "agents-at-work"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Doug Brown让Claude Code逆向两批便宜Altera USB Blaster克隆版的CPLD bitstream来源：先用Quartus II摸出EPM3064A fuse map，把bitstream反推成HDL，第一版30,682个fuse里差90个；把当年修bug的GitHub仓库喂给模型后发现源文件条目顺序影响结果，几轮迭代后两份设计fuse完全一致；结论是两家克隆几乎肯定都源自ixo-jtag开源项目（GPL 2.0或更新），并产出MAX 3000/7000 fuse map文档；可复用的选活标准：过程枯燥，结果可验证，人知道一定可解，这种活真的能交给agent干完",
+      "summary_en": "Doug Brown's follow-up (Dec 6) hands Claude Code the reverse-engineering job he once deemed not worth a human's time: recovering the CPLD bitstream origin of two batches of cheap Altera USB Blaster clones. The model used Quartus II 13.0sp1 to probe the EPM3064A fuse map and decompiled the readback bitstream to HDL; the first pass missed 90 of 30,682 fuses. The breakthrough came from pointing the model at his old bug-fix GitHub repo, revealing that source-file entry order affected the output; after a few iterations both designs matched the original bitstreams fuse-for-fuse. Conclusion: both clone vendors almost certainly derive from the open-source ixo-jtag project (GPL 2.0+), and he published an extended fuse-map document for the Altera MAX 3000/7000 families. Reusable task-selection heuristic for agent work: extremely tedious, verifiable results, and a human who knows it is solvable.",
+      "one_liner": "Claude Code逆向CPLD bitstream对齐全部30,682个fuse，两家克隆确认源自GPL开源项目ixo-jtag",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/3995e2c1.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f96b3f68",
+      "title": "SubQ Snap 1.3 scores 77 on the Decision Index v2.1",
+      "url": "https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1",
+      "source": {
+        "platform": "blog",
+        "author": "Artificial Analysis",
+        "original_date": "2026-12-07"
+      },
+      "category": "industry",
+      "tags": [
+        "artificial-analysis",
+        "decision-models",
+        "benchmarks"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Artificial Analysis 12月7日：SubQ Snap 1.3以77分登顶Decision Index v2.1，前代Snap 1.2为73，1.1为68，略高于Liquid AI d1.3-ultra的76；定价不变（$0.04/1M input，384K上下文，免费至12月13日）；增量主要来自AA-Symmetry +11（92，榜首）与AA-Paperclip all-pass从62%到69%；HLE-MultiChoice的分数靠弃权换的：尝试率从50%降到22%，准确率从9%降到2%，Brier从0.17到0.14；决策模型榜的分要看弃权结构，不只看headline",
+      "summary_en": "Artificial Analysis changelog (Dec 7): SubQ Snap 1.3 tops the Decision Index v2.1 at 77, up from Snap 1.2's 73 and 1.1's 68, slightly above Liquid AI d1.3-ultra (76) and Base Labs Bison 31B (76). Pricing unchanged: $0.04/1M input, 384K context, $137/1M Decision Index tasks, free until Dec 13. Gains concentrate in AA-Symmetry (+11 to 92, first place) and AA-Paperclip (all-pass 62% to 69%). The HLE-MultiChoice improvement is bought with abstention: attempt rate fell from 50% to 22% and accuracy from 9% to 2%, while Brier improved 0.17 to 0.14; ignoring confidence the headline is 64 (from 59). Reading decision-model leaderboards requires looking at abstention structure, not just the headline score.",
+      "one_liner": "SubQ Snap 1.3登顶Decision Index v2.1（77分），HLE增益来自弃权：尝试率50%降到22%",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/f96b3f68.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f0354e7b",
+      "title": "GLM-5.4 effort tiers on Artificial Analysis: Max 42, High 36, Low 31",
+      "url": "https://artificialanalysis.ai/models/glm-5-4",
+      "source": {
+        "platform": "blog",
+        "author": "Artificial Analysis",
+        "original_date": "2026-12-07"
+      },
+      "category": "industry",
+      "tags": [
+        "artificial-analysis",
+        "glm",
+        "model-evaluation",
+        "effort-tiers"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Artificial Analysis 12月7日补评GLM-5.4的High与Low effort档：Intelligence Index三档为Max 42，High 36，Low 31（页FAQ/表口径），Max已于12月3日先出；Z AI专有模型，1M上下文，定价$1.40/$4.40每1M token，blended约$0.90；Max档约$5.08/task，13.6 min/task，TTFT 37.46s；公开榜顶栏仍是Claude Fable 5.2的65，GPT-6.2 Astra与Gemini 4 Neon的62，effort档位正在成为厂商定价与评测的新分层轴",
+      "summary_en": "Artificial Analysis added GLM-5.4 (High) and GLM-5.4 (Low) evaluations to its changelog on Dec 7; the Max tier had appeared Dec 3. The model page shows a three-tier Intelligence Index: Max 42, High 36, Low 31 (FAQ/table values). GLM-5.4 is Z AI's proprietary model, released Dec 2, 1M context, reasoning-capable, priced $1.40 in / $4.40 out per 1M tokens (blended about $0.90); the Max tier runs about $5.08/task, 13.6 min/task, TTFT 37.46s. The public leaderboard top bar remains Claude Fable 5.2 at 65, GPT-6.2 Astra and Gemini 4 Neon at 62. Effort tiers are becoming a real pricing and evaluation stratification axis, and per-tier scores now land in changelogs separately.",
+      "one_liner": "GLM-5.4三档Intelligence Index落地：Max 42，High 36，Low 31，effort分层成评测新轴",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/f0354e7b.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "72ae3f3e",
+      "title": "Salesforce Agent Identity and Scoped Access go GA for personal third-party agents",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context",
+      "source": {
+        "platform": "blog",
+        "author": "Salesforce",
+        "original_date": "2026-12-08"
+      },
+      "category": "industry",
+      "tags": [
+        "agent-identity",
+        "enterprise-governance",
+        "agent-memory",
+        "salesforce"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Salesforce 12月8日把Agent Identity与Scoped Access推到GA，对象是代表单个员工的第三方agent：每个agent有独立身份记录，管理员单独定义可碰什么，权限不超过所代表员工，审计能区分人改与agent改；组织级Headless路径要到2027年初；计量同步落地：个人agent按许可用户给月度action额度并全org池化（12,500到200），企业agent走Flex Credits约$0.01/$0.10一次；伪装成普通集成躲注册被条款禁止；企业agent身份与共享记忆的治理样板，MCP与第三方coding agent接入都会被传导",
+      "summary_en": "Salesforce shipped Agent Identity and Scoped Access to GA on Dec 8, scoped to third-party agents acting on behalf of a single employee: each agent gets its own identity and separately scoped access, permissions never exceed the representing employee's, and audits can distinguish human edits from agent edits. The organization-level Headless path lands early 2027. Metering ships alongside: personal agents draw from an org-pooled monthly action allowance per licensed user (Max tier 12,500 down to Starter 200); enterprise agents meter via Flex Credits at roughly $0.01/$0.10 per operation; posing as ordinary integration to dodge registration is prohibited. With Agent Memory already GA on Data 360 (episodic summaries plus semantic profile facts), this is a complete governance blueprint for enterprise agent identity and shared memory.",
+      "one_liner": "Salesforce给第三方agent单独身份与Scoped Access：权限不超所代表员工，计量走action额度与Flex Credits",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/72ae3f3e.md",
+      "images": [],
+      "added_date": "2026-12-08",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-08",
-  "total_entries": 3790
+  "total_entries": 3804
 }
