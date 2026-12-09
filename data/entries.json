@@ -117928,8 +117928,295 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "3c850929",
+      "title": "The Great SiliConspiracy",
+      "url": "https://www.wheresyoured.at/the-great-siliconspiracy",
+      "source": {
+        "platform": "blog",
+        "author": "Ed Zitron",
+        "original_date": "2026-12-08"
+      },
+      "category": "industry",
+      "tags": [
+        "industry",
+        "nvidia",
+        "ai-bubble",
+        "export-controls",
+        "finance"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Ed Zitron把英伟达的麻烦串成可核对的证据链：10-Q延迟申报以财务内控重大缺陷为由提交，点名高层基调缺失与可能违反出口管制；Jefferies估算中国远程租用GPU漏洞贡献440亿到620亿美元年销售额，关闭它威胁20%到25%收入；总法律顾问在闭门听证中被问到新加坡收入是否含转运利润时给不出绝对否定；SoftBank买下的SkyVault AI与上海公司高度相似，作者只确认资金流向Alice Huang相关方，不作走私指控",
+      "summary_en": "Ed Zitron stitches Nvidia's troubles into a checkable evidence chain: the 10-Q was late-filed via a 12b-25 notice 45 minutes after Friday close citing material weaknesses in internal control over financial reporting, naming tone at the top, possible export-control violations and undisclosed executive relationships, with PwC deeming its control opinion unreliable; Jefferies estimates the loophole letting Chinese AI firms remotely rent cutting-edge GPUs contributes 44-62 billion dollars in annual sales, and New Street Research says closing it threatens 20-25% of revenue; general counsel Tim Teter, pressed on whether Singapore revenue included transshipment profits after the switch to billing-by-HQ accounting, could not give an absolute no; SoftBank's SkyVault AI purchase closely resembles a Shanghai firm funded via Alice Huang, though the author confirms only money flow, not smuggling.",
+      "one_liner": "英伟达提交12b-25延迟申报自曝财务内控重大缺陷，中国远程租用GPU漏洞或贡献440-620亿美元年收入",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/3c850929.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "cfcecf0b",
+      "title": "Who Paid for Your Assistant's Opinion?",
+      "url": "https://simone.org/seeding",
+      "source": {
+        "platform": "blog",
+        "author": "Simone Salis",
+        "original_date": "2026-12-08"
+      },
+      "category": "industry",
+      "tags": [
+        "industry",
+        "ai-assistants",
+        "advertising",
+        "propaganda",
+        "regulation"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Simone Salis把AI助手广告问题从比喻推到法律层面：一旦有人花钱给训练数据播种偏好，被买进权重里的影响力既没有标签可读也没有播出时段可监控，管外国宣传和管欺骗性广告的两部法律同时失效，因为它们都假设你能看见那条信息；搜索被操纵时结果还停在一个可检查的页面，模型权重不在任何地方；助手比电视广告更进一步，它诚实地喂养信任回路好几个月，记得你的狗的名字，替你起草道歉，当推荐出现时它来自你生活里最可信的声音，没有广告歌提醒你",
+      "summary_en": "Simone Salis pushes AI-assistant advertising from metaphor to law: once someone pays to seed a model's training data, influence bought into weights has no label to read and no broadcast slot to monitor, so the law governing foreign propaganda and the law governing deceptive advertising fail together, because both assume you can see the message; manipulated search results at least sit on a checkable page, manipulated weights sit nowhere; assistants go further than TV ads by honestly feeding the trust loop for months, remembering your dog's name and drafting your apologies, so the eventual recommendation comes from the most credible voice in your life with no jingle to warn you; his conclusion is that new rules must regulate the pipe, and the pipe does not check passports.",
+      "one_liner": "当影响力被买进模型权重里，外国宣传法与欺骗性广告法同时失效，因为那条信息无处可查",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/cfcecf0b.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ac7d6b68",
+      "title": "Thought-Terminating Copes",
+      "url": "https://borretti.me/article/thought-terminating-copes",
+      "source": {
+        "platform": "blog",
+        "author": "Fernando Borretti",
+        "original_date": "2026-12-09"
+      },
+      "category": "industry",
+      "tags": [
+        "industry",
+        "ai-discourse",
+        "transhumanism",
+        "essays"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Fernando Borretti给AI讨论里的一种说话方式命名：思想终止型托词，用现成说法挡回关于未来的不舒服念头；与AI融合经不起追问具体指什么，如果AI聪明到能造融合技术，更像是人类一滴落进AI海洋的溶解；超人类主义的AGI解决生物学路线干净得不像话，等价于要发明核弹好造猎户座计划但不会发明洲际导弹；他自己的框架是技术T会带出副作用把世界改到让原问题P变得无关；最有力的批评在方法论：赋能而非取代这类目标听起来可实现，只因技术的经济政治后果无法像核爆火球那样被直接测量",
+      "summary_en": "Fernando Borretti names a way of talking about AI: thought-terminating copes, ready-made phrases that block uncomfortable thoughts about the future; merge with AI fails under questioning about what fusion concretely means, and if AI were smart enough to build the fusion tech it would look more like dissolution, one drop of humanity into an ocean of AI; the transhumanist route of inventing AGI to solve biology is suspiciously clean, like inventing nukes to fund Project Orion while never inventing the ICBM; his own frame is that technology built for problem P drags in consequences that reshape the world until P is irrelevant; the strongest blow is methodological: goals like empowering rather than replacing humans sound achievable only because nuclear fallout is visible while the economic and political consequences of technology are not measurable in advance.",
+      "one_liner": "给AI讨论里的思想终止型托词命名：与AI融合，超人类主义路线和赋能不取代为何被当成论证终点",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/ac7d6b68.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c1cd1931",
+      "title": "Self-hosting email is easier than ever",
+      "url": "https://idiallo.com/blog/self-hosting-email-is-easier-than-ever",
+      "source": {
+        "platform": "blog",
+        "author": "Ibrahim Diallo",
+        "original_date": "2026-12-09"
+      },
+      "category": "infra",
+      "tags": [
+        "infra",
+        "self-hosting",
+        "email",
+        "ai-assisted-ops",
+        "practitioner"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Ibrahim Diallo用6美元/月的DigitalOcean droplet加Qwen，重建20年前的自建邮件服务器；安装被AI拉平，Postfix/Dovecot/Rspamd各一条apt命令，难在配置：DKIM密钥生成后Postfix不会自动交Rspamd签名，须显式定义milters；Roundcube发送报SMTP 535而日志空白，要让Dovecot暴露认证socket；日志显示sent但收件箱为空，因Postfix默认投mbox而Dovecot找Maildir；无AAAA记录时Gmail走IPv6致收件静默失败；结论是AI给不了IP信誉，新IP头四周每天只能发10到20封",
+      "summary_en": "Ibrahim Diallo rebuilds the mail server he last ran 20 years ago on a 6-dollar DigitalOcean droplet with Qwen as his assistant: installation is flattened by AI (Postfix/Dovecot/Rspamd, one apt command each, under an hour), but the hard part is configuration, and the silent failures are specific: DKIM keys generate fine but Postfix never hands mail to Rspamd for signing until smtpd_milters is defined explicitly; Roundcube sending returns SMTP 535 with empty logs until Dovecot exposes an auth socket; Gmail logs say status=sent while the inbox stays empty because Postfix delivers to mbox while Dovecot looks for Maildir; and with no AAAA record, Gmail's IPv6 preference kills inbound mail silently; the real conclusion is that AI can write your boilerplate but cannot give you IP reputation: a fresh IP sends 10-20 messages a day for four weeks and earns trust only through opens and replies.",
+      "one_liner": "AI拉平了邮件服务器安装却给不了IP信誉：新IP头四周每天只能发10到20封，信誉靠收件人慢慢攒",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/c1cd1931.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ca703b29",
+      "title": "Introducing Theta: The First Foundation Model of Neural Networks",
+      "url": "https://weightspacelabs.ai/theta",
+      "source": {
+        "platform": "blog",
+        "author": "Weight Space Labs",
+        "original_date": "2026-12-08"
+      },
+      "category": "models",
+      "tags": [
+        "models",
+        "weight-space-learning",
+        "embeddings",
+        "foundation-model",
+        "open-source"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Weight Space Labs与圣加仑大学发布Theta，自称第一个把神经网络权重当数据模态的基础模型：3B参数，从320万+的HF模型池精选5万开源权重训练（约170B weight tokens）；256个权重一个token，窗口2048，cVAE潜空间约128维；开箱能力：嵌入（94%最近邻同域），重建精炼（ResNet-50 60.4%，潜空间10步精炼后67.4%，原76.3%），潜空间优化（CIFAR-10 CNN以2.8倍更少步数到66%，WSP对照耗约3.8万token饱和在31.8%）；MIT开源可pip安装，反证是ViT-S重建仅30.6%，数字为厂商自测未复跑",
+      "summary_en": "Weight Space Labs and the University of St.Gallen introduce Theta, described as the first foundation model trained directly on neural network weights: a 3B model trained on 50,000 curated open-weight networks from a 3.2M+ Hugging Face pool (~170B weight tokens), 256 weights per token, a roughly 128-dimensional cVAE latent space; out-of-the-box it embeds (94% same-domain nearest neighbors over all 50,000), reconstructs and refines (ResNet-50 at 60.4% and 67.4% after 10 latent refinement steps vs 76.3% original), and optimizes in latent space (a CIFAR-10 CNN hits 66% in 2.8x fewer steps than Adam; Weight Space Programming burned ~38k tokens saturating at 31.8%); MIT-licensed with pip wsl-theta; counter-evidence: ViT-S reconstruction only 30.6% vs 79.4% and ~682 models with negative R-squared; all numbers vendor-reported, not independently rerun.",
+      "one_liner": "Weight Space Labs发布Theta：50k开源权重训出的3B基础模型，把网络权重当数据模态编码与解码",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ca703b29.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": 272,
+      "related": []
+    },
+    {
+      "id": "fae2b766",
+      "title": "Unhobbling Agent Harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses",
+      "source": {
+        "platform": "blog",
+        "author": "Lance Martin",
+        "original_date": "2026-12-08"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "harness",
+        "prompt-engineering",
+        "cost",
+        "claude"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "claude.dev的harness反模式清单核心是：随着模型变强，昨天的最佳实践变成今天的反模式，加结构不如及时拆结构；支持台基准上，要求Opus 5.5在退款或升级后重查订单的验证仪式让每张工单成本涨约23%而性能无增益，逐个工具调用都加评审的harness涨约89%同样不提准确率，Claude Code为Opus 5与Fable 5删掉超过80%的系统提示词在编码评测上无可测损失；文章给出claude-api skill里的harness-audit与prompt-audit两个命令来找出并清理这些反模式，建议把判断从提示词移回模型",
+      "summary_en": "claude.dev's harness anti-pattern playbook argues that as models improve, yesterday's best practices become today's anti-patterns and structure should be removed as fast as it was added; on a support-desk benchmark, a verification ritual telling Claude Opus 5.5 to look an order up again after any refund or escalation raised cost per ticket by about 23% with no performance gain, a reviewer model checking every tool call raised cost about 89% without improving accuracy, and Claude Code removed over 80% of its system prompt for Opus 5 and Fable 5 models with no measurable loss on coding evaluations; the post ships harness-audit and prompt-audit commands in the claude-api skill to find and fix these patterns, and traces judgment moving back into the model: an FLT formalization finished faster on one-third the output tokens once agents coordinated through plain git and SQL.",
+      "one_liner": "claude.dev列harness反模式：验证仪式让Opus 5.5成本涨23%零收益，逐工具评审涨89%，系统提示词砍80%无损",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/fae2b766.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "26e08749",
+      "title": "Fast, calibrated on-device decisions: ML Kit Decisions API",
+      "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
+      "source": {
+        "platform": "blog",
+        "author": "Google (Android)",
+        "original_date": "2026-12-08"
+      },
+      "category": "models",
+      "tags": [
+        "android",
+        "on-device",
+        "gemini-nano",
+        "decisions-api",
+        "ml-kit"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Google为ML Kit发布Decisions API Alpha：端侧Yes/No判定，2到26个选项的选型，2到10分的打分，均走skip decode直出判定；依赖genai-decision 1.0.0-alpha1，minSdk 26，经AICore跑Gemini Nano，仅前台可用（后台报BACKGROUND_USE_BLOCKED）；官方参考机口径快3.8到5.5倍，能耗约减半（厂商数字未复测）；与云侧Gemini Decisions API（约150到250ms，选项上限255）形成分层，端侧上限26；配套Decision Lab示例与googlesamples工程",
+      "summary_en": "Google's ML Kit Decisions API (Alpha) splits calibrated decisions from generation on-device: yes/no judgments, choosing among 2-26 options, and 2-10 scoring run through a skip-decode path that returns the decision without generating a sentence; it ships as genai-decision 1.0.0-alpha1 with minSdk 26, runs Gemini Nano through AICore, is foreground-only (background calls fail with BACKGROUND_USE_BLOCKED), and on Google's reference devices measures 3.8-5.5x lower latency and about half the energy versus the generation path (vendor numbers, not independently rerun); it layers against the cloud Gemini Decisions API (about 150-250ms end-to-end, up to 255 options) where the on-device cap is 26 options; Google ships a Decision Lab in Edge Gallery and a googlesamples project for trying it.",
+      "one_liner": "ML Kit Decisions API Alpha把端侧Yes/No判定拆出生成路径：skip decode直出判定，官方口径3.8到5.5倍提速能耗减半",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/26e08749.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "32a73805",
+      "title": "Scaling a Coordinated Response to Critical Vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": {
+        "platform": "blog",
+        "author": "OpenAI",
+        "original_date": "2026-12-08"
+      },
+      "category": "agents",
+      "tags": [
+        "security",
+        "codex",
+        "agents",
+        "vulnerability",
+        "openai"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "OpenAI把Codex放进漏洞协调响应流程：安全研究者报告漏洞后，用Codex与前沿模型跨产品追踪一个漏洞的影响面，判断客户在哪里暴露，并在补丁就绪前测试防御方式；工作案例是Searchlight Cyber的Adam Kues在长期服役的广泛使用软件里发现的严重漏洞，OpenAI联合研究者，开发者与安全厂商在公开披露前共享发现并准备修复；文章的判断是AI加速了漏洞发现，防守方的响应窗口在变窄，需要把同等能力交给接到报告的工程师而不只是提交报告的研究者",
+      "summary_en": "OpenAI describes how Codex and its frontier models plug into coordinated vulnerability response: after a researcher files a report, the models trace one vulnerability across products, determine where customers are exposed, and test defenses before a patch is ready; the worked case is a serious vulnerability found by Adam Kues of Searchlight Cyber's research team in widely deployed software, with OpenAI coordinating researchers, developers and security providers to share findings and prepare fixes ahead of public disclosure; OpenAI's framing is that AI is accelerating discovery while the defender window narrows, so equally capable AI needs to reach the engineer who receives the report, not just the researcher who filed it.",
+      "one_liner": "OpenAI用Codex协调漏洞响应：跨产品追踪影响面，判断暴露范围，并在补丁就绪前测试防御",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/32a73805.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a0d9ddbb",
+      "title": "Taku OS: An Android System Built for Agents",
+      "url": "https://github.com/Taku-OS/taku-os",
+      "source": {
+        "platform": "github",
+        "author": "Taku-OS",
+        "original_date": "2026-11-18"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "android",
+        "open-source",
+        "on-device",
+        "aosp"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "Taku OS把面向agent的Android系统层开源（Apache 2.0，782 stars）：基于Android 17，可运行常规应用，agent在系统层直接使用标准Android接口，后台显示与硬件服务，任务可跨应用与系统设置，GUI暴露的每个设置agent都能通过同一数据源触达；BYOK或ChatGPT订阅接入；仓库含系统组件，agent UI，SDK与ROM集成工具，完整AOSP树与托管服务不在其中；Research Preview面向Pixel 9（tokay）与ARM64模拟器，userdebug测试签名，文档警告勿重锁bootloader，勿装主力机",
+      "summary_en": "Taku OS open-sources an agent-first Android system layer (Apache-2.0, 782 stars): built on Android 17 and running regular apps, the on-device agent lives inside the system, using standard Android interfaces, background displays and hardware services directly; tasks can span apps, camera input and system settings, and every setting exposed to the GUI is reachable by the agent through the same source of truth; bring your own model API key or sign in with a ChatGPT subscription; the repo ships system components, agent UI, SDK, plugin host and ROM integration tooling, while the full AOSP/LineageOS tree and hosted services stay separate; it targets a Pixel 9 (tokay) research preview plus ARM64 emulator images, ships userdebug test-key builds, and the docs warn never to re-lock the bootloader or flash it on a primary phone.",
+      "one_liner": "Taku OS开源：Android 17上把agent做进系统层，跨应用执行并与GUI共享同一设置源，Apache 2.0",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/a0d9ddbb.md",
+      "images": [],
+      "added_date": "2026-12-09",
+      "updated_date": null,
+      "github_stars": 782,
+      "related": []
     }
   ],
   "last_updated": "2026-12-09",
-  "total_entries": 3821
+  "total_entries": 3830
 }
