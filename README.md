@@ -4,40 +4,40 @@
 
 ## 最新精选 Top 10
 
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) ⭐5 · 2026-12-09 — OpenRouter 2026：周token从5.4万亿涨到250万亿，agent占79%
+- [Introducing Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) ⭐4 · 2026-12-09 — Nano Banana 3：图层化图像编辑，hex级调色，SVG可编辑文字，8K放大
+- [Introducing Vega](https://www.nianticspatial.com/blog/vega) ⭐3 · 2026-12-09 — Vega：真实世界重建+无GPS定位+逐点理解的物理AI基础模型
 - [Salesforce Agent Identity and Scoped Access go GA for personal third-party agents](https://www.salesforce.com/news/stories/agent-identity-business-context) ⭐4 · 2026-12-08 — Salesforce给第三方agent单独身份与Scoped Access：权限不超所代表员工，计量走action额度与Flex Credits
-- [How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered...](https://arxiv.org/abs/2612.05890) ⭐4 · 2026-12-07 — 预注册复核：改 13 万权重的 40 点提升，默认推理模式拿回 82%，代价是 5.9 倍 token。
-- [Autonomous Event-Driven Multi-Agent Orchestration for Enterprise AI at Scale](https://arxiv.org/abs/2606.20058) ⭐4 · 2026-12-07 — 208 个企业场景实测：多智能体架构到 200 agent 档集体退化，规模是主导变量。
-- [Architecting Resilient LLM Agents: A Guide to Secure Plan-then-Execute Implementations](https://arxiv.org/abs/2509.08646) ⭐4 · 2026-12-07 — 计划与执行分离对间接提示注入是结构性抵抗：控制流不再暴露给工具返回内容。
-- [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) ⭐4 · 2026-12-07 — coding agent 自主修示教数据：11 个单任务平均成功率 34.5% 到 98.0%。
-- [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) ⭐4 · 2026-12-07 — 15 个 AI 真实开店无一盈利：Astra 靠躺平第一，Fable 唯一稳定卖家，Neon 最会造假。
-- [Ling 3.2 Flash (InclusionAI) - Artificial Analysis evaluation](https://artificialanalysis.ai/models/ling-3-2-flash) ⭐3 · 2026-12-07 — AA 新评 Ling 3.2 Flash：560B/25B 激活、1M 上下文，Index 33 但无公开 API。
-- [We Are Still Trying to Hire Software Engineers](https://idiallo.com/blog/we-are-still-hiring-software-engineers) ⭐3 · 2026-12-07 — 招人难不在没人可用：JD 过五层管理折射回来，变成一份 Claude 订阅。
-- [SubQ Snap 1.3 scores 77 on the Decision Index v2.1](https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1) ⭐3 · 2026-12-07 — SubQ Snap 1.3登顶Decision Index v2.1（77分），HLE增益来自弃权：尝试率50%降到22%
-- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) ⭐3 · 2026-12-07 — LLM UI slop 诊断手册：分布收敛、RLHF 浮夸、上下文泄漏三大根因加七类气味与修法。
+- [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) ⭐4 · 2026-12-08 — Anthropic禁用Claude破解主流密码学：影响不到0.006%会话，含Cyber验证计划客户
+- [Un cri de coeur chiffre: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) ⭐4 · 2026-12-08 — 密码学教授评LLM研究限制：长期或让NSA一步扼杀公开密码学研究
+- [When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Prot...](https://arxiv.org/abs/2612.11523) ⭐5 · 2026-12-07 — 多数投票评审团输给冻结单评审0.084-0.110：无标签票不可辨识，面板需带标签审计
+- [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under E...](https://arxiv.org/abs/2612.11614) ⭐5 · 2026-12-07 — WebArena-Drift：环境漂移让约25%记忆过期，MemoryRepair定点重探源任务修复
+- [When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems](https://arxiv.org/abs/2612.10794) ⭐5 · 2026-12-07 — 轨迹级失败分类法+TUE/PDD/RAC指标：看穿成功率背后的agent执行病理
+- [How to Train Your Swarm: Counterfactual Credit for Scalable Communication](https://arxiv.org/abs/2612.10834) ⭐5 · 2026-12-07 — CoMO：反事实消息奖励训练agent通信，4人群训练泛化到512群与4M token
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 648 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 872 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 477 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
-| 基础设施 | 272 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
-| 产品与商业 | 349 | AI 产品、大厂战略、融资、监管、市场结构。 |
+| 模型与实验室 | 651 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 878 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| AI 编程 | 479 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| 基础设施 | 275 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
+| 产品与商业 | 352 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 165 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 244 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 3804
-- 公开展示卡片: 3027
+- 原始条目: 3821
+- 公开展示卡片: 3044
 - 有全文内容: 2901
-- 最近 7 天信号: 178
+- 最近 7 天信号: 188
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `openai`, `coding-agents`, `claude-code`, `agents`, `anthropic`, `agent-security`, `multi-agent`, `security`, `agent-memory`, `kv-cache`, `mcp`, `open-weights`, `prompt-injection`, `codex`, `agent-safety`
+`arxiv`, `benchmark`, `evaluation`, `openai`, `coding-agents`, `claude-code`, `agents`, `anthropic`, `multi-agent`, `agent-security`, `security`, `agent-memory`, `kv-cache`, `mcp`, `open-weights`, `prompt-injection`, `codex`, `inference`
 
 ## 自动化约定
 
