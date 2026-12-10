@@ -118215,8 +118215,319 @@
       "updated_date": null,
       "github_stars": 782,
       "related": []
+    },
+    {
+      "id": "ae2d00cb",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "https://arxiv.org/abs/2612.13673",
+      "source": {
+        "platform": "arxiv",
+        "author": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+        "original_date": "2026-12-08"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "evaluation",
+        "llm-judge",
+        "negotiation",
+        "persuasion"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "AI系统越来越多地充当社会行为者：说服用户，参与谈判，代用户行动；LLM裁判能给行为打分，但与人类评分者的一致性只说明裁判像评分者，不说明所打分数对应真实结果；论文检验仅凭记录结果能验证什么：给一个有理论依据的rubric，看逐回复与整轨迹分数能否在各阶段预测最终决策；谈判任务中强推理裁判的分数把最后四分之一区间的held out预测误差降低39.3%（48页，NeurIPS 2026 Workshop收录）",
+      "summary_en": "AI systems increasingly act as social actors: they persuade, negotiate, and act on a person's behalf, so measuring how a system bears on a decision is a precondition for studying whether it supports agency or exploits it. LLM judges can score the behavior, but agreement with human raters only shows the judge scores as a rater would, not that what it scores matches the actual outcome. The authors test what recorded outcomes alone can establish: given a theory-grounded rubric, do reply-level and trajectory-level scores predict the final decision at each stage? In negotiation, a strong reasoning judge's rubric scores cut held-out prediction error by 39.3% in the final quartile of the interaction, and a generic natural-language rubric does not. (48 pages; accepted at the NeurIPS 2026 Workshop on AI and the Self)",
+      "one_liner": "LLM裁判评分首次用真实谈判结果校验：末段预测误差降39.3%，通用rubric做不到",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ae2d00cb.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "682968ad",
+      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
+      "url": "https://arxiv.org/abs/2612.13623",
+      "source": {
+        "platform": "arxiv",
+        "author": "David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri Staufer, Manuel Tonneau, Jan Batzner",
+        "original_date": "2026-12-08"
+      },
+      "category": "learning",
+      "tags": [
+        "evaluation",
+        "toxicity",
+        "reproducibility",
+        "benchmark"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "自动毒性评分依赖具体工具，版本和配置，论文却常把它写成文本自身的属性；作者提出评分必须可识别，可复现才能谈效度，并普查8,215篇论文中21,729次工具使用：仅11.3%可识别，6.8%附可复现配置；Perspective API将于2026年底关停，迁移工具时大量已发表毒性结果将无法验证（73页，代码与ToxTrace数据公开）",
+      "summary_en": "Researchers use automated toxicity scores from Perspective API, moderation endpoints, guard models, and LLM judges to evaluate language models, yet each score depends on a tool, its version, and its configuration, while published studies mostly present scores as a property of the text. As Perspective shuts down at the end of 2026, the authors argue a score must be identifiable and reproducible before its validity can be assessed. A census of 8,215 papers with 21,729 instrument uses finds only 11.3% identifiable and 6.8% also reproducible, so most published toxicity results will resist validation as instruments disappear. (73 pages; code and ToxTrace data released)",
+      "one_liner": "毒性评分普查：8,215篇论文仅6.8%可复现，Perspective关停后大批结果无法验证",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/682968ad.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "08dd38f4",
+      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
+      "url": "https://arxiv.org/abs/2612.13587",
+      "source": {
+        "platform": "arxiv",
+        "author": "Ziru Chen, Ramya Sree Boppana, et al.",
+        "original_date": "2026-12-08"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "self-evolution",
+        "skills",
+        "gdpval"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "技能自进化通常靠外部验证器判断轨迹成败，而专业任务的成功往往是定性，隐性，难以自动验证的；SkillOpt GDP改为全程无参考：LLM批判轨迹，生成技能，自校验更新，不需要真值验证器或rubric；GDPval上加权rubric分数最高涨5.0点，学到的技能迁移到未见过的JobBench任务最高涨4.3点，并发布GDPJudgeBench诊断轨迹裁判在何时可靠",
+      "summary_en": "Skill-based self-evolution lets agents learn from experience, but existing methods rely on external verifiers to identify successful and failed trajectories, an assumption that breaks for real professional tasks where success is qualitative, implicit, and hard to verify. The authors adapt SkillOpt into SkillOpt-GDP, a fully reference-free pipeline where LLMs critique trajectories, generate skills, and validate proposed updates without ground-truth verifiers or rubrics. On GDPval it improves weighted rubric scores by up to 5.0 absolute points, with learned skills transferring to unseen JobBench tasks for gains of up to 4.3 points; GDPJudgeBench diagnoses when trajectory judging is reliable.",
+      "one_liner": "无验证器技能自进化：LLM自批轨迹自生成技能，GDPval加权分+5.0并迁移到未见任务",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/08dd38f4.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "161e81be",
+      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
+      "url": "https://arxiv.org/abs/2612.13614",
+      "source": {
+        "platform": "arxiv",
+        "author": "Umair Mehmood Imam",
+        "original_date": "2026-12-08"
+      },
+      "category": "models",
+      "tags": [
+        "privacy",
+        "pii",
+        "models",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "在文本进入LLM前遮蔽个人数据，在答案中原样还原的PII模型Heimdal，覆盖25种欧洲语言；第三方REDACT基准13种语言上个人数据字符泄漏率7.9%，低于GLiNER2的12.9%和OpenAI隐私滤镜的16.0%，是六款受测模型中全部13种语言的最低值；作者如实披露：Gretel英文仍输给bardsai v3（其训练分布内），且所用基准全部是合成数据（7页）",
+      "summary_en": "Bineric Heimdal masks personal data in text before it reaches any LLM and puts the real values back in the answer, covering 25 European languages. On the third-party REDACT benchmark across its 13 European languages it leaves 7.9% of personal-data characters visible, versus 12.9% for GLiNER2 and 16.0% for the OpenAI privacy filter, the lowest of six tested models in every one of the 13 languages; on Gretel multilingual and nor-check it leaks less than GLiNER2 and at most half as much as the OpenAI filter. The author discloses that bardsai v3 still wins on Gretel English, its own training distribution, and that all benchmarks used are synthetic. (7 pages)",
+      "one_liner": "PII遮蔽模型Heimdal：REDACT泄漏率7.9%优于GLiNER2与OpenAI滤镜，25种欧洲语言",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/161e81be.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "167ed960",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://arxiv.org/abs/2612.13675",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li, Difan Zou, Gang Yu",
+        "original_date": "2026-12-08"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "reinforcement-learning",
+        "auxiliary-tasks"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "基础模型智能体的RL受限于环境交互次数，常见辅助任务让模型重建下一帧文本观察，目标冗余且只覆盖长任务里的一步转移；OSCP改为复用当轮rollout，从成功轨迹抽取任务相关的状态变化并按时间排序，在多个交互步用历史加预测指令作为辅助查询来预测，让同样几次交互产出更多监督信号（18页，代码开源）",
+      "summary_en": "Foundation-model agents doing complex interactive tasks get limited supervision per environment interaction, and standard auxiliary environment-prediction trains the agent to reconstruct the next textual observation, whose targets carry redundant feedback and cover only one transition of a long-horizon task. OSCP (Ordered State-Change Prediction) instead reuses the rollouts collected by the current policy at each update, extracts task-relevant state changes from successful trajectories, and orders them in time to form auxiliary prediction targets queried from the interaction history at multiple steps, extracting more supervision from the same interactions for RL. (18 pages; code released)",
+      "one_liner": "OSCP辅助RL：从成功轨迹抽取有序状态变化作预测目标，提升每次交互的监督密度",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/167ed960.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9ef95f87",
+      "title": "Safe Deployment-Time Learning from Untrusted Users",
+      "url": "https://arxiv.org/abs/2612.13633",
+      "source": {
+        "platform": "arxiv",
+        "author": "Derda Kaymak, Bing Liu",
+        "original_date": "2026-12-08"
+      },
+      "category": "learning",
+      "tags": [
+        "safety",
+        "deployment-time-learning",
+        "prompt-attack",
+        "vlm"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "部署后持续学习的智能体要向用户征集新类标签，DTL管线用VLM和分类器校验，用LLM判断新词是否为已知类同义词，但这开出两条攻击通道：攻击者抢先命名新类并诱导LLM，可在不打错标签的情况下让89.1%测试图被吸收进已有类；只喂VLM会放行的错名图片则几乎全部假标签都被学走；SafeDTL让视觉证据做最终裁决：并入已知类前需学习者同意，同义词裁定在图像证据一致前只是提案，反复被驳斥的说法被移除",
+      "summary_en": "An agent that keeps learning after deployment must get labels for novel classes from users. A practical pipeline (DTL) checks each label against a vision-language model and the agent's classifier, and asks an LLM whether a new word is a synonym of a known one, but these checks open two attack channels: an adversary who names a new class first and steers the LLM gets it absorbed by an existing class, misnaming up to 89.1% of test images, and one that shows only images the VLM accepts under a wrong name gets almost all false labels learned. SafeDTL makes the agent's visual evidence decide, keeping synonym verdicts as proposals until visual evidence agrees and removing repeatedly refuted claims.",
+      "one_liner": "部署后学习管线遭攻击：抢先命名加诱导LLM可错分89.1%图片，SafeDTL改由视觉证据裁决",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/9ef95f87.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f7b19726",
+      "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+      "url": "https://arxiv.org/abs/2612.13589",
+      "source": {
+        "platform": "arxiv",
+        "author": "Sike Xiang, Yuqicheng Zhu, Bohang Sun, Amir Atapour-Abarghouei, Jialin Yu",
+        "original_date": "2026-12-08"
+      },
+      "category": "models",
+      "tags": [
+        "diffusion-llm",
+        "hallucination",
+        "decoding"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "扩散语言模型经迭代去噪生成答案，一条轨迹出错不代表正确答案不可达：Dream在SimpleQA上15.04%的默认错误在候选深度20时参考答案仍潜在可达；但存在时间不对称：事实性错误在去噪后期更容易检出，而那时干预已难起效；ReTrace把幻觉缓解形式化为选择性轨迹搜索，用先前轨迹的晚期证据指导后续运行的早期干预，无需标准答案即可评估替代轨迹并选配置",
+      "summary_en": "Diffusion LLMs generate answers through iterative denoising, so an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. Phrase-level reachability analysis on Dream shows the reference answer remains latently reachable for 15.04% of default errors on SimpleQA at a candidate depth of 20. The authors observe a temporal asymmetry: factual errors are easier to detect late in denoising, when corrective interventions have already become less effective. They formulate hallucination mitigation as selective trajectory search, and ReTrace uses late-stage evidence from previous trajectories to guide early interventions in subsequent runs, reassessing alternatives without gold answers and using Learn-Then-Test to select the configuration.",
+      "one_liner": "扩散LLM幻觉缓解ReTrace：15.04%默认错误答案仍可达，晚期证据指导早期干预",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/f7b19726.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "17791176",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": {
+        "platform": "blog",
+        "author": "UK AI Security Institute",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "safety",
+        "cyber",
+        "evaluation",
+        "open-weights"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "AISI用三个加了固的靶场追踪开源权重模型在攻击性网络任务上落后闭源前沿的差距：Kimi K3.1 Pro与Claude Mythos 5在所有靶场表现相当，Doing Life端到端通关3/10对2/10，更难的DL Advanced为1/10，最难的Zero Energy两者都没攻破（GPT-6 Astra本月全通）；K3.1 Pro全程零拒绝，无需越狱，单次通关API成本约42美元；开源与闭源差距仍约4至7个月，但同样的时间差现在意味着更高的能力水位进入开源",
+      "summary_en": "The UK AI Security Institute built three hardened cyber ranges (Doing Life, Doing Life Advanced, Zero Energy) to track how far leading open-weight models trail the closed frontier on offensive cyber tasks. Moonshot AI's Kimi K3.1 Pro (open weights November 2026) performs comparably to Anthropic's Claude Mythos 5 (June 2026) on every range: Doing Life solved end-to-end 3/10 versus 2/10 for Mythos 5; on the harder Doing Life Advanced Kimi solved 1/10. Neither completed the hardest range Zero Energy, which OpenAI's GPT-6 Astra models solved in every completed run this month. Kimi K3.1 Pro refused none of the tasks and needed no jailbreak; solves cost about $42 each via API. AISI still estimates the open/closed gap at 4-7 months, now delivering a higher capability level.",
+      "one_liner": "AISI实测：开源Kimi K3.1 Pro攻击能力追平Claude Mythos 5，最难靶场两者均未攻破",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/17791176.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e7643182",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source": {
+        "platform": "blog",
+        "author": "OpenAI",
+        "original_date": "2026-12-09"
+      },
+      "category": "infra",
+      "tags": [
+        "infrastructure",
+        "energy",
+        "sustainability",
+        "chatgpt",
+        "codex"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "OpenAI基于2026年7月真实请求记录（覆盖略多于四分之一推理容量）给出每查询水电数据：中位数0.33瓦时电力，数据中心水0.002毫升，均值2.9瓦时，少数长任务把均值抬高；3至7月单查询平均电耗降27%，水耗降49%；局限：单月快照，不含训练（某旗舰预训练折合约2.43瓦时每查询），API流量与芯片制造，电网水与排放仅美国站点",
+      "summary_en": "OpenAI reports its best estimate of water and electricity per ChatGPT and Codex query in July 2026, from real request records covering just over a quarter of its inference capacity, saying it is the first industry study to report both data-center water and grid water (US sites). Median query: 0.33 Wh of electricity and 0.002 mL of data-center water; the average is 2.9 Wh because a small share of long jobs pulls the mean up. From March to July, average electricity per query fell 27% and data-center water fell 49% despite longer queries. Caveats: a one-month snapshot that excludes training (about 2.43 Wh per query so far for one flagship pretraining), API traffic, and chip manufacturing.",
+      "one_liner": "OpenAI首份推理水电报告：查询中位数0.33瓦时，数据中心水0.002毫升，训练另计",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/e7643182.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "14fd495f",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "source": {
+        "platform": "google",
+        "author": "Seth Odoom, Evan Otero",
+        "original_date": "2026-12-09"
+      },
+      "category": "industry",
+      "tags": [
+        "agents",
+        "coding",
+        "gemini",
+        "subscription",
+        "tooling"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Google开启30天试点：AI Ultra订阅者可把个人套餐接入第三方编码智能体（Amp，fx，Hermes Agent，omp，OpenClaw，OpenCode，Pi），用独立月度额度调用Gemini 4系列与3.5 Flash Lite，不影响Antigravity等已有限额；连接只授推理权限，不含Gmail，Drive或云账单；试点仅限个人@gmail账户与家庭套餐管理员，企业账户除外，超额可回退Gemini API key",
+      "summary_en": "Google launched a 30-day pilot (through January 9, 2027) letting Google AI Ultra subscribers connect their personal plan to third-party coding agents: Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi. Subscribers get a separate monthly allowance for Gemini 4 models (Neon, Carbon, Hydrogen) plus Gemini 3.5 Flash-Lite, with no impact on Antigravity, Gemini app, or AI Studio limits. The connection grants inference-only permissions and no access to Gmail, Drive, Chat, Cloud Billing, or API keys; the pilot covers individual @gmail.com subscribers and family plan managers only, excluding Workspace, Education, and Business accounts, with a paid Gemini API key as the fallback.",
+      "one_liner": "Google AI Ultra试点：个人订阅额度直连Amp，Hermes Agent，OpenClaw等第三方智能体",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/14fd495f.md",
+      "images": [],
+      "added_date": "2026-12-10",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-09",
-  "total_entries": 3830
+  "last_updated": "2026-12-10",
+  "total_entries": 3840
 }
