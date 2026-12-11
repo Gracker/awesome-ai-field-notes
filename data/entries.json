@@ -119008,8 +119008,297 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "6a26c9ef",
+      "title": "OpenAI API Dec 11 shutdown: gpt-5 and o3 families retire onto a sol/terra/luna replacement map, pro rides reasoning.mode",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "source": {
+        "platform": "blog",
+        "author": "OpenAI",
+        "original_date": "2026-12-11"
+      },
+      "category": "industry",
+      "tags": [
+        "openai",
+        "model-deprecation",
+        "api-migration",
+        "gpt-5",
+        "o3",
+        "reasoning-mode"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "按官方 deprecations 日历，2026-12-11 关停 gpt-5 全档与 o3/o3-pro：gpt-5 换 gpt-6.2-sol，mini 换 gpt-6.1-terra，nano 换 gpt-6-luna；pro 没有新模型名，官方路径是同一个 gpt-6.2-sol 加 Responses API 的 reasoning.mode: pro；产品侧退休通知不等于 API shutdown_date；微调跟随 base model 同日关停，12-15 起停建新 fine-tuning 任务，已有微调 ID 推理到 base model 关停为止",
+      "summary_en": "Per the official deprecations calendar, Dec 11, 2026 retires the gpt-5 family (gpt-5/-mini/-nano/-pro plus dated snapshots) and o3/o3-pro. Replacements: gpt-5 -> gpt-6.2-sol, gpt-5-mini -> gpt-6.1-terra, gpt-5-nano -> gpt-6-luna. Pro has no new model name: the official path is gpt-6.2-sol with reasoning.mode: pro in the Responses API - mode and effort are independent dials, and routers that only store model strings silently downgrade pro workloads. Product-side (ChatGPT/Codex) retirement notices do not set API shutdown dates. Fine-tuned versions follow their base model's date; new self-serve fine-tuning jobs stop Dec 15, 2026 while existing fine-tuned IDs keep serving until their base model shuts down. Later: Jan 14, 2027 moves gpt-4o snapshots and the 4.1 batch to gpt-6-luna; Apr 1, 2027 covers gpt-5.1/5.3-codex. Grounded in hydrated official docs; no live 4xx probe (no API key).",
+      "one_liner": "OpenAI API 12-11 关停 gpt-5/o3 全档：sol/terra/luna 三档替换表，pro 不是新模型名而是 gpt-6.2-sol 加 reasoning.mode: pro",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/6a26c9ef.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c68c82bd",
+      "title": "Software factories should have a low output volume",
+      "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume",
+      "source": {
+        "platform": "blog",
+        "author": "Sean Goedecke",
+        "original_date": "2026-12-11"
+      },
+      "category": "coding",
+      "tags": [
+        "ai-agents",
+        "software-factories",
+        "engineering-judgment",
+        "code-review"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Sean Goedecke 反对把产量当成软件工厂（agentic 系统跑完需求，编码，评审，测试，上线全循环）的目标：多数讨论在准备消化百倍千倍 PR 量，但他见过的最高影响特性往往只要两千行左右，好产品赢在少量精心打磨的功能，瓶颈是品味，设计与判断，不是代码量；理想工厂应在内部大量生成并迭代，对外每天产出一个真正好的小 PR，例外只有 megaproject 重写这类工作；花数百万美元 token 却瞄准产量是灾难性错误",
+      "summary_en": "Sean Goedecke argues software factories - agentic systems that automate the whole engineering loop from requirements to production - should target low output volume, not a torrent of code. Most discussion assumes factories will ship 100x-1000x the PRs and debates tooling for that world; he questions the premise. High-impact features he has shipped needed around two thousand lines, good products win on a small curated set of polished features, and the real bottlenecks (taste, design, judgment) are not solved by volume. His ideal factory writes a ton of code internally and iterates until it emits one small, actually good PR per day; megaproject rewrites are the exception where volume is justified. Spending millions of dollars of tokens to maximize volume would be a catastrophic mistake.",
+      "one_liner": "软件工厂该追求低产量：好产品靠少而精的 diff，理想是每天一个真正好的 PR，瞄准产量是灾难性错误",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c68c82bd.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a2d66246",
+      "title": "Formal Methods Theater",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater",
+      "source": {
+        "platform": "blog",
+        "author": "Hillel Wayne",
+        "original_date": "2026-12-10"
+      },
+      "category": "learning",
+      "tags": [
+        "formal-methods",
+        "verification",
+        "ai-coding",
+        "methodology"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Hillel Wayne 提出 formal methods theater：AI 实验室用形式化方法证明大量 C 代码，agents 把数学形式化变成可行之后，人人都在宣称用形式化方法让代码正确，但不少只是表演性验证，像 security theater 一样没让软件更安全；他列的第一个信号是不评估工具是否合适就默认上 TLA+ 或 Lean，本可用 P 或 nuXmv 更省的事硬写 TLA+，或因为 AI 与舆论都在说 Lean 就跟着选，而不是按问题选工具",
+      "summary_en": "Hillel Wayne coins formal methods theater: performative verification that makes software no safer, arriving now that AI labs are proving large C codebases and agents make formalization cheap enough for everyone to claim. His first listed sign: defaulting to TLA+ or Lean without evaluating whether they fit the problem - writing specs in TLA+ that P or nuXmv would handle better, or picking Lean because it is what the AI or the public conversation recommends rather than what the task needs. As with security theater, the tell is adopting the visible ritual of rigor while skipping the judgment that makes verification pay off.",
+      "one_liner": "形式化方法表演化：AI 让形式化变热之后，不选对工具只跟风的验证是新的 security theater",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/a2d66246.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "644516ca",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
+      "source": {
+        "platform": "blog",
+        "author": "Mat Duggan",
+        "original_date": "2026-12-11"
+      },
+      "category": "coding",
+      "tags": [
+        "llm",
+        "github",
+        "forge",
+        "code-review",
+        "developer-platforms"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Mat Duggan 从 Microsoft 式的好产品与被抛弃循环讲到 GitHub：LLM 让 PR 的数量与规模失去上限，旧的中心化人审设计撑不住；自动 LLM 修复系统盯着应用健康，深夜自己提 PR 并合并，评审的意义成了问题；AI 厂商的新 forge 设计消耗更多 token 并把部分评审抛回给人，但所有 forge 都挤在同一个中心化 git 操作层上，叠加安全补丁洪流，自托管没团队敢接；他主张把 UI，协调与门禁层从 git 操作层解耦",
+      "summary_en": "Mat Duggan extends his Microsoft reliance critique to the forge layer: LLM-generated pull requests have no upper bound on count or size, and the old centralized, human-gated review design is buckling. He describes automated LLM issue remediation - the model watches application health, opens a PR and merges it at 3 AM - and asks what review even means when the LLM writes and merges its own fix, citing three such systems demoed to him. AI vendors' new forge designs consume more tokens and kick some reviews back to humans, but every forge still funnels through the same centralized git operation layer, and self-hosting under today's security patch load plus an LLM flood is a platform no team wants to run. His proposal: decouple the UI, coordination and gating layers from git operations so the forge stops being a single point of failure.",
+      "one_liner": "LLM 冲垮 forge 人审模型：PR 无上限，自动修复半夜自己合并，中心化 git 操作层成了单点",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/644516ca.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a60e0ad8",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson",
+      "source": {
+        "platform": "blog",
+        "author": "Trail of Bits",
+        "original_date": "2026-12-10"
+      },
+      "category": "infra",
+      "tags": [
+        "security",
+        "supply-chain",
+        "python",
+        "openai",
+        "vulnerability"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Trail of Bits 披露 Python JSON 库 orjson 的未修复严重漏洞：序列化不可信数据可致任意代码执行，解析不可信 JSON 可被篡改应用读到的内容；Trail of Bits 与 OpenAI 各自独立发现并都演示了代码执行，OpenAI 研究员另发现键值缓存优化里的弱哈希可伪造改写 JSON 载荷形成提权路径；披露 100 多天维护者仅回复一次还照发两个新版本，OpenAI CNA 已分配三个 CVE；建议迁移标准库 json 或 pydantic_core，过渡用 meteorjson fork，或用其 agent 自动迁移 skill",
+      "summary_en": "Trail of Bits reports unpatched critical vulnerabilities in orjson, the Python JSON library with about 3,000 direct and 17,000 indirect dependents and ~8M daily downloads. Serializing untrusted data can lead to arbitrary code execution; parsing untrusted JSON lets attackers alter what an application reads. Trail of Bits and OpenAI independently found the issues and both demonstrated code execution; OpenAI researchers additionally showed a cache-poisoning deserialization bug where a weak hash in a key-value caching optimization can forge or rewrite JSON payloads across deserializations for privilege escalation. The maintainer never engaged despite outreach from Trail of Bits, OpenAI, CERT and the PSF, and shipped two releases without fixes; OpenAI's CNA assigned three CVEs. Migration: stdlib json or pydantic_core, or the meteorjson fork; an agent skill automates the migration.",
+      "one_liner": "orjson 未修复漏洞可致 RCE：Trail of Bits 与 OpenAI 独立发现，维护者失联，3000 包依赖日下载 800 万",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/a60e0ad8.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6b444f2b",
+      "title": "从0到1带你速通Google Antigravity，最新版完全攻略来了",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689353&idx=1&sn=aac6bbb7bfd70b17432a306ad06b6b9e&chksm=f1a2ffa9d8bb2692f6f8724a155b06500a68bdbd81f0ab703b99654d4960b0e0335c1b47973b&mpshare=1&scene=1&srcid=1211p7qTuqe1nA1DEINIPC5O&sharer_shareinfo=5075091a40273cb939465c929c23cefb&sharer_shareinfo_first=5075091a40273cb939465c929c23cefb",
+      "source": {
+        "platform": "wechat",
+        "author": null,
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "google-antigravity",
+        "agentic-ide",
+        "gemini",
+        "workflow",
+        "hands-on"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "微信公众号攻略文复盘 Google Antigravity 近三周近每日一版的迭代：周活破 500 万，缓存机制优化后 $200 Ultra 会员耐用性明显提升；重点是两个新玩法，/swarm 让 AI 管理 AI 组队干活，/run-workflow 把口述流程变成自动生成的 Python 脚本，控制 Agent 的调用并发顺序循环与条件判断，只在理解判断分类去重等需要智能的环节拉起子 Agent，取文档过滤入库等确定性步骤交给传统代码，成品可存成 Python 文件复用",
+      "summary_en": "A Chinese hands-on guide reviews Google Antigravity after roughly three weeks of near-daily updates: weekly active users passed 5 million, and the reworked caching made a $200 Ultra subscription noticeably more durable. The core is two ways of running agent fleets: /swarm lets AI manage AI as a project team, while /run-workflow turns a spoken description into a generated Python script that controls agent invocation, concurrency, ordering, loops and conditionals. AI is invoked only where intelligence is needed - understanding articles, judging case value, classifying, semantic dedup - while deterministic steps (fetching docs, filtering, syncing to Feishu) stay in plain code; the demo ran 14 subagents in parallel, each returning fixed-format results unaware of the others. The finished workflow saves as a reusable Python file.",
+      "one_liner": "Antigravity 三周高频迭代后真能打了：/swarm 让 AI 管理 AI，/run-workflow 让代码管理 AI",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/6b444f2b.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "35f9df3e",
+      "title": "When Should AI Agents Ask? Clarification Requests Under Limited Human Attention",
+      "url": "https://arxiv.org/abs/2610.41129",
+      "source": {
+        "platform": "arxiv",
+        "author": "Hanzhao Wang, Shengjie Liu, Zhengchao Wang",
+        "original_date": "2026-10-30"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "clarification",
+        "human-attention",
+        "scheduling"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "arXiv 2610.41129 把多个 agent 共享一个注意力有限的人类的提问问题建成动态规划，每个 agent 可自搜答案，提问，或继续干不依赖缺失信息的活；反直觉结论是手里还有活干的 agent 反而该早点问，因为人的响应时间被自己的并行工作藏掉，而先答哪个问题没有按 agent 逐个排序的最优解，必须全局调度；提出的 Pairwise Coordination Policy 用一元与二元任务的精确解估计任务对之间的互相拖延，两个未决需求内精确最优，864 个合成案例平均只差最优成本 0.07%，比三种常见提问规则省 18-31%，LLM agent 案例全部任务正确完成且成本最低",
+      "summary_en": "Several agents sharing one human with limited attention turn when-to-ask into a scheduling problem. Each agent can search for the missing information itself, ask the human, or keep working on parts that do not depend on it; the authors formulate this as a dynamic program. Two counterintuitive results: an agent with other independent work should ask earlier, as the wait hides inside its parallel work, and no per-agent ranking of questions is optimal - the order must be chosen globally across waiting questions. The Pairwise Coordination Policy (PCP) uses exact one- and two-task solutions to estimate how paired tasks delay each other: exactly optimal with at most two unresolved requirements. On 864 synthetic cases PCP averages a 0.07% gap to optimal cost and saves 18-31% versus three standard ask-rules; an LLM-agent case study finished every task correctly at the lowest mean cost.",
+      "one_liner": "多 agent 共享一个人类时提问要全局调度：PCP 差最优 0.07%，比常见规则省 18-31% 成本",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/35f9df3e.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0778a6f8",
+      "title": "Rational Clarification by Assistive Agents via Value-of-Information Reasoning",
+      "url": "https://arxiv.org/abs/2609.37588",
+      "source": {
+        "platform": "arxiv",
+        "author": "T. Duy Nguyen-Hien, Yee Whye Teh, Wee Sun Lee, Tan Zhi-Xuan",
+        "original_date": "2026-09-29"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "clarification",
+        "value-of-information"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "arXiv 2609.37588 提出 REVOIR（Rational Enquiry via Value-of-Information Reasoning）：assistive agent 面对模糊请求时，与其按不确定性阈值问到底，不如在推理期计算一个问题的信息价值，即回答带来的期望任务收益提升，再对比提问打断用户的成本，直接行动的错配风险，以及用户不请自来主动纠正的可能，收益高过成本才开口；在模糊问答 CondAmbigQA 与偏好对齐家务规划 ADAPT 两个任务上，比不确定性阈值做法用更少的问题拿到更高成功率",
+      "summary_en": "Assistive agents facing ambiguous requests usually ask clarifying questions until an uncertainty threshold is reached. REVOIR (Rational Enquiry via Value-of-Information Reasoning) replaces the threshold with inference-time reasoning about a question's value of information: the expected improvement in task reward from the answer, weighed against the cost of interrupting the user, the risk of acting immediately on a misreading, and the possibility that the user volunteers a correction without being asked. Evaluated on ambiguous question answering (CondAmbigQA) and preference-aligned household task planning (ADAPT), it achieves greater task success with fewer questions than the uncertainty-threshold approach. No hyperparameter retuning per task; the decision runs at inference time.",
+      "one_liner": "REVOIR 把该不该提问算成信息价值：期望任务收益对比打断成本，比不确定性阈值更省问题",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/0778a6f8.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d6293304",
+      "title": "MAC: A Multi-Agent Framework for Interactive User Clarification in Multi-turn Conversations",
+      "url": "https://arxiv.org/abs/2512.13154",
+      "source": {
+        "platform": "arxiv",
+        "author": "Emre Can Acikgoz, Jinoh Oh, Joo Hyuk Jeon, Jie Hao, Heng Ji, Dilek Hakkani-Tur, Gokhan Tur, Xiang Li...",
+        "original_date": "2025-12-15"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "clarification",
+        "multi-agent",
+        "dialogue"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "arXiv 2512.13154 提出 MAC（Multi-Agent Clarification）多智能体澄清框架，处理多轮对话中的用户歧义：先给用户歧义建分类法以系统化指导澄清策略，再由多 agent 协调何时打断用户与如何组织澄清问题；在 MultiWOZ 2.4 上把任务成功率从 54.5% 提到 62.3%，平均对话轮次从 6.53 降到 4.86，思路是开局一次把缺失信息收集齐，避免后面反复返工",
+      "summary_en": "MAC (Multi-Agent Clarification) targets ambiguity resolution in multi-agent conversational systems: which agent should interrupt the user, and how agents should coordinate the clarification query when input is uncertain or incomplete. The paper introduces a taxonomy of user ambiguities to systematically guide clarification strategy, then an orchestration framework where multiple agents coordinate clarification dialogues. In the authors' evaluation on MultiWOZ 2.4, task success rose from 54.5% to 62.3% and average dialogue turns dropped from 6.53 to 4.86 by collecting missing information up front instead of iterating late.",
+      "one_liner": "MAC 框架开局一次问全缺的信息：MultiWOZ 2.4 成功率 54.5% 到 62.3%，轮次 6.53 降到 4.86",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/d6293304.md",
+      "images": [],
+      "added_date": "2026-12-11",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-11",
-  "total_entries": 3855
+  "total_entries": 3864
 }
