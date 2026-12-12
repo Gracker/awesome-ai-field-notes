@@ -120080,8 +120080,361 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "e075835c",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "url": "https://arxiv.org/abs/2612.17171",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yang Meng, Jiachun Li, Qizheng Zhang, Zhenya Liu, Zhuokai Zhao, Yuxin Chen",
+        "original_date": "2026-12-10"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agent-harness",
+        "harness-evolution",
+        "counterfactual-testing"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "自动 harness 进化靠失败轨迹指导编辑，但轨迹结果既说不清错在哪一步，也不能证明编辑有效，重跑可能靠原 harness 或不经过编辑激活的路径就通过；ASSAY 把每个候选编辑当成对特定执行状态干预的假设，用前缀树定位成功与失败轨迹的分叉状态，从同一状态出发做带与不带编辑的成对反事实运行，再用序列检验在未见状态上复验，仍有效才保留；在 WebShop，ScienceWorld，AppWorld，GAIA2 配 Qwen3.8-27B 与 DeepSeek V4.1-Flash 的全部 8 个设置中取得进化方法最高测试分，同等 rollout 预算下平均超最强基线 5.6 分",
+      "summary_en": "Automatic harness evolution edits prompts, tools, memory and control logic around a frozen model, but trajectory outcomes neither localize failures nor prove an edit helps. ASSAY treats each candidate edit as a hypothesis about intervening at a specific execution state: a prefix tree finds states where successful and failed runs diverge, paired counterfactual runs with and without the edit branch from the same state, and a sequential test replays pairs on held-out states, keeping only edits that still help. Across WebShop, ScienceWorld, AppWorld and GAIA2 with Qwen3.8-27B and DeepSeek V4.1-Flash, ASSAY scores highest among evolution methods in all eight settings, averaging 5.6 points above the strongest baseline under the same rollout budget. Code: github.com/ymeng3/assay",
+      "one_liner": "ASSAY 用前缀树分叉状态做成对反事实检验 harness 编辑：8 设置全部第一，平均超基线 5.6 分",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/e075835c.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f0ba1b7a",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "url": "https://arxiv.org/abs/2612.17271",
+      "source": {
+        "platform": "arxiv",
+        "author": "Hanav Modasiya, R. Patrick Xian, Ahmed Alaa, Reza Abbasi-Asl",
+        "original_date": "2026-12-10"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agent-reliability",
+        "trajectory-repair",
+        "multi-agent"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "多轮 agent 失败常发生在任务开始时难以预见的长程点，逐例修复费力且强依赖上下文；论文把多轮可靠性度量类比为寿命测试，用 agent 对 agent 的交互构造局部插入式修复：离线重放轨迹，在失败起点附近用 best-of-N 采样产出质量化的指令干预，把干预交给另一个 agent 执行，省去自我修复的认知开销；只在失败起点附近做单点局部反馈即可降低推理成本，在不增强模型能力的前提下显著提升长程任务成功率与按轮次索引的存活指标；被 NeurIPS 2026 LCFM workshop 接收",
+      "summary_en": "AI agents fail in multi-turn interactions at long horizons that are hard to foresee at task start, and fixes are context-dependent and laborious. The paper frames multi-turn reliability measurement as life testing and builds local insertion fixes through agent-agent interactions: an offline replay method uses best-of-N sampling around the failure onset to produce quality instruction interventions, delegating the intervention to a separate agent so no self-repair capacity is needed. A single localized feedback near failure onset cuts inference cost and significantly improves success rate and turn-indexed survival metrics on long-horizon agent tasks without any model capability enhancement. Accepted at the LCFM Workshop at NeurIPS 2026.",
+      "one_liner": "轨迹修复交给另一个 agent：失败起点单点指令干预，无模型升级显著提升长程成功率与存活指标",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/f0ba1b7a.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8e0326d3",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "url": "https://arxiv.org/abs/2612.17287",
+      "source": {
+        "platform": "arxiv",
+        "author": "Masao Someki, Samuele Cornell, Kuang-Da Wang, Shinji Watanabe",
+        "original_date": "2026-12-10"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "asr",
+        "agentic-workflow",
+        "research-automation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "多语言 ASR 已覆盖大量语言，但适配新的低资源语言仍依赖研究者逐语言试错，人力无法规模化；ATLAS 基于 ESPnet3 构建开源 agent 工作流，给定自然语言目标与初始 recipe 后自动执行实验并积累经验指导后续决策；在 7 个低资源语言上评估自主适配能力，并用 LibriSpeech 100 小时子集做计算与研究人力效率的对照分析，对比 Optuna，零样本多语言基线与专家人工调参；结果显示自主 agent 能大幅减少低资源 ASR 的手动试错，在多数语言上接近强非 agent 性能；SLT 2026 接收",
+      "summary_en": "Multilingual ASR covers many languages, but adapting to a specific low-resource language still takes human trial-and-error that does not scale. ATLAS (Agentic ASR Tuning for Research Labor Scaling) is an open-source agent workflow built on ESPnet3: given a natural-language objective and an initial recipe, it executes experiments and accumulates empirical knowledge to guide subsequent decisions. It is evaluated on low-resource ASR across seven languages for autonomous adaptation, plus a controlled 100-hour LibriSpeech setting for compute and research-labor efficiency against Optuna, zero-shot multilingual baselines and expert human tuning. Results suggest autonomous agents can cut manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages with substantially less human effort. Accepted at SLT 2026.",
+      "one_liner": "ATLAS 用 ESPnet3 agent 工作流自动化低资源 ASR 调参：7 语言接近强基线，人力投入大减",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/8e0326d3.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4c82eba0",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "url": "https://arxiv.org/abs/2612.17285",
+      "source": {
+        "platform": "arxiv",
+        "author": "Qianqi Yan, Jinru Han, Kaizhi Zheng, Yuhang Gan, Xin Eric Wang",
+        "original_date": "2026-12-10"
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "paper",
+        "visual-reasoning",
+        "generation",
+        "evaluation",
+        "interpretability"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "图像与视频生成器越来越多被当作视觉推理器测试，但成功时分不清推理发生在像素还是文字，失败时分不清是缺答案还是画不出；PixelProbe 从十个基准整理 1800 道题，含纯文本数学，视觉数学，迷宫，ARC 与 Queens，配三种成对视图：解题并画出答案，画出给定答案，用文字作答；按推理发生位置分组测试去噪器，视觉语言编码器与文字链路；只有一个模型同时解开文本与视觉数学，靠文字推理把任务改写成陈述答案的指令完成，其余含开思考的统一模型几乎全空；模型多能画出给定答案，某模型思考迹在 28% 数值题写出正确答案而图像全错；今天的生成器用文字而非像素推理，最弱一环是把答案从文字搬进图像",
+      "summary_en": "Image and video generators are increasingly tested as visual reasoners. When they succeed it is unclear whether reasoning happened in pixels or in words; when they fail, whether they lacked the answer or the ability to draw it. PixelProbe curates 1,800 problems from ten benchmarks (text math, visual math, mazes, ARC, Queens) in paired views: solve and draw, draw a given answer, answer in words. Only one model solves both text and visual math, by reasoning in text and rewriting the task into an instruction stating the answer; others, including a unified model with thinking on, solve almost nothing, yet draw given answers most of the time; one model's thinking trace states the correct answer for 28% of numeric problems while its images show none. Today's generators reason in words, not pixels, failing most at carrying the answer from words to the image.",
+      "one_liner": "PixelProbe：生成器在文字而非像素里推理，思考迹 28% 数值题正确而图像全错，弱在把答案画出来",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/4c82eba0.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7d430ea1",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "url": "https://arxiv.org/abs/2612.17284",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jessica Bader, Mateusz Pach, Serge Belongie, Bartosz Zielinski, Dawid Rymarczyk",
+        "original_date": "2026-12-10"
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "paper",
+        "video-models",
+        "world-models",
+        "evaluation-validity"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "判断视频正放还是倒放是视频与世界模型时序理解的天然测试，但复查发现非对称的视频编码器伪影会残留在视频与其嵌入中，成为解题捷径；提出 COCOCHAOS 度量对编码器信息的敏感度，AoT Codec-Free 在编码线索不可用时评估；在 probing 与 violation of expectation 两种范式下 AoT 评估都对编码伪影敏感，说明此前归因于语义时序理解的部分性能可能来自编码捷径；代码开源在 github.com/gmum/aot-cheat",
+      "summary_en": "Telling whether a video plays forward or backward (Arrow of Time, AoT) is a natural test of temporal understanding in video and world models. Revisiting AoT evaluations, the authors find that asymmetric video codec artifacts persist in videos and their embeddings, providing shortcuts. They introduce COCOCHAOS, measuring sensitivity to codec information, and AoT Codec-Free, evaluating performance when codec cues are unavailable. Across probing and violation-of-expectation paradigms, AoT assessment is sensitive to codec artifacts, suggesting some performance previously attributed to semantic temporal understanding may instead come from codec shortcuts. Code: github.com/gmum/aot-cheat",
+      "one_liner": "视频正倒放判断可被编码器伪影捷径攻破：部分语义时序理解成绩可能只是编码伪影",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7d430ea1.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a1189d14",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "url": "https://arxiv.org/abs/2612.17324",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jieneng Chen, Ruihong Shen, Chengxin Qian, Evans Han, Haowen Zhou, Sean Wu, Joshua B....",
+        "original_date": "2026-12-10"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "embodied-agents",
+        "simulation",
+        "sim2real"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "编码 agent 进步快因软件任务能跑测试验证，物理操作没有这种检查，指南不会写水只在出水口下才进试管；PhysHow 把书面流程落进仿真环境变成物理经验：agent 依指南写场景，带安全约束的子目标与交互规则，按仿真诊断修订直到通过物理 fail-to-pass 检查，无需人工审核；物理有效率超 90%，产出 500 个环境的 PhysHow-Studio；前沿 agent 策略最高仅 28.9% 成功率，练习后两模型在未见任务从 25.0% 升到 37.5%，专家演示把 pi0.5 策略从 0% 提到 14.5%；真实试管插入两个 agentic 模型 5 试全中，超人工引导基线 3/5",
+      "summary_en": "Coding agents improve fast because software tasks can be checked by running tests; physical procedures have no such check, and online guides omit details like water entering only beneath a running spout. PhysHow grounds written procedures into simulation environments where such details become physical experience: a coding agent writes the scene, subgoals with safety constraints and interaction rules from the guide, revising from simulation diagnostics until the environment passes a physical fail-to-pass check. PhysHow exceeds 90% physical validity and yields PhysHow-Studio, 500 environments. Frontier agentic policies reach at most 28.9% success; practice lifts two models from 25.0% to 37.5% on unseen tasks; expert demonstrations raise a pi0.5 policy from 0% to 14.5%; on real-world tube insertion two agentic models succeed 5/5 versus 3/5 for a human-guided baseline.",
+      "one_liner": "PhysHow 把书面流程验证成仿真物理环境：前沿 agent 最高 28.9% 成功率，练习后 25.0% 升 37.5%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/a1189d14.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "61b1c09c",
+      "title": "PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training",
+      "url": "https://arxiv.org/abs/2612.17260",
+      "source": {
+        "platform": "arxiv",
+        "author": "Artavazd Maranjyan, Philip Zmushko, Dan Alistarh, Volkan Cevher",
+        "original_date": "2026-12-10"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "paper",
+        "training-systems",
+        "pipeline-parallelism",
+        "async-training"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "GPU 富余的预训练里大并发批次提升硬件利用率，但同步训练把并发批合并成每优化器更新的大批次，固定 token 预算内更新次数变少；异步训练能在同等并发批与 token 预算下用更小更新批次提升模型质量，尽管梯度有陈旧性；PipeTempo 按各流水线阶段的本地延迟设定累积间隔，后段用更小批次更频繁更新，频率超 PipeDream-2BW，本地陈旧性限一次更新内，每阶段至多保留两个权重版本；收敛分析推广到任意固定累积间隔的耦合阶段，保持同步方法领先随机复杂度；Muon 配 FineWeb-Edu 的预训练在同等预算与大并发批下验证损失低于同步训练与 PipeDream 系",
+      "summary_en": "In GPU-rich language-model pretraining, large concurrent batches improve hardware utilization, but synchronous training merges them into large per-update batches, leaving fewer optimizer updates within a fixed token budget. Asynchronous training can improve model quality with smaller update batches at the same concurrent batch size and token budget despite stale gradients. PipeTempo sets each pipeline stage's accumulation interval from its local delay: later stages use smaller batches and update more often than PipeDream-2BW, limiting local staleness to one update and keeping at most two weight versions per stage. Muon pretraining on FineWeb-Edu shows lower validation loss than synchronous training, PipeDream and PipeDream-2BW at matched token budgets and large concurrent batch sizes.",
+      "one_liner": "PipeTempo 按阶段延迟设累积间隔做异步流水线训练：更新更频繁，验证损失低于同步与 PipeDream 系",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/61b1c09c.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e2a76334",
+      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+      "url": "https://arxiv.org/abs/2612.17256",
+      "source": {
+        "platform": "arxiv",
+        "author": "Tatiana Bielakova",
+        "original_date": "2026-12-10"
+      },
+      "category": "learning",
+      "tags": [
+        "arxiv",
+        "paper",
+        "llm-evaluation",
+        "sequential-testing",
+        "statistics"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM 评估常对同一任务采样多个回答，同任务生成彼此相关，不能当独立实验单元；论文在顺序成对模型比较中研究广度与深度的权衡，用任务级有界 aGRAPA e-process，生成深度按已完成任务可预测地选取；把经典成本最优分配规则与局部 e 值增长联系起来，在二次近似下推导效应感知的深度策略；六个 HumanEval 对比中，数据驱动策略的拒绝概率与受限决策成本相对验证最优固定深度偏差最多 1.1 与 1.5 个百分点",
+      "summary_en": "LLM evaluation often samples multiple responses per task, and generations within a task are clustered, so they should not be treated as independent experimental units. The paper studies the breadth-depth trade-off in sequential paired model comparison using a bounded task-level aGRAPA e-process with generation depth selected predictably from completed tasks, relating the classical cost-optimal allocation rule to local e-value growth and deriving an effect-aware depth under a quadratic aGRAPA approximation. Across cost scenarios on six discovery-selected HumanEval comparisons, data-driven depth policies differed from validation-best fixed depths by at most 1.1 percentage points in rejection probability and 1.5 percentage points of budget in restricted decision cost.",
+      "one_liner": "任务内多次采样不是独立样本：aGRAPA e-process 下自适应生成深度，成本最优偏差最多 1.5 个点",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/e2a76334.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6994bcf8",
+      "title": "Random Splits Overstate Knowledge Tracing",
+      "url": "https://arxiv.org/abs/2612.17303",
+      "source": {
+        "platform": "arxiv",
+        "author": "Haiwei Yu",
+        "original_date": "2026-12-10"
+      },
+      "category": "learning",
+      "tags": [
+        "arxiv",
+        "paper",
+        "benchmarks",
+        "knowledge-tracing",
+        "evaluation-validity"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "知识追踪基准普遍按学习者随机划分训练与测试，模型训练用到了晚于测试交互的日历时间数据，部署时不存在这种信息；提出 KT-Timeline 成对协议：固定时间切点，同一批测试交互在随机划分与仅用切点前数据两种训练下各评一次，配数量匹配对照分离数据量损失与时间偏移；五个公开基准上随机划分使未来交互的 AUC 虚高 0.5 到 7.2 个点，ASSISTments 2017 从未见题上达 11.9 个点，17/25 模型-基准对里差距来自用了未来而非数据变少，协议还会重排模型名次；主张基准同时报告全局时间线评估并开源全部划分生成器",
+      "summary_en": "Knowledge tracing models predict whether a learner answers the next question correctly, but public benchmarks including the widely used pyKT protocol assign whole learners at random to train and test, so a model trains on other learners' interactions that happen later in calendar time than the interactions it is tested on; a deployed model never has that information. KT-Timeline fixes a cut-off time and scores every model twice on the same post-cut-off interactions: once trained under the standard random learner split and once only on pre-cut-off data, with an amount-matched control separating data loss from time shift. Across five benchmarks, the standard split inflates AUC by 0.5 to 7.2 points on future interactions, reaching 11.9 on never-before-seen ASSISTments 2017 items, and reorders model rankings. Code and split generators are released.",
+      "one_liner": "随机学习者划分让知识追踪 AUC 虚高最多 11.9 个点：训练偷看了未来，KT-Timeline 协议可复现",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/6994bcf8.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f02fc459",
+      "title": "OpenAI openai/math Repository: Manuscripts and Proof Artifacts from an Unnamed Internal Model",
+      "url": "https://github.com/openai/math",
+      "source": {
+        "platform": "github",
+        "author": "OpenAI",
+        "original_date": "2026-12-11"
+      },
+      "category": "models",
+      "tags": [
+        "openai",
+        "formal-math",
+        "lean",
+        "frontier-models",
+        "open-source"
+      ],
+      "source_type": "github",
+      "language": "both",
+      "summary_zh": "OpenAI 公开 math 仓库：一个未具名内部模型产出的数学手稿与证明支撑材料，共 748 篇手稿分 379 个 family，按数学学科分类；部分结果已有 Lean 形式化，未形式化结果可能有问题并会持续更新；官方定位是原始研究数据而非成熟论文，credit 与优先级完全交由数学社区判断；背景是在现有数学评测饱和后把评估扩展到开放研究问题；HN 热帖聚焦其中 abc 猜想预印本（2026-12-11 日期）",
+      "summary_en": "OpenAI published the openai/math repository: mathematical manuscripts and supporting proof artifacts produced by an unnamed internal model. The catalogue holds 748 manuscripts in 379 families grouped by mathematical discipline, with results at different stages of verification; some have Lean formalizations, others do not, and unformalized results may contain issues the team will fix quickly. OpenAI frames the collection as raw research data rather than polished papers, deferring to the math community on credit and precedence, and says the evaluations were expanded after existing math benchmarks saturated. Hacker News discussion highlights the abc conjecture preprint dated December 11, 2026.",
+      "one_liner": "OpenAI 公开 math 仓库：内部模型产出 748 篇数学手稿 379 个 family，含 Lean 形式化与 abc 猜想预印本",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/f02fc459.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9bb58167",
+      "title": "The Extended Riemann Hypothesis: Verification Status (openai/math family 384)",
+      "url": "https://math.mit.edu/~drew/erh",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-12"
+      },
+      "category": "models",
+      "tags": [
+        "openai",
+        "formal-math",
+        "lean",
+        "verification",
+        "riemann-hypothesis"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "MIT 站点独立复核 OpenAI extended Riemann Hypothesis 证明：family 384 覆盖 Dedekind zeta ERH 与 RH，GRH 等，基于 commit 0a7d702ba75d，Lean v4.34.1 加 Mathlib d13f23b7；含全部 import 共 1081 模块 199784 行 Lean，除 Mathlib 无额外依赖；核查跑在 192 核 AWS 机器，证明代码全部在无网络沙箱执行，每个 checker 交叉全跑；当前 all pass；同时复核同目录 abc 证明 927 个模块，核查不裁决陈述与论文是否一致",
+      "summary_en": "An MIT page independently verifies OpenAI's extended Riemann hypothesis proof from the openai/math family 384, covering ERH for Dedekind zeta functions plus RH and GRH for Dirichlet characters and L-functions. The solution modules with everything they import total 1,081 modules and 199,784 lines of Lean (v4.34.1 with Mathlib d13f23b7) on top of Mathlib alone. Checks ran on a 192-core AWS machine with every step executing proof code in a network-less sandbox, every checker run on every challenge, and the current state is all pass. The replays also cover 927 further modules of the abc proof built in the same directory; the page notes the checks do not settle whether the checked statements say what the papers claim.",
+      "one_liner": "MIT 独立复核 OpenAI ERH 证明：199784 行 Lean 1081 模块沙箱核查 all pass，含 abc 证明 927 模块",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/9bb58167.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-12",
-  "total_entries": 3888
+  "last_updated": "2026-12-13",
+  "total_entries": 3899
 }
