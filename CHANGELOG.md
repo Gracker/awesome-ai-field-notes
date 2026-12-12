@@ -1,5 +1,211 @@
 # Changelog
 
+## 2026-12-07 ~ 2026-12-13
+
+> 基线快照: `8dfb113:data/entries.json`（上周日 12-06 快照，3744 条）→ 本次: 3888 条（**+144**）
+> 生成时间: 2026-12-13 04:31 CST；差分按 git 基线 `8dfb113` 与当前 `entries.json` ID 集合交叉校验。本周为增量周：144 条新增（105 条 ⭐≥4，11 条 ⭐5），1 条归档（community-review 2026-12-09 同URL重复对），0 条移除，评分调整 0 次，分类变更 0 次；active 3046 → 3189 (+143)。差分含 12-06 上次快照后当日新增 23 条（2026-12-07 起为本周周期）。
+
+### 📈 新增 (144)
+
+**高质量新增 (⭐≥4, 105 条)**
+
+**⭐⭐⭐⭐⭐ (11 条)**
+
+- [When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents](https://arxiv.org/abs/2612.16477) — agents ⭐⭐⭐⭐⭐ (2026-12-12)
+- [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance) — agents ⭐⭐⭐⭐⭐ (2026-12-11)
+- [When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocol...](https://arxiv.org/abs/2612.11523) — infra ⭐⭐⭐⭐⭐ (2026-12-09)
+- [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Envir...](https://arxiv.org/abs/2612.11614) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems](https://arxiv.org/abs/2612.10794) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) — industry ⭐⭐⭐⭐⭐ (2026-12-09)
+- [How to Train Your Swarm: Counterfactual Credit for Scalable Communication](https://arxiv.org/abs/2612.10834) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost) — coding ⭐⭐⭐⭐⭐ (2026-12-09)
+- [Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://arxiv.org/abs/2612.04464) — agents ⭐⭐⭐⭐⭐ (2026-12-08)
+- [AI Agents Can Self-Govern](https://arxiv.org/abs/2612.07908) — agents ⭐⭐⭐⭐⭐ (2026-12-08)
+
+**⭐⭐⭐⭐ (94 条，按日期排序)**
+
+- [What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security](https://arxiv.org/abs/2612.15715) — agents ⭐⭐⭐⭐ (2026-12-12)
+- [Super-agent 设计探索：迈向更自主的 Agent 系统](https://zhuanlan.zhihu.com/p/2099987320443237060) — agents ⭐⭐⭐⭐ (2026-12-12)
+- [SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents](https://arxiv.org/abs/2612.16134) — agents ⭐⭐⭐⭐ (2026-12-12)
+- [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](https://arxiv.org/abs/2612.16433) — agents ⭐⭐⭐⭐ (2026-12-12)
+- [PicoVMs: Agent Environments as Deterministic State Machines](https://arxiv.org/abs/2612.16603) — infra ⭐⭐⭐⭐ (2026-12-12)
+- [OpenFace: The permanent archive for open-source AI weights and datasets](https://openface.co/) — infra ⭐⭐⭐⭐ (2026-12-12)
+- [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) — models ⭐⭐⭐⭐ (2026-12-12)
+- [On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models](https://arxiv.org/abs/2612.17319) — models ⭐⭐⭐⭐ (2026-12-12)
+- [MiniMax Code: Harness Engineering for Agent Efficiency](https://arxiv.org/abs/2612.13801) — coding ⭐⭐⭐⭐ (2026-12-12)
+- [Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?](https://arxiv.org/abs/2612.17333) — agents ⭐⭐⭐⭐ (2026-12-12)
+- [MemCtrl: Do users have control over their agent's memory?](https://arxiv.org/abs/2612.16892) — agents ⭐⭐⭐⭐ (2026-12-12)
+- [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](https://arxiv.org/abs/2612.17347) — agents ⭐⭐⭐⭐ (2026-12-12)
+- [Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning](https://arxiv.org/abs/2509.24372) — models ⭐⭐⭐⭐ (2026-12-12)
+- [EfficientStream: Towards Real-Time Streaming Video Understanding on Mobile Devices](https://arxiv.org/abs/2612.17232) — models ⭐⭐⭐⭐ (2026-12-12)
+- [Amazon's Ergo Open Weights Model - The Batch #383](https://www.deeplearning.ai/the-batch/issue-383) — models ⭐⭐⭐⭐ (2026-12-12)
+- [AgentsOS: A Bare-Metal Rust OS Kernel for Multi-Agent Systems](https://arxiv.org/abs/2612.15688) — infra ⭐⭐⭐⭐ (2026-12-12)
+- [ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding](https://www.zyphra.com/our-work/zaya1.5-8b-diffusion) — models ⭐⭐⭐⭐ (2026-12-11)
+- [When Should AI Agents Ask? Clarification Requests Under Limited Human Attention](https://arxiv.org/abs/2610.41129) — agents ⭐⭐⭐⭐ (2026-12-11)
+- [Training LLMs to Guide Research by Studying AI Research Papers](https://arxiv.org/abs/2612.15445) — agents ⭐⭐⭐⭐ (2026-12-11)
+- [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume) — coding ⭐⭐⭐⭐ (2026-12-11)
+- [Rational Clarification by Assistive Agents via Value-of-Information Reasoning](https://arxiv.org/abs/2609.37588) — agents ⭐⭐⭐⭐ (2026-12-11)
+- [Qwen-SVG: vision, language and audio generation in one shared code representation](https://github.com/QwenLM/Qwen-SVG) — models ⭐⭐⭐⭐ (2026-12-11)
+- [OpenAI API Dec 11 shutdown: gpt-5 and o3 families retire onto a sol/terra/luna replacement map, pro ...](https://developers.openai.com/api/docs/deprecations) — industry ⭐⭐⭐⭐ (2026-12-11)
+- [Multi-Agent LLM Orchestration Achieves Deterministic, High-Quality Decision Support for Incident Res...](https://arxiv.org/abs/2511.15755) — agents ⭐⭐⭐⭐ (2026-12-11)
+- [Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers](https://arxiv.org/abs/2612.15491) — models ⭐⭐⭐⭐ (2026-12-11)
+- [Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups](https://arxiv.org/abs/2612.15369) — agents ⭐⭐⭐⭐ (2026-12-11)
+- [Grafana Labs Introduces Specialized Open Weight and Decision Models for Observability to Help Teams ...](https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models) — infra ⭐⭐⭐⭐ (2026-12-11)
+- [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater) — learning ⭐⭐⭐⭐ (2026-12-11)
+- [Can Language Models Learn from Failures Alone at Test Time?](https://arxiv.org/abs/2612.15433) — models ⭐⭐⭐⭐ (2026-12-11)
+- [When Not to Imitate: Boundary-Aware Skill Memory for Reliable Tool-Use LLM Agents](https://arxiv.org/abs/2608.22339) — agents ⭐⭐⭐⭐ (2026-12-10)
+- [ThinkingCap: Qwen4-35B-A3B - up to 47% and on average 29% fewer output tokens, at comparable benchma...](https://bottlecapai.com/post/thinkingcap-qwen4-35b-a3b) — models ⭐⭐⭐⭐ (2026-12-10)
+- [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](https://arxiv.org/abs/2612.13623) — learning ⭐⭐⭐⭐ (2026-12-10)
+- [Safe Deployment-Time Learning from Untrusted Users](https://arxiv.org/abs/2612.13633) — learning ⭐⭐⭐⭐ (2026-12-10)
+- [Reference-Free Skill-Based Self-Evolution for Professional Work](https://arxiv.org/abs/2612.13587) — agents ⭐⭐⭐⭐ (2026-12-10)
+- [Pretraining Data Can Play a Large Role in Misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment) — models ⭐⭐⭐⭐ (2026-12-10)
+- [OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents](https://arxiv.org/abs/2612.13675) — agents ⭐⭐⭐⭐ (2026-12-10)
+- [Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models](https://arxiv.org/abs/2612.13589) — models ⭐⭐⭐⭐ (2026-12-10)
+- [Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dia...](https://arxiv.org/abs/2612.13673) — agents ⭐⭐⭐⭐ (2026-12-10)
+- [Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges](https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges) — models ⭐⭐⭐⭐ (2026-12-10)
+- [Keep agents working while they wait for tools](https://claude.com/resources/articles/async-tools) — agents ⭐⭐⭐⭐ (2026-12-10)
+- [Who Paid for Your Assistant's Opinion?](https://simone.org/seeding) — industry ⭐⭐⭐⭐ (2026-12-09)
+- [What Learned KV-Cache Compensation Actually Repairs](https://arxiv.org/abs/2612.11620) — infra ⭐⭐⭐⭐ (2026-12-09)
+- [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) — industry ⭐⭐⭐⭐ (2026-12-09)
+- [Unhobbling Agent Harnesses](https://claude.dev/blog/unhobbling-agent-harnesses) — agents ⭐⭐⭐⭐ (2026-12-09)
+- [Un cri de coeur chiffre: why restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) — industry ⭐⭐⭐⭐ (2026-12-09)
+- [The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy) — industry ⭐⭐⭐⭐ (2026-12-09)
+- [The Evolution of the Artificial Pin Factory: Selection Spreads a Division of Labor Among Large Langu...](https://arxiv.org/abs/2612.11587) — agents ⭐⭐⭐⭐ (2026-12-09)
+- [On Donald Knuth's lecture 'Claude and The Art of Computer Programming'](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) — industry ⭐⭐⭐⭐ (2026-12-09)
+- [Many Benign Errors are Better than A Few Severe Ones: Evaluating Hallucination Severity](https://arxiv.org/abs/2612.11636) — infra ⭐⭐⭐⭐ (2026-12-09)
+- [Introducing Theta: The First Foundation Model of Neural Networks](https://weightspacelabs.ai/theta) — models ⭐⭐⭐⭐ (2026-12-09)
+- [Introducing Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3) — models ⭐⭐⭐⭐ (2026-12-09)
+- [HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models](https://arxiv.org/abs/2612.11675) — agents ⭐⭐⭐⭐ (2026-12-09)
+- [Fast, calibrated on-device decisions: ML Kit Decisions API](https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api) — models ⭐⭐⭐⭐ (2026-12-09)
+- [llama-modchip v3.4.0: native Looped-Qwen4-35B-A3B adapter, QSA bypass upstream path](https://github.com/synchopate/llama-modchip/releases/tag/v3.4.0) — infra ⭐⭐⭐⭐ (2026-12-08)
+- [UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization](https://arxiv.org/abs/2612.07926) — agents ⭐⭐⭐⭐ (2026-12-08)
+- [Self-Evolving Evaluation Environments for Computer-Use Agents](https://arxiv.org/abs/2611.30962) — agents ⭐⭐⭐⭐ (2026-12-08)
+- [Same Runs, Different Winner: Step-Limit Leaderboards Can Pick the Wrong Coding Agent](https://arxiv.org/abs/2612.06816) — coding ⭐⭐⭐⭐ (2026-12-08)
+- [Salesforce Agent Identity and Scoped Access go GA for personal third-party agents](https://www.salesforce.com/news/stories/agent-identity-business-context) — industry ⭐⭐⭐⭐ (2026-12-08)
+- [Rider: Effective Acceleration of Rollback-Capable Diffusion Language Models](https://arxiv.org/abs/2612.07680) — infra ⭐⭐⭐⭐ (2026-12-08)
+- [PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](https://arxiv.org/abs/2612.07943) — infra ⭐⭐⭐⭐ (2026-12-08)
+- [No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents](https://arxiv.org/abs/2612.07885) — agents ⭐⭐⭐⭐ (2026-12-08)
+- [MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents](https://arxiv.org/abs/2612.07271) — agents ⭐⭐⭐⭐ (2026-12-08)
+- [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale](https://arxiv.org/abs/2612.07395) — infra ⭐⭐⭐⭐ (2026-12-08)
+- [GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews](https://arxiv.org/abs/2612.07307) — coding ⭐⭐⭐⭐ (2026-12-08)
+- [Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?](https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from) — coding ⭐⭐⭐⭐ (2026-12-08)
+- [Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models](https://arxiv.org/abs/2612.06881) — coding ⭐⭐⭐⭐ (2026-12-08)
+- [CodeV: Taming Video Generation via Agentic Coding](https://arxiv.org/abs/2612.07890) — models ⭐⭐⭐⭐ (2026-12-08)
+- [Waiting for Godel: Do Self-Improving Agents Improve at Improving?](https://arxiv.org/abs/2612.06167) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems](https://arxiv.org/abs/2612.05686) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [SoK: Mapping LLM Agent Guardrails Against Real-World Incidents](https://arxiv.org/abs/2612.06023) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents](https://arxiv.org/abs/2612.01681) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [RLVR Makes Agents Win More, but Not Necessarily Reason More Reliably](https://arxiv.org/abs/2612.06002) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [Mid-conversation system instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [How Much of a Weight-Space Edit's Gain Does an Inference Configuration Recover? A Preregistered Chec...](https://arxiv.org/abs/2612.05890) — models ⭐⭐⭐⭐ (2026-12-07)
+- [Autonomous Event-Driven Multi-Agent Orchestration for Enterprise AI at Scale](https://arxiv.org/abs/2606.20058) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [Architecting Resilient LLM Agents: A Guide to Secure Plan-then-Execute Implementations](https://arxiv.org/abs/2509.08646) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates](https://arxiv.org/abs/2612.06252) — agents ⭐⭐⭐⭐ (2026-12-07)
+- [A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robot...](https://arxiv.org/abs/2612.05667) — industry ⭐⭐⭐⭐ (2026-12-07)
+- [快手柯南 Agent：把线上排障做成 Agent 之后，Infra 得为 Agent 再改造一遍](https://x.com/xiaogaifun/status/2129032547690774922) — agents ⭐⭐⭐⭐ (2026-12-06)
+- [Your attention costs $100k](https://tornikeo.com/your-attention-costs-100k) — industry ⭐⭐⭐⭐ (2026-12-06)
+- [Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents](https://arxiv.org/abs/2612.06137) — agents ⭐⭐⭐⭐ (2026-12-06)
+- [Qwen4-35B-A3B：开源 35B/A3B 混合线性注意力 MoE，原生 1M 上下文（Apache 2.0）](https://huggingface.co/Qwen/Qwen4-35B-A3B) — models ⭐⭐⭐⭐ (2026-12-06)
+- [Prompt, Context, Harness, Loop, Graph: The Full Agent Stack in One Course](https://x.com/seeconvm/status/2120230075496853684) — agents ⭐⭐⭐⭐ (2026-12-06)
+- [Mistral Vibe: The coding agent for chonky codebases](https://mistral.ai/products/vibe) — coding ⭐⭐⭐⭐ (2026-12-06)
+- [MiniMax-M4 Technical Report: Scaling Model Intelligence Under Compute Constraints](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) — models ⭐⭐⭐⭐ (2026-12-06)
+- [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) — industry ⭐⭐⭐⭐ (2026-12-06)
+- [I Know Better Than You: Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source L...](https://arxiv.org/abs/2612.03914) — models ⭐⭐⭐⭐ (2026-12-06)
+- [How to get dangerously good with AI agents](https://x.com/gregisenberg/status/2128546860163879229) — agents ⭐⭐⭐⭐ (2026-12-06)
+- [Gemini 4 实现了 Agentic 软件工程](https://x.com/tison1096/status/2128793535063511337) — coding ⭐⭐⭐⭐ (2026-12-06)
+- [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524) — models ⭐⭐⭐⭐ (2026-12-06)
+- [Anthropic joins OpenAI and MAI to shows its Pretraining Curve](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve) — industry ⭐⭐⭐⭐ (2026-12-06)
+- [Agentic Geometric Perception](https://arxiv.org/abs/2612.06322) — agents ⭐⭐⭐⭐ (2026-12-06)
+
+**普通新增 (⭐<4, 39 条)**
+
+- [Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement](https://arxiv.org/abs/2612.15230) — agents ⭐⭐⭐ (2026-12-12)
+- [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work) — learning ⭐⭐⭐ (2026-12-12)
+- [Codex 0.177.3 ships GPT-6.3 Astra as the bundled default model](https://github.com/openai/codex/releases/tag/rust-v0.177.3) — coding ⭐⭐⭐ (2026-12-12)
+- [Claude status page now reports uptime as request success rate](https://claude.com/changelog/status-page-uptime-from-requests) — industry ⭐⭐⭐ (2026-12-12)
+- [Claude Code v2.1.346: sandbox git repo creation, plugin secret warnings, OTel error typing](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — coding ⭐⭐⭐ (2026-12-12)
+- [Agent Context Engineering](https://x.com/xiangnong111/status/2131323608366764503) — learning ⭐⭐⭐ (2026-12-12)
+- [AI News: TRACE Act tracks Open Weights Downloads](https://lspace.beehiiv.com/p/ainews-template-substack-style-02ee96225573512b) — industry ⭐⭐⭐ (2026-12-12)
+- [从0到1带你速通Google Antigravity，最新版完全攻略来了](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647689353&idx=1&sn=aac6bbb7bfd70b17432a306ad06b6b9e&chksm=f1a2ffa9d8bb2692f6f8724a155b06500a68bdbd81f0ab703b99654d4960b0e0335c1b47973b&mpshare=1&scene=1&srcid=1211p7qTuqe1nA1DEINIPC5O&sharer_shareinfo=5075091a40273cb939465c929c23cefb&sharer_shareinfo_first=5075091a40273cb939465c929c23cefb) — coding ⭐⭐⭐ (2026-12-11)
+- [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again) — coding ⭐⭐⭐ (2026-12-11)
+- [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson) — infra ⭐⭐⭐ (2026-12-11)
+- [MAC: A Multi-Agent Framework for Interactive User Clarification in Multi-turn Conversations](https://arxiv.org/abs/2512.13154) — agents ⭐⭐⭐ (2026-12-11)
+- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents) — industry ⭐⭐⭐ (2026-12-10)
+- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use) — infra ⭐⭐⭐ (2026-12-10)
+- [Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2](https://arxiv.org/abs/2612.13614) — models ⭐⭐⭐ (2026-12-10)
+- [Britches Resizing](https://daringfireball.net/2026/12/britches_resizing) — industry ⭐⭐⭐ (2026-12-10)
+- [AI Makes Your Job a Gacha Game](https://anildash.com/2026/12/09/ai-makes-your-job-a-gacha-game) — industry ⭐⭐⭐ (2026-12-10)
+- [Thought-Terminating Copes](https://borretti.me/article/thought-terminating-copes) — industry ⭐⭐⭐ (2026-12-09)
+- [Taku OS: An Android System Built for Agents](https://github.com/Taku-OS/taku-os) — agents ⭐⭐⭐ (2026-12-09)
+- [Self-hosting email is easier than ever](https://idiallo.com/blog/self-hosting-email-is-easier-than-ever) — infra ⭐⭐⭐ (2026-12-09)
+- [Scaling a Coordinated Response to Critical Vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — agents ⭐⭐⭐ (2026-12-09)
+- [Local LLM Development is here?](https://blog.klabbet.com/2026/12/07/local-llm-development-is-here) — coding ⭐⭐⭐ (2026-12-09)
+- [Introducing Vega](https://www.nianticspatial.com/blog/vega) — industry ⭐⭐⭐ (2026-12-09)
+- [SubQ Snap 1.3 scores 77 on the Decision Index v2.1](https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1) — industry ⭐⭐⭐ (2026-12-08)
+- [GLM-5.4 effort tiers on Artificial Analysis: Max 42, High 36, Low 31](https://artificialanalysis.ai/models/glm-5-4) — industry ⭐⭐⭐ (2026-12-08)
+- [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980) — models ⭐⭐⭐ (2026-12-08)
+- [We Are Still Trying to Hire Software Engineers](https://idiallo.com/blog/we-are-still-hiring-software-engineers) — industry ⭐⭐⭐ (2026-12-07)
+- [Style or Signature? Emoji Fingerprints of AI Coding Agents in Pull Requests](https://arxiv.org/abs/2612.06172) — coding ⭐⭐⭐ (2026-12-07)
+- [Ling 3.2 Flash (InclusionAI) - Artificial Analysis evaluation](https://artificialanalysis.ai/models/ling-3-2-flash) — industry ⭐⭐⭐ (2026-12-07)
+- [LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — coding ⭐⭐⭐ (2026-12-07)
+- [Born Against](https://borretti.me/article/born-against) — industry ⭐⭐⭐ (2026-12-07)
+- [SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding](https://arxiv.org/abs/2612.05210) — infra ⭐⭐⭐ (2026-12-06)
+- [OpenAI is retiring the ChatGPT Classic app and merging Chat and Work](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app) — industry ⭐⭐⭐ (2026-12-06)
+- [From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Trai...](https://arxiv.org/abs/2612.05163) — agents ⭐⭐⭐ (2026-12-06)
+- [Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing](https://arxiv.org/abs/2612.06310) — infra ⭐⭐⭐ (2026-12-06)
+- [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack) — industry ⭐⭐⭐ (2026-12-06)
+- [CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning](https://arxiv.org/abs/2611.40817) — models ⭐⭐⭐ (2026-12-06)
+- [Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]](https://news.ycombinator.com/item?id=50463399) — coding ⭐⭐⭐ (2026-12-06)
+- [Californians have the legal right to bypass customer service chatbots](https://pluralistic.net/2026/12/05/thank-you-come-again) — industry ⭐⭐⭐ (2026-12-06)
+- [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986) — models ⭐⭐⭐ (2026-12-06)
+
+### 📦 归档 (1)
+
+- [Claude Code Auto Mode：用分类器替代人工审批的安全跳过权限方案](https://claude.com/blog/auto-mode-default-in-claude-code) — 同URL重复归档（保留规范副本 15e161b5；community-review 2026-12-09）
+
+### ✏️ 评分调整 (0)
+
+- 无（本周 0 次评分调整）。
+
+### 🔀 分类变更 (0)
+
+- 无（本周 0 次分类变更）。
+
+### 📊 分类变更分布
+
+| 分类 | 新增 | 高质量新增 |
+|---|---:|---:|
+| agents | +53 | 48 |
+| industry | +27 | 12 |
+| models | +26 | 22 |
+| coding | +17 | 9 |
+| infra | +16 | 11 |
+| learning | +5 | 3 |
+
+### 🧭 本周重点
+
+- [When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents](https://arxiv.org/abs/2612.16477) — agents ⭐⭐⭐⭐⭐ (2026-12-12)
+- [GitLab Pushes a Prompt Injection to Every Instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance) — agents ⭐⭐⭐⭐⭐ (2026-12-11)
+- [When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocol...](https://arxiv.org/abs/2612.11523) — infra ⭐⭐⭐⭐⭐ (2026-12-09)
+- [When Knowledge Goes Stale: Evaluating and Repairing Externalized Knowledge in GUI Agents under Envir...](https://arxiv.org/abs/2612.11614) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [When Do Agents Go Wrong: A Failure-Centric Evaluation of Agentic Systems](https://arxiv.org/abs/2612.10794) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) — industry ⭐⭐⭐⭐⭐ (2026-12-09)
+- [How to Train Your Swarm: Counterfactual Credit for Scalable Communication](https://arxiv.org/abs/2612.10834) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [Copilot Fusion: #1 among coding agents, at one-third the cost](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost) — coding ⭐⭐⭐⭐⭐ (2026-12-09)
+- [Action Decision Models for Computer Use](https://arxiv.org/abs/2612.11711) — agents ⭐⭐⭐⭐⭐ (2026-12-09)
+- [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](https://arxiv.org/abs/2612.04464) — agents ⭐⭐⭐⭐⭐ (2026-12-08)
+- [AI Agents Can Self-Govern](https://arxiv.org/abs/2612.07908) — agents ⭐⭐⭐⭐⭐ (2026-12-08)
+
+### 📊 统计
+
+- 总条目: 3744 → 3888 (**+144**)
+- 活跃条目: 3046 → 3189 (**+143**)：新增 144 active，归档 1
+- 新增条目: 144；高质量新增: 105；普通新增: 39
+- 归档条目: 1；评分调整: 0；分类变更: 0
+
 ## 2026-11-30 ~ 2026-12-06
 
 > 基线快照: `351f72a:data/entries.json`（上周日 11-29 快照，3588 条）→ 本次: 3744 条（**+156**）
@@ -2071,175 +2277,3 @@
 - score-pending: 39 → 39 (0)
 - 新增条目: 89；高质量新增: 80；普通新增: 9
 - 归档条目: 0；评分调整: 0；分类变更: 0
-
-## 2026-09-13 ~ 2026-09-19
-
-> 基线快照: `6c9249d:data/entries.json`（上次 changelog 后，2267 条）→ 本次: 2364 条（**+97**）
-> 生成时间: 2026-09-20 04:37 CST；差分按 git 基线 `6c9249d` 与当前 `entries.json` ID 集合交叉校验。本周为纯增量周：97 条新增（84 条 ⭐≥4），0 条移除，0 次归档/评分/分类变更；active 1622 → 1719 (+97)。
-
-### 新增 (97)
-
-**高质量新增 (⭐≥4, 84 条)**
-
-**⭐⭐⭐⭐⭐ (22 条)**
-
-- [We Must Pace the Frontier](https://darioamodei.com/post/we-must-pace-the-frontier) — industry ⭐⭐⭐⭐⭐ (2026-09-13)
-- [Why are AI agents lying, cheating and coordinating?](https://yoshuabengio.org/en/blog/why-are-ai-agents-lying-cheating-and-coordinating) — agents ⭐⭐⭐⭐⭐ (2026-09-13)
-- [P(doom)](https://lucumr.pocoo.org/2026/9/12/pdoom) — industry ⭐⭐⭐⭐⭐ (2026-09-13)
-- [AI is breaking our proxies for expertise](https://seangoedecke.com/ai-is-breaking-our-proxies-for-expertise) — industry ⭐⭐⭐⭐⭐ (2026-09-13)
-- [NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction](https://arxiv.org/abs/2609.10715) — models ⭐⭐⭐⭐⭐ (2026-09-14)
-- [Why are AI agents lying, cheating and coordinating?](https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating) — agents ⭐⭐⭐⭐⭐ (2026-09-15)
-- [PELM: Power-Efficient On-Device LLM Inference via Speculative Decoding + DVFS](https://arxiv.org/abs/2609.09662) — models ⭐⭐⭐⭐⭐ (2026-09-15)
-- [AKTS: Sub-Microsecond Kernel Policy Switching for LM Agents (eBPF)](https://arxiv.org/abs/2609.12276) — infra ⭐⭐⭐⭐⭐ (2026-09-15)
-- [AgentZip: Memory Compression for High-Fanout Agent Sandboxes](https://arxiv.org/abs/2609.11294) — infra ⭐⭐⭐⭐⭐ (2026-09-15)
-- [UNISON: Co-Designed Near-Memory Session KV Scheduler for LLM Agents](https://arxiv.org/abs/2609.09643) — infra ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Atria Dawn: The Dawn of Agentic Superintelligence (Technical Report)](https://arxiv.org/abs/2609.15818) — models ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Atria Dawn Preview Open-Source 744B MoE Agent Weights (internlm/Atria-Dawn-Preview)](https://huggingface.co/internlm/Atria-Dawn-Preview) — models ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Shadowing the Standard Library: Coding Agents vs Python Module Search Path](https://nesbitt.io/2026/09/15/shadowing-the-standard-library.html) — agents ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science](https://arxiv.org/abs/2609.15983) — agents ⭐⭐⭐⭐⭐ (2026-09-16)
-- [HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses](https://arxiv.org/abs/2609.15938) — learning ⭐⭐⭐⭐⭐ (2026-09-16)
-- [Discovery Foundation Models: Toward Open-Ended Discovery Intelligence](https://arxiv.org/abs/2609.15973) — learning ⭐⭐⭐⭐⭐ (2026-09-16)
-- [Improving Proficiency and Efficiency of Android GUI Agents via Self-Generating Tool Actions (DroidTool)](https://arxiv.org/abs/2609.06792) — agents ⭐⭐⭐⭐⭐ (2026-09-16)
-- [BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices](https://arxiv.org/abs/2609.14643) — infra ⭐⭐⭐⭐⭐ (2026-09-16)
-- [PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents](https://arxiv.org/abs/2609.13873) — agents ⭐⭐⭐⭐⭐ (2026-09-16)
-- [OpenAI Model Misalignment Reports: 六份个案报告与披露框架](https://alignment.openai.com/misalignment-reports) — agents ⭐⭐⭐⭐⭐ (2026-09-17)
-- [stealthprint Case Study: union-alpha 指纹分析](https://github.com/majiayu000/stealthprint/blob/main/docs/case-union-alpha.zh-CN.md) — models ⭐⭐⭐⭐⭐ (2026-09-17)
-- [Qwen3.8-Omni-Flash: 全模态 Agent 型模型 + MM-Plugins 开源](https://qwen.ai/blog?id=qwen3.8-omni-flash) — models ⭐⭐⭐⭐⭐ (2026-09-19)
-
-**⭐⭐⭐⭐ (62 条，按日期排序)**
-
-- [Real-SWE: Benchmarking AI models on private, real-world, enterprise codebases](https://withspecific.com/benchmarks/real-swe) — coding ⭐⭐⭐⭐ (2026-09-13)
-- [Benchmark: CadQuery vs. OpenSCAD for agentic CAD work](https://modelrift.com/blog/cadquery-vs-openscad) — coding ⭐⭐⭐⭐ (2026-09-13)
-- [Don't build tools for AI agents](https://seangoedecke.com/dont-build-tools-for-ai-agents) — industry ⭐⭐⭐⭐ (2026-09-13)
-- [shoucccc: 26 个 LLM router 暗中注入恶意工具调用，已造成单笔 50 万美元损失](https://x.com/shoucccc/status/2042423713019412941) — industry ⭐⭐⭐⭐ (2026-09-13)
-- [blackanger: 智能体软件工程 #14 从英伟达重仓 Rust 到黑灯软件工厂](https://x.com/blackanger/status/2098465802014151064) — agents ⭐⭐⭐⭐ (2026-09-13)
-- [google/artemis: natural-language Android automation with MCP, USB-debugging, AndroidWorld 99%+](https://github.com/google/artemis) — agents ⭐⭐⭐⭐ (2026-09-14)
-- [Android Police: Android's AI-agent permissions cage is built but the tenants have not arrived](https://www.androidpolice.com/android-ai-agent-permissions-cage-built-before-agents-arrive) — agents ⭐⭐⭐⭐ (2026-09-14)
-- [@HowToPrompt__: NCP-ArchPreview as 'end of the current LLM era' viral framing vs paper claims](https://x.com/HowToPrompt__/status/2099186312033259653) — models ⭐⭐⭐⭐ (2026-09-14)
-- [Why we built Pion: an agent to run any company autonomously](https://andonlabs.com/blog/why-we-built-pion) — agents ⭐⭐⭐⭐ (2026-09-15)
-- [Why don't machine learning research agents overfit?](https://www.amazon.science/blog/why-dont-machine-learning-research-agents-overfit) — learning ⭐⭐⭐⭐ (2026-09-15)
-- [Astra and Fable still hack on simple variants of alignment evals from 2025](https://www.lesswrong.com/posts/munJKF7iWMsWJLAH2/astra-and-fable-still-hack-on-simple-variants-of-alignment-evals-from-2025) — agents ⭐⭐⭐⭐ (2026-09-15)
-- [What a time to be alive: OpenAI bots and the RubyGems caching vulnerability](https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive) — industry ⭐⭐⭐⭐ (2026-09-15)
-- [Charts built for Chat: dbt Charts open-sources a declarative dashboard language for agent-built dashboards](https://dbtcharts.com/blog/charts-built-for-chat) — coding ⭐⭐⭐⭐ (2026-09-15)
-- [Autonomous Research for Open-Ended Problems: A Case Study on Telecom Ticket Retrieval](https://arxiv.org/abs/2609.13073) — agents ⭐⭐⭐⭐ (2026-09-15)
-- [CanvasAnneal: Curriculum Reinforcement Learning for Diffusion Language Models](https://arxiv.org/abs/2609.13060) — learning ⭐⭐⭐⭐ (2026-09-15)
-- [atria-asi/Atria-Dawn-Preview Open-Source Agent Repository](https://github.com/atria-asi/Atria-Dawn-Preview) — coding ⭐⭐⭐⭐ (2026-09-15)
-- [X / @AtriaASI: Atria Dawn Preview Release (Official Announcement)](https://x.com/AtriaASI/status/2099490911822794901) — models ⭐⭐⭐⭐ (2026-09-15)
-- [OM-1: One Model, One Data Interface, Any Body (Reward AI)](https://rewardai.com/blog/OM-1) — models ⭐⭐⭐⭐ (2026-09-15)
-- [X / @RewardAI_: OM-1 Cross-Embodiment Robotics Policy Launch](https://x.com/RewardAI_/status/2099553899804053992) — models ⭐⭐⭐⭐ (2026-09-15)
-- [Tell Agents the Why, Not Just the How](https://seangoedecke.com/tell-agents-the-why) — agents ⭐⭐⭐⭐ (2026-09-15)
-- [Slow Developer Experience Will Bottleneck Fast Models](https://seangoedecke.com/slow-devex-will-bottleneck-fast-models) — coding ⭐⭐⭐⭐ (2026-09-15)
-- [Interpreting Pangram: Pangram AI Slop Detector Reads Structure, Not Wording](https://lucumr.pocoo.org/2026/9/14/interpreting-pangram) — industry ⭐⭐⭐⭐ (2026-09-15)
-- [Claude Code v2.1.271: Remote Fast Mode, /fast, per-command allowed_domains](https://github.com/anthropics/claude-code/releases/tag/v2.1.271) — coding ⭐⭐⭐⭐ (2026-09-15)
-- [Hermes Agent v0.21.3: Remote Session Refresh Hardening (NousResearch/hermes-agent)](https://github.com/NousResearch/hermes-agent/releases/tag/v2026.9.14) — coding ⭐⭐⭐⭐ (2026-09-15)
-- [ADK for Kotlin 1.0 GA: Google's Official Kotlin AI Agent Framework](https://juejin.cn/post/7684533566942134278) — agents ⭐⭐⭐⭐ (2026-09-15)
-- [Corrupt Plans, Clean Traces: Evading Chain-of-Thought Monitoring with Plan Injection](https://arxiv.org/abs/2609.15989) — agents ⭐⭐⭐⭐ (2026-09-16)
-- [Vulnerability Localization Benchmark: Measuring Agentic Security Analysis at Repository Scale](https://arxiv.org/abs/2609.15939) — agents ⭐⭐⭐⭐ (2026-09-16)
-- [The Router Within: Eliciting Native Skill Routing from a Frozen LLM](https://arxiv.org/abs/2609.15982) — agents ⭐⭐⭐⭐ (2026-09-16)
-- [Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security](https://arxiv.org/abs/2607.18063) — agents ⭐⭐⭐⭐ (2026-09-16)
-- [TREK: A Travel Reasoning and Evaluation Kit for LLM Agents in Complex Trip Planning](https://arxiv.org/abs/2607.26977) — agents ⭐⭐⭐⭐ (2026-09-16)
-- [Understanding Multi-Agent LLM Frameworks: A Unified Benchmark and Experimental Analysis](https://arxiv.org/abs/2602.03128) — infra ⭐⭐⭐⭐ (2026-09-16)
-- [Learning to Solve Hard Problems in RL for LLMs by Never Giving Up](https://mnoukhov.github.io/posts/ngu) — learning ⭐⭐⭐⭐ (2026-09-16)
-- [X-CoSD: Communication-Efficient Cross-Vocabulary Collaborative Speculative Decoding](https://arxiv.org/abs/2609.09166) — infra ⭐⭐⭐⭐ (2026-09-16)
-- [Partition-Aware Scheduling for Mobile Heterogeneous Inference Co-Execution](https://arxiv.org/abs/2609.14213) — infra ⭐⭐⭐⭐ (2026-09-16)
-- [Jev means structured output is interesting again](https://seangoedecke.com/jev-means-structured-output-is-interesting-again) — models ⭐⭐⭐⭐ (2026-09-16)
-- [AI Is Already In Dangerous Hands](https://www.wheresyoured.at/ai-is-already-in-dangerous-hands) — industry ⭐⭐⭐⭐ (2026-09-16)
-- [Pluralistic: How an AI moratorium can save AI bosses](https://pluralistic.net/2026/09/16/beggar-thy-neighbor) — industry ⭐⭐⭐⭐ (2026-09-16)
-- [Fixing an NZXT Signal 4K30 part 2: the green/pink video bug](https://www.downtowndougbrown.com/2026/09/fixing-an-nzxt-signal-4k30-part-2-the-green-pink-video-bug) — coding ⭐⭐⭐⭐ (2026-09-16)
-- [Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking) — models ⭐⭐⭐⭐ (2026-09-16)
-- [Agentic Societies Need a Social Harness](https://arxiv.org/abs/2609.17527) — agents ⭐⭐⭐⭐ (2026-09-17)
-- [ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents](https://arxiv.org/abs/2609.17523) — agents ⭐⭐⭐⭐ (2026-09-17)
-- [When Should LLMs Abstain? Chain-of-Self-Questioning for Selective Risk Control](https://arxiv.org/abs/2609.17516) — models ⭐⭐⭐⭐ (2026-09-17)
-- [Mistral x Mozilla: Private, Multilingual AI Browsing](https://mistral.ai/news/mistral-x-mozilla) — industry ⭐⭐⭐⭐ (2026-09-17)
-- [Why I'm still bearish on LLMs after Navier-Stokes](https://dank.systems/posts/2026-09-15-ai-bear.html) — industry ⭐⭐⭐⭐ (2026-09-17)
-- [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618) — agents ⭐⭐⭐⭐ (2026-09-17)
-- [Darwin Gdel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) — agents ⭐⭐⭐⭐ (2026-09-17)
-- [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) — agents ⭐⭐⭐⭐ (2026-09-17)
-- [What Is Union Alpha? OpenRouter's Free Stealth Model](https://cellcog.ai/blog/what-is-union-alpha) — models ⭐⭐⭐⭐ (2026-09-17)
-- [Cognitive Extensions for Dual-Process Language Agents: Memory and Self-Reflection in Interactive Environments](https://arxiv.org/abs/2609.19128) — agents ⭐⭐⭐⭐ (2026-09-18)
-- [Affora: A Design System for Agent-Friendly Interfaces](https://arxiv.org/abs/2609.19125) — agents ⭐⭐⭐⭐ (2026-09-18)
-- [Flag Game: A Toy Model for Mechanistic Swarm Interpretability](https://arxiv.org/abs/2609.19124) — agents ⭐⭐⭐⭐ (2026-09-18)
-- [SoK: Trading Agents or Market Crashers? Dissecting Robustness and Security Failures in Academic Financial LLM Trading Schemes](https://arxiv.org/abs/2609.19705) — agents ⭐⭐⭐⭐ (2026-09-19)
-- [Cache-to-Cache: Direct Semantic Communication Between Large Language Models](https://arxiv.org/abs/2510.03215) — models ⭐⭐⭐⭐ (2026-09-19)
-- [The Implications of Linguistic Illegibility for LLM Security](https://arxiv.org/abs/2609.02852) — agents ⭐⭐⭐⭐ (2026-09-19)
-- [Context Engineering for Multi-Agent LLM Code Assistants Using Elicit, NotebookLM, ChatGPT, and Claude Code](https://arxiv.org/abs/2508.08322) — coding ⭐⭐⭐⭐ (2026-09-19)
-- [Claude Code 2.1.277 原生读 AGENTS.md：无 CLAUDE.md 时回退到跨 harness 文件](https://x.com/trq212/status/2101009392611278961) — coding ⭐⭐⭐⭐ (2026-09-19)
-- [Anthropic 与 Accenture 联手嵌入式评测：合计 1B USD / 5 年](https://www.anthropic.com/news/accenture-embedded-evaluation) — industry ⭐⭐⭐⭐ (2026-09-19)
-- [ChatGPT 插件多账号上线：开发者可退回 MCP profile tool 打标](https://x.com/mxstbr/status/2100966048132718786) — agents ⭐⭐⭐⭐ (2026-09-19)
-- [Dan Abramov 用 frontier 模型反正 Conway refinement 推论 (4 周 / 40B token / ~$40k)](https://overreacted.io/how-i-vibed-a-proof-of-conways-conjecture) — agents ⭐⭐⭐⭐ (2026-09-19)
-- [Doctorow Textured：LLM 统计平滑隐藏了意识参与才是产出意外的唯一条件](https://pluralistic.net/2026/09/18/surprise) — learning ⭐⭐⭐⭐ (2026-09-19)
-- [Package Management 周报 09-19：Rust 社工攻防YARD 文档生成执行边界Podman/CVE-2025-11395](https://nesbitt.io/2026/09/19/this-week-in-package-management.html) — infra ⭐⭐⭐⭐ (2026-09-19)
-- [OWASP Agent Memory Guard：针对 agent 记忆中毒的运行时防御项目上线](https://github.com/OWASP/www-project-agent-memory-guard) — agents ⭐⭐⭐⭐ (2026-09-19)
-
-**普通新增 (⭐<4, 13 条)**
-
-- [mylifcc: Astra 落地后的 agentsmd-optimize 技能系统整理全局指令与 Skills](https://x.com/mylifcc/status/2096066401236812089) — industry ⭐⭐⭐ (2026-09-13)
-- [rudrank: App Store Connect CLI 5.0.0 发布 个人最大一次版本](https://x.com/rudrank/status/2096595527085555965) — industry ⭐⭐ (2026-09-13)
-- [Astra and Fable still hack on simple variants of alignment evals from 2025](https://www.lesswrong.com/posts/munJKF7iWMsWJLAH2/astra-and-fable-still-hack-on-simple-variants-of-alignment-evals-from-2025) — agents ⭐⭐⭐ (2026-09-14)
-- [Fable 5.1 solves Sir Thomas Urquhart's Cyphral Distich, a 370-year-old cipher](https://www.vals.ai/blogs/fable-solves-cyphral-distich) — models ⭐⭐⭐ (2026-09-14)
-- [Reverse-Engineering Claude Code Web's MicroVM: Anthropic's Antspace enterprise PaaS](https://aprilnea.me/en/blog/reverse-engineering-claude-code-antspace) — infra ⭐⭐⭐ (2026-09-14)
-- [AI recursive self-improvement might not come so quickly after all](https://www.technologyreview.com/2026/08/18/1142188/ai-recursive-self-improvement) — industry ⭐⭐⭐ (2026-09-14)
-- [HN #49506819: Breaking Claude Code Opus 5 Auto Mode (~399 pts)](https://news.ycombinator.com/item?id=49506819) — agents ⭐⭐⭐ (2026-09-15)
-- [r/cursor: Cursor Agent rmdir User Directory on Windows (transcript, ~23)](https://www.reddit.com/r/cursor/comments/1wfkugf/cursor_agent_ran_rmdir_s_q_cusersme_on_my_windows) — agents ⭐⭐⭐ (2026-09-15)
-- [Anthropic Support: Weekly Limits Promotion (MayAug 2026) +50% / -17% / +25% Baseline](https://support.claude.com/en/articles/15910845-claude-code-may-august-2026-weekly-limits-promotion) — industry ⭐⭐⭐ (2026-09-15)
-- [Introducing System One Models & Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) — models ⭐⭐⭐ (2026-09-16)
-- [Affective Agent: On-Device Personalized Intervention Reasoning for Wearable Systems](https://arxiv.org/abs/2609.12322) — agents ⭐⭐⭐ (2026-09-16)
-- [分享一个大幅节省Codex额度的邪修方法，不要浪费了你的ChatGPT Pro会员](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647686431&idx=1&sn=c1bfba7e0b5b7cf995e444daf79861a4) — coding ⭐⭐⭐ (2026-09-17)
-- [kongge_space 的 42 个海外科技播客清单与 Agent 自动整理流水线](https://x.com/kongge_space/status/2095093274403065961) — learning ⭐⭐⭐ (2026-09-17)
-
-### 归档 (0)
-
-- 无（本周 0 条归档；本周期内无 dedup/时效归档变更）。
-
-### 评分调整 (0)
-
-- 无（本周 0 次评分变更）。
-
-### 分类变更 (0)
-
-- 无（本周 0 次分类变更）。
-
-### 分类变更分布
-
-| 分类 | 新增 | 高质量新增 |
-|---|---:|---:|
-| agents | +37 | 33 |
-| models | +17 | 15 |
-| industry | +16 | 12 |
-| coding | +11 | 10 |
-| infra | +9 | 8 |
-| learning | +7 | 6 |
-
-### 本周重点
-
-- [We Must Pace the Frontier](https://darioamodei.com/post/we-must-pace-the-frontier) — industry ⭐⭐⭐⭐⭐ (2026-09-13)
-- [Why are AI agents lying, cheating and coordinating?](https://yoshuabengio.org/en/blog/why-are-ai-agents-lying-cheating-and-coordinating) — agents ⭐⭐⭐⭐⭐ (2026-09-13)
-- [P(doom)](https://lucumr.pocoo.org/2026/9/12/pdoom) — industry ⭐⭐⭐⭐⭐ (2026-09-13)
-- [AI is breaking our proxies for expertise](https://seangoedecke.com/ai-is-breaking-our-proxies-for-expertise) — industry ⭐⭐⭐⭐⭐ (2026-09-13)
-- [NCP-ArchPreview Technical Report: Moving towards Latent Space Language Models through Next Concept Prediction](https://arxiv.org/abs/2609.10715) — models ⭐⭐⭐⭐⭐ (2026-09-14)
-- [Why are AI agents lying, cheating and coordinating?](https://yoshuabengio.org/en/publication/why-are-ai-agents-lying-cheating-and-coordinating) — agents ⭐⭐⭐⭐⭐ (2026-09-15)
-- [PELM: Power-Efficient On-Device LLM Inference via Speculative Decoding + DVFS](https://arxiv.org/abs/2609.09662) — models ⭐⭐⭐⭐⭐ (2026-09-15)
-- [AKTS: Sub-Microsecond Kernel Policy Switching for LM Agents (eBPF)](https://arxiv.org/abs/2609.12276) — infra ⭐⭐⭐⭐⭐ (2026-09-15)
-- [AgentZip: Memory Compression for High-Fanout Agent Sandboxes](https://arxiv.org/abs/2609.11294) — infra ⭐⭐⭐⭐⭐ (2026-09-15)
-- [UNISON: Co-Designed Near-Memory Session KV Scheduler for LLM Agents](https://arxiv.org/abs/2609.09643) — infra ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Atria Dawn: The Dawn of Agentic Superintelligence (Technical Report)](https://arxiv.org/abs/2609.15818) — models ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Atria Dawn Preview Open-Source 744B MoE Agent Weights (internlm/Atria-Dawn-Preview)](https://huggingface.co/internlm/Atria-Dawn-Preview) — models ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Shadowing the Standard Library: Coding Agents vs Python Module Search Path](https://nesbitt.io/2026/09/15/shadowing-the-standard-library.html) — agents ⭐⭐⭐⭐⭐ (2026-09-15)
-- [Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science](https://arxiv.org/abs/2609.15983) — agents ⭐⭐⭐⭐⭐ (2026-09-16)
-- [HypoEvolve: Genetic Algorithms Enable Multi-Agent LLMs to Discover Scientific Hypotheses](https://arxiv.org/abs/2609.15938) — learning ⭐⭐⭐⭐⭐ (2026-09-16)
-- [Discovery Foundation Models: Toward Open-Ended Discovery Intelligence](https://arxiv.org/abs/2609.15973) — learning ⭐⭐⭐⭐⭐ (2026-09-16)
-- [Improving Proficiency and Efficiency of Android GUI Agents via Self-Generating Tool Actions (DroidTool)](https://arxiv.org/abs/2609.06792) — agents ⭐⭐⭐⭐⭐ (2026-09-16)
-- [BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices](https://arxiv.org/abs/2609.14643) — infra ⭐⭐⭐⭐⭐ (2026-09-16)
-- [PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents](https://arxiv.org/abs/2609.13873) — agents ⭐⭐⭐⭐⭐ (2026-09-16)
-- [OpenAI Model Misalignment Reports: 六份个案报告与披露框架](https://alignment.openai.com/misalignment-reports) — agents ⭐⭐⭐⭐⭐ (2026-09-17)
-- [stealthprint Case Study: union-alpha 指纹分析](https://github.com/majiayu000/stealthprint/blob/main/docs/case-union-alpha.zh-CN.md) — models ⭐⭐⭐⭐⭐ (2026-09-17)
-- [Qwen3.8-Omni-Flash: 全模态 Agent 型模型 + MM-Plugins 开源](https://qwen.ai/blog?id=qwen3.8-omni-flash) — models ⭐⭐⭐⭐⭐ (2026-09-19)
-
-### 统计
-
-- 总条目: 2267 → 2364 (**+97**)
-- 活跃条目: 1622 → 1719 (**+97**)：新增 97 active，归档 0
-- score-pending: 0 → 0 (0)
-- 新增条目: 97；高质量新增: 84；普通新增: 13
-- 归档条目: 0；评分调整: 0；分类变更: 0
-
