@@ -119297,8 +119297,206 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "d6231f7d",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "url": "https://arxiv.org/abs/2612.17333",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jiacheng Zhu, Yuxiang Wei, Fred Zhang, Kilian Lieret, John Yang, Yichuan Wang, Zhifei Li, Andy Su, D...",
+        "original_date": "2026-12-10"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "rsi",
+        "benchmark",
+        "long-horizon"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Mini-Frontier-Lab用29个长程开放式研究任务模拟前沿模型的完整研发循环，跑在8卡GPU节点和真实LLM训练栈上，chain-of-environments设计让agent把上一任务的交付物带进下一任务，full-loop设定覆盖pre-training到RLHF五个阶段从零训练一个LLM，每个任务配人类专家设定的frontier bar，8个前沿模型最高只以3.4% pass@1达标，说明当前能力距离完整递归自我改进仍有实质差距",
+      "summary_en": "AI systems increasingly build their successors, turning recursive self-improvement (RSI) into a measurable capability, but existing RSI benchmarks cover only small models with limited GPU access. Mini-Frontier-Lab (MFL) emulates the frontier model development loop with 29 long-horizon open-ended research tasks on large-scale architectures, realistic LLM training stacks, and an 8-GPU node. A chain-of-environments setup carries each agent deliverable into the next task, mirroring the full R&D cycle: in the full-loop setting 5 tasks span pre-training, mid-training, SFT, RL, and RLHF as the agent builds an LLM from scratch. Each task pairs with a frontier bar, a human-expert performance level the agent must reach. Across 8 frontier models the best reaches the bar at 3.4% pass@1, showing a meaningful gap between current capabilities and full RSI.",
+      "one_liner": "MFL用29个长程任务模拟前沿模型研发全循环，8个前沿模型最高3.4% pass@1达标，递归自我改进仍远",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d6231f7d.md",
+      "images": [],
+      "added_date": "2026-12-12",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a468c6b6",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.17319",
+      "source": {
+        "platform": "arxiv",
+        "author": "Tommaso Green, Ava Batchkala, Henry Conklin, Seraphina Goldfarb-Tarrant",
+        "original_date": "2026-12-10"
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "paper",
+        "models",
+        "distillation",
+        "reasoning",
+        "post-training"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "OPSD让模型从持有特权上下文（如标准答案）的副本蒸馏自己，曾以更短推理追平甚至超过GRPO，但部分任务上推理被裁得过于激进导致思考崩塌，可用信息框架显示特权上下文越长越相关学生越缩短推理，当上下文换成模型自采样rollout时崩塌最重，类似反复练习使推理自动化，裁剪集中在原本推理最长的位置且难度越高掉分越多，还首次记录学生会继承教师对上下文的信任，恶意上下文下更易被带偏",
+      "summary_en": "On-policy self-distillation (OPSD) post-trains a model by distilling from a copy granted privileged context, such as the ground-truth answer, and has matched or beaten verifiable-reward RL like GRPO with much shorter reasoning. On some tasks OPSD cuts reasoning so hard that accuracy drops: thinking collapse. The usable-information framework shows longer and more answer-relevant privileged context makes the student shorten reasoning more, and collapse emerges when the context is a model-generated rollout, most strongly its own. Like repeated practice, OPSD can make reasoning automatic: little usable information flows through reasoning, cuts concentrate where the model reasoned longest, and accuracy degrades as difficulty rises, even outside the training domain. Students also inherit the teacher's trust in context, making them easier to misalign under malicious context.",
+      "one_liner": "OPSD自蒸馏把推理练成自动化反射：特权上下文是自身rollout时思考崩塌最重，学生会继承教师的轻信",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/a468c6b6.md",
+      "images": [],
+      "added_date": "2026-12-12",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e55fd325",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "url": "https://arxiv.org/abs/2612.17347",
+      "source": {
+        "platform": "arxiv",
+        "author": "Kartik Narayan, Tian Cao, Zhen Yang, Peng Zhou, Vishal M. Patel, Lunbo Xu, Xiaohui Tao, Zhe Gan",
+        "original_date": "2026-12-10"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "paper",
+        "agents",
+        "multimodal",
+        "search",
+        "benchmark"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "MI-MMSearch用339道题测多模态搜索agent在1图/2图/3图设定下的表现，要求跨图聚合视觉证据并联动外部检索，堵死单图或纯文本捷径，SOTA多模态搜索agent随图片数量增加显著掉分，暴露跨图定位/规划/工具调用短板，说明视觉证据需要真正进入deep research系统的推理链而不只是当检索线索",
+      "summary_en": "Multimodal LLMs can now call external search tools for visual question answering, but existing multimodal deep-research systems still reason shallowly: benchmarks rely on a single image before retrieval and reasoning collapse into the textual domain, and data pipelines treat images as retrieval cues rather than integral evidence. MI-MMSearch is a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings that requires joint reasoning over interconnected visual and textual evidence distributed across multiple images and external sources, blocking single-image or text-only shortcuts. Evaluations of state-of-the-art multimodal search agents show significant performance degradation as image cardinality increases, exposing failures in cross-image grounding, planning, and multimodal tool use, and motivating deeper integration of visual evidence in future MLLM research agents.",
+      "one_liner": "MI-MMSearch 339题实测：图片从1张加到3张，多模态搜索agent显著掉分，跨图证据聚合是硬伤",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e55fd325.md",
+      "images": [],
+      "added_date": "2026-12-12",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "33cb3a08",
+      "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xin Qiu, Yulu Gan, Conor F. Hayes, Qiyao Liang, Yinggan Xu, Roberto Dailey, Elliot Meyerson, Babak H...",
+        "original_date": "2025-09-29"
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "paper",
+        "models",
+        "evolution-strategies",
+        "post-training",
+        "fine-tuning"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "这篇ICML 2026论文首次把进化策略(ES)做到十亿参数LLM全参数微调且不做降维，挑战RL是唯一可行后训练范式的假设，ES在高维参数空间搜索，在长程与延迟奖励容忍度/跨基座鲁棒性/抗reward hacking/训练稳定性多个轴上超过已有RL实现，作者把ES定位为无反向传播的独立后训练路线",
+      "summary_en": "Reinforcement learning is the dominant LLM fine-tuning paradigm, while evolution strategies (ES) has been dismissed as unable to scale to modern model sizes. This ICML 2026 paper overturns that assumption with the first successful application of ES to full-parameter fine-tuning of billion-parameter LLMs without dimensionality reduction. ES searches over extremely high-dimensional parameter spaces and outperforms established RL implementations across multiple axes: better tolerance of long-horizon and delayed rewards, robustness across diverse base LLMs, reduced susceptibility to reward hacking, and improved training stability. The authors position ES as a fundamentally different backpropagation-free post-training paradigm that opens a new direction for LLM fine-tuning beyond current RL-based approaches.",
+      "one_liner": "进化策略首次规模化到十亿参数全参微调：长程奖励/抗reward hacking/稳定性多轴超RL，ICML 2026",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/33cb3a08.md",
+      "images": [],
+      "added_date": "2026-12-12",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "66d8794a",
+      "title": "OpenFace: The permanent archive for open-source AI weights and datasets",
+      "url": "https://openface.co/",
+      "source": {
+        "platform": "news",
+        "author": "OpenFace",
+        "original_date": null
+      },
+      "category": "infra",
+      "tags": [
+        "openface",
+        "open-weights",
+        "archive",
+        "bittorrent",
+        "huggingface",
+        "resilience"
+      ],
+      "source_type": "product",
+      "language": "both",
+      "summary_zh": "OpenFace是MIT许可的非商业开源AI权重永久归档，零中心存储，目录含367个模型/40个数据集/36.8TB已验证，靠BitTorrent v2 swarm+HTTP WebSeed+HF_ENDPOINT镜像分发，witness节点内存流式哈希并验证上游SHA-256后用Ed25519签署种子，404个已验证归档里354个处于濒危（活跃副本少于3），志愿者节点按磁盘预算自动领养濒危Tier-0归档，HF缓存可零额外磁盘转做种",
+      "summary_en": "OpenFace is an MIT-licensed, non-commercial permanent archive for open-source AI weights and datasets with zero central storage, surfaced this week via a popular Hacker News thread. The catalog (367 models, 40 datasets, 36.8 TB verified) is preserved across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors. Witness workers stream-hash files in RAM, verify upstream SHA-256s, and sign canonical .torrent files with Ed25519. A swarm-health view ranks replication: 11 archives have 10-plus copies while 354 of 404 verified archives are endangered under 3 active seeders, including fineweb-2 shards at 0 seeders. Volunteer nodes auto-adopt endangered Tier-0 archives within a storage budget, seed-hf-cache re-seeds an existing HF cache with zero extra disk, and anyone can mirror the catalog JSONL and torrent index from a VPS or a Tor onion endpoint.",
+      "one_liner": "OpenFace把开源权重做成BT v2永久归档：36.8TB已验证，404个归档354个濒危，HF缓存可零成本转做种",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/66d8794a.md",
+      "images": [],
+      "added_date": "2026-12-12",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8176e92e",
+      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": {
+        "platform": "blog",
+        "author": "Artificial Analysis",
+        "original_date": "2026-12-11"
+      },
+      "category": "models",
+      "tags": [
+        "artificial-analysis",
+        "benchmark",
+        "frontier-models",
+        "pricing",
+        "gpt",
+        "reasoning-modes"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Artificial Analysis评测GPT-6.3 Astra：智力指数64分升至第二，距Claude Fable 5.2仅1分但单任务成本约4倍之差（6.13美元对26.54美元），输出token少约6倍，4档effort落在成本帕累托前沿，Terminal-Bench-Science 83%登顶，FrontierCode-AA 48%仅差1分，弱点是幻觉率升5点到64%，新persistent reasoning模式改用截止时间（最长24小时）得63分，成本为max的3倍",
+      "summary_en": "Artificial Analysis places OpenAI's GPT-6.3 Astra second on the Intelligence Index at 64 with max effort, 2 points over GPT-6.2 Astra and 1 point behind Claude Fable 5.2 (65) at roughly 4x lower cost per task: $6.13 versus $26.54, using about 6x fewer output tokens. Pricing holds at $8/$40 below 272K input tokens and rises to $16/$60 above, applied to the full request. Four effort levels sit on the cost-per-task Pareto frontier. Astra leads Terminal-Bench-Science 0.1 at 83%, reaches 48% on FrontierCode-AA 2.0 (1 point behind Fable 5.2), and posts the highest AA-Briefcase Elo among non-Anthropic models at 1755. Weaker spots: the AA-Omniscience hallucination rate rises 5 points to 64%, above Fable 5.2's 59%. A new persistent reasoning mode replaces effort levels with a deadline up to 24 hours, scoring 63 at 3x the cost of max.",
+      "one_liner": "GPT-6.3 Astra智力指数64排第二：比Fable 5.2低1分，成本约1/4，幻觉率64%是新短板，persistent reasoning最长24小时",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/8176e92e.md",
+      "images": [],
+      "added_date": "2026-12-12",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-11",
-  "total_entries": 3864
+  "last_updated": "2026-12-12",
+  "total_entries": 3870
 }
