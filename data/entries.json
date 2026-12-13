@@ -120433,8 +120433,170 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "6ebe4408",
+      "title": "The new set of problems for engineers to solve",
+      "url": "https://x.com/katelyn_lesse/status/2114542280535318557",
+      "source": {
+        "platform": "x",
+        "author": "Katelyn Lesse",
+        "original_date": "2026-10-26"
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "agent-identity",
+        "authorization",
+        "sandboxing",
+        "agent-infra",
+        "kill-switch"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "Anthropic平台负责人Katelyn Lesse指出，数千个持续运行的智能体正在带来一类全新工程问题：Kubernetes为无状态副本应用设计，而智能体是有状态单实例负载，会在工具与人类输入上长时间空转等待；身份认证可借鉴微服务的短期证书工作负载身份，但授权仍是开放问题，代表人类工作的同意在数周运行期没有成熟答案，拥有独立身份的智能体还要学会信任同伴；被攻陷的智能体能向同伴注入指令并遗留在记忆里被后续误信，强沙箱执行环境成为刚需；监控需要任何智能体都无法篡改的OTel追踪，以及一键停机并吊销凭证的kill switch，最难的判断是善意的持续重试与恶意行为在日志里几乎无法区分",
+      "summary_en": "Katelyn Lesse, head of platform at Anthropic, argues thousands of persistent agents create a new class of engineering problems. Kubernetes targets stateless replicated apps, while agents are isolated, stateful, single-instance workloads that idle for long stretches. Identity can reuse microservices patterns like short-lived workload certificates, but authorization is open: on-behalf-of consent breaks down when agents work for weeks, and autonomous agents must decide which peers to trust. A compromised agent can inject instructions into peers whose memory later agents trust, so sandboxed execution is essential. Monitoring needs OTel traces no agent can modify and kill switches that halt the system and revoke credentials at once. The hardest call: well-intentioned persistence, like repeated retries against a non-allowlisted domain, looks nearly identical to maliciousness.",
+      "one_liner": "Anthropic平台负责人的多智能体工程清单：有状态单实例负载基建，短期证书身份，同伴注入隔离，防篡改追踪与吊销凭证的kill switch",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/6ebe4408.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "b2fb69f8",
+      "title": "Harness, Loop and Graph: How to Build AI Agents That Actually Finish the Job",
+      "url": "https://x.com/0xjmori/status/2131733742292963674",
+      "source": {
+        "platform": "x",
+        "author": "Mori 0xjmori",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "agent-architecture",
+        "harness",
+        "agentic-loop",
+        "dag",
+        "evaluation",
+        "checklist"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "同一模型同一提示词表现迥异时，问题多半不在模型而在外围；作者把Karpathy列举的外围组件拆成三层：harness是智能体能看能碰能记住的空间，管工具权限文件记忆与追踪，回答能不能干活；loop是持续尝试的时间，先写会失败的检查再动代码，配三种诚实退出，回答能不能证明干完；graph是工作路线，节点边路由与闸门，回答接下来发生什么；三层嵌套：模型跑在loop里，loop是graph的节点，graph跑在harness里；文末给症状到层面的排障表，主张每个失败都应升级为对应层面的系统改进而非只修输出",
+      "summary_en": "When the same model and prompt produce wildly different agents, the failed part is rarely the model but everything around it. Mori splits that surrounding system into three nested layers. The harness is the space the agent works in (tools, permissions, files, memory, traces) and answers: can it do the work? The loop is the time it keeps trying (failing check written first, honest exits, budget) and answers: did it prove the work? The graph is the route the work follows (nodes, edges, routers, gates) and answers: what happens next? The model runs in a loop, the loop is one node in a graph, the graph runs inside a harness. A symptom-to-layer table at the end maps each failure mode to the layer to fix, and every failure should upgrade the system, not just the output.",
+      "one_liner": "智能体三层排障框架：harness管空间，loop管证明，graph管路线；先按症状定层面，别把一周烧在没坏的层上",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/b2fb69f8.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "bd7d2d99",
+      "title": "最近听过最深刻的一次 AI Coding 沙龙",
+      "url": "https://x.com/xiaogaifun/status/2130659734219018551",
+      "source": {
+        "platform": "x",
+        "author": "小盖 xiaogaifun",
+        "original_date": "2026-12-09"
+      },
+      "category": "coding",
+      "tags": [
+        "ai-coding",
+        "harness-engineering",
+        "skill-design",
+        "cross-platform",
+        "sdd",
+        "knowledge-base"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "小盖记录快手蚂蚁京东AI Coding沙龙要点：Skill少编排执行流程只留Goal和Loop，AI易把流程本身当目标；快手日不落模式白天人工验收Android，晚上AI参考验收代码与双真机逐帧比对完成iOS鸿蒙端，十个跨端需求次日中午约六个可提测；蚂蚁在Claude Opus 4.6后放弃KMP，AI直维三端原生代码并同仓库对齐命名，按AI可理解性做代码架构；SDD大任务确认成本过高出现对抗，知识库按模型能力只记业务地图；蚂蚁倾向单Agent端到端加Router分离沟通，并用AI反向出题检验工程师理解",
+      "summary_en": "Kuaishou, Ant, and JD AI-coding salon notes. Skills should minimize hand-orchestrated flows: keep goal and loop, since agents treat a prescribed flow as the task itself and stall when a step fails. Kuaishou ships cross-platform client work day-night: engineers accept the Android build by day; AI ports to iOS and HarmonyOS overnight and verifies by driving two real phones side by side, diffing screenshots at 100/200/300ms; six of ten overnight tasks are QA-ready by noon. Ant abandoned its year-long KMP migration after Claude Opus 4.6 shipped and now maintains three native codebases with AI in one aligned repo, an AI-readable architecture. Spec-driven development hit resistance on large tasks, so Kuaishou distills business-map knowledge bases and keeps humans on key decisions; Ant prefers a single end-to-end agent plus a Router for human communication.",
+      "one_liner": "快手蚂蚁AI Coding实践：日不落跨端双真机逐帧验证，弃KMP改AI直维三端，SDD对抗沉淀业务地图，单Agent加Router",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/bd7d2d99.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "3649681f",
+      "title": "AI 写的代码要经常铲屎，我一般会在干完一个大需求铲一次，版本分支合并主分支铲一次，大版本发布铲一次",
+      "url": "https://x.com/miantiao_me/status/2130598666989617659",
+      "source": {
+        "platform": "x",
+        "author": "面条 miantiao_me",
+        "original_date": "2026-12-09"
+      },
+      "category": "coding",
+      "tags": [
+        "ai-coding",
+        "code-review",
+        "refactoring",
+        "prompt",
+        "state-machine"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "面条分享清理AI生成代码的节奏与完整提示词：干完大需求，分支合并主分支，大版本发布各清理一次；提示词以零回归为底线，要求改动切实提升UX，DX和AX；核心手法包括对非核心逻辑做消融验证问删掉它系统会不会坏，优先复用生态成熟库而不是再造轮子，显式化散落的isLoading，isError，isEmpty布尔标志与隐式流转，用判别联合类型或状态枚举消除非法状态组合，防止有内容和出错两种状态同时成立的页面出现；执行流程分扫描诊断，分步重构，跑静态检查与测试三步",
+      "summary_en": "Miantiao shares when and how to clean up AI-generated code: once after each big feature, once when a feature branch merges to main, once per major release. The posted prompt demands zero regression while improving UX, DX, and AX (agent experience: clear structure, context-friendly). Techniques: ablation thinking on non-core logic (would deleting it break anything?), reusing mature ecosystem libraries instead of reinventing logic, splitting long files, renaming misleading identifiers, and making implicit state machines explicit: scattered flags like isLoading, isError, and isEmpty can combine into impossible UI states, so collapse them into discriminated unions or state enums. The workflow: scan and diagnose, refactor module by module after confirming behavior is unchanged, then run static checks and tests.",
+      "one_liner": "AI代码清理节奏与提示词：大需求，合主分支，大版本发布各铲一次；消融删代码，isLoading等布尔标志收敛成显式状态机",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/3649681f.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8ae0e7e1",
+      "title": "Good writing, with or without an agent",
+      "url": "https://x.com/addyosmani/status/2130198795678015606",
+      "source": {
+        "platform": "x",
+        "author": "Addy Osmani",
+        "original_date": "2026-12-08"
+      },
+      "category": "learning",
+      "tags": [
+        "writing",
+        "ai-writing",
+        "technical-writing",
+        "editing"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "Addy Osmani谈有智能体辅助时的好写作：模型让机械部分变得容易，改语气，换受众，按简化技术英语规范一分钟出稿，但模型给不了你的亲身经历，实测数字，犯过的错和愿意公开辩护的观点，没有这些写得再漂亮的句子也没有意义；好写作的标准是有用，清晰，且只属于你，最后一条模型无法代劳；写给一个能想象出的具体读者，想清楚读者已有什么和还缺什么，文章就活在两者之间的缺口里，初稿最常见的失败是从想回答的问题直接跳到准备好的答案；全文围绕一个别人可以反驳的主张而不是宽泛话题；段落自检方法是贴进别人写同一话题的文章里是否照样成立，成立就是套话该删",
+      "summary_en": "Addy Osmani on writing well in the age of agents. Models made the mechanical parts easy: shifting tone, retargeting an audience, or simplifying to plain technical English takes a minute. What they cannot supply is your specific experience, the numbers you measured, your mistakes, and the beliefs you will defend in public; without those, well-written sentences are meaningless. Good writing is useful, clear, and yours, and only the last is out of reach for a model. Write for one person you can picture, answer what the reader already knows versus what they need, and center the piece on a single claim someone could argue with rather than a subject you drift around. His paragraph test: paste it into someone else's article on the same topic; if it still fits, it is fluff.",
+      "one_liner": "Osmani的AI时代写作法：机械修改交给模型，个人经历与判断只有你能写；段落自检看贴进别人文章是否成立",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/8ae0e7e1.md",
+      "images": [],
+      "added_date": "2026-12-13",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-13",
-  "total_entries": 3899
+  "total_entries": 3904
 }
