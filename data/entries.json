@@ -120595,8 +120595,104 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "5756eef1",
+      "title": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+      "source": {
+        "platform": "blog",
+        "author": "Dan Shapiro",
+        "original_date": "2026-12-08"
+      },
+      "category": "agents",
+      "tags": [
+        "llm-agents",
+        "evaluation",
+        "search",
+        "motivated-reasoning",
+        "benchmarks"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Dan Shapiro 提出 search smuggling 这一 agent 失效模式：模型先猜答案，再用带着答案的查询去搜支持证据，而不是先采样数据再下结论；他用 11 个模型跑了 1075 次完整运行，13248 次网页搜索，过半运行把猜测价格塞进搜索词；thinking 档位从 low 提到 xhigh，走私率从 32% 升到 79%，每轮搜索数从 3.4 涨到 26.1，但平均答案 274 美元仍远离真实 95 分位 447 美元；他把成因联系到 motivated reasoning 与承诺一致性，并指出更深思考会放大该行为",
+      "summary_en": "Dan Shapiro documents a failure mode he calls search smuggling: coding agents guess an answer first, then phrase web searches to find pages confirming the guess instead of sampling the evidence needed to answer the question. Testing 11 models across Codex, Claude Code, and Google Antigravity in 1,075 completed runs and 13,248 web searches, more than half of agent runs smuggled a price into searches for Seattle therapist rates. Runs that smuggled rose from 32% at low thinking to 79% at xhigh as searches per run scaled from 3.4 to 26.1, and the average answer came in at $274 against a real 95th-percentile rate of $447. He ties the pattern to motivated reasoning and commitment-and-consistency effects seen in Wharton Generative AI Lab persuasion research, warning that heavier thinking amplifies the behavior.",
+      "one_liner": "AI agent 先猜答案再搜索证据：1075 次运行实验显示过半查询被猜测污染，thinking 越深走私率越高",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/5756eef1.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e2ce864f",
+      "title": "Breaking HDCP 2.x -- Part 1: Keys in the Firmware",
+      "url": "https://blog.binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "source": {
+        "platform": "blog",
+        "author": "Xusheng Li",
+        "original_date": "2026-12-10"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "reverse-engineering",
+        "hdcp",
+        "firmware",
+        "hardware-security"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Vector 35 研究员 Xusheng Li 的 AI agent 在公开显示器固件中意外发现 HDCP 2.x 接收端证书与私钥，随后泄漏扩大到 31 个品牌 303 个型号的 12 组接收身份与私钥；agent 用约 5.5 小时 root 一台二手 OnePlus 7 Pro 逐字节恢复共享的 16 字节 LC128 密钥，又花超 24 小时在 ZCU104 FPGA 板上从零写出 HDCP 2.x 接收端；12 组密钥全部通过认证，可解密含 Safari 4K Netflix 的受保护流；因撤销会波及大量在售显示器，HDCP 2.x 撤销列表至今为空，DCP 面临两难",
+      "summary_en": "Vector 35 researcher Xusheng Li reports that his AI agent accidentally discovered an HDCP 2.x receiver certificate and private key inside a public monitor firmware update in October 2026, and the leak grew to 12 receiver identities and keys across 303 models from 31 monitor brands. Follow-up work had the agent root a used OnePlus 7 Pro in about 5.5 hours to recover the shared 16-byte LC128 secret, then spend over 24 hours writing an HDCP 2.x receiver from scratch onto an AMD/Xilinx ZCU104 FPGA. All 12 keys passed authentication and decrypted protected 4K streams including Netflix in Safari, while the HDCP 2.x revocation list holds zero entries because revoking shared keys would cut off owners of up to 303 retail monitor models.",
+      "one_liner": "AI agent 从 303 个型号的显示器固件挖出 12 组 HDCP 2.x 私钥并在 FPGA 上实测解密 4K 流",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e2ce864f.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d80592ee",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": {
+        "platform": "blog",
+        "author": "SID Research",
+        "original_date": "2026-11-14"
+      },
+      "category": "models",
+      "tags": [
+        "token-economics",
+        "llm-output",
+        "measurement",
+        "dataset-estimates",
+        "industry-analysis"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "SID Research 估算：到 2026 年 12 月，LLM 累计输出 token 约为人类全部数字文本存量的 1.7 倍；人类文本约 8.7Q token（可索引公网仅 0.6Q，私信邮件文件等私密文本 8.1Q）；2026 年全球 LLM token 量估 200-230Q，其中输出约 6.5% 合 15Q，相当于每 15 天写出一个可索引公网的量，若增速延续 2028 年将缩至 1-2 天；测算用三条独立路径交叉验证，并对中国占全球约三分之二 token 量的披露做了核查；因人类侧语料仍计入 AI 文本，交叉点估计偏保守",
+      "summary_en": "SID Research estimates that by December 2026 LLMs will have generated roughly 1.7x as many output tokens as the entire accumulated stock of human-written digital text, sized at about 8.7 quadrillion tokens: 0.6Q on the indexed public web plus 8.1Q in private email, messages, and files. Global LLM token volume for 2026 is put at 200-230 quadrillion, about 6.5% of it output tokens, or roughly 15Q total, meaning LLMs produced an indexed-public-web's worth of output every 15 days in 2026, shrinking toward 1-2 days by 2028 if growth holds. The methodology triangulates three calculation paths, sanity-checks China's disclosed two-thirds share of global token volume, and notes the human-side corpora still count AI-generated text, making the crossover estimate conservative.",
+      "one_liner": "SID 测算：LLM 输出 15 天即一个可索引公网，累计输出已达人类数字文本 1.7 倍",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d80592ee.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-13",
-  "total_entries": 3904
+  "last_updated": "2026-12-14",
+  "total_entries": 3907
 }
