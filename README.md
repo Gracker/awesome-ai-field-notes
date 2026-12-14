@@ -4,6 +4,8 @@
 
 ## 最新精选 Top 10
 
+- [Orca 极简入门指南](https://x.com/bourneliu66/status/2132331694195920914) ⭐4 · 2026-12-14 — Orca 入门指南：先自己看懂权限怎么切，再把全文交给带 Computer Use 的 Codex 照做；命令是资料不是授权
+- [OpenAI said GPT-6.3 Astra comes with 3x the usage of earlier Astra models.](https://x.com/SemiAnalysis_/status/2132309660434571639) ⭐4 · 2026-12-14 — 实测证实 GPT-6.3 Astra 用量 3 倍：Pro 200 月度额度按牌价折算 10,474 美元，与 Gemini 4 Neon，Opus 5.5 三家拉平
 - [Harness, Loop and Graph: How to Build AI Agents That Actually Finish the Job](https://x.com/0xjmori/status/2131733742292963674) ⭐4 · 2026-12-13 — 智能体三层排障框架：harness管空间，loop管证明，graph管路线；先按症状定层面，别把一周烧在没坏的层上
 - [OpenFace: The permanent archive for open-source AI weights and datasets](https://openface.co/) ⭐4 · 2026-12-12 — OpenFace把开源权重做成BT v2永久归档：36.8TB已验证，404个归档354个濒危，HF缓存可零成本转做种
 - [The Extended Riemann Hypothesis: Verification Status (openai/math family 384)](https://math.mit.edu/~drew/erh) ⭐4 · 2026-12-12 — MIT 独立复核 OpenAI ERH 证明：199784 行 Lean 1081 模块沙箱核查 all pass，含 abc 证明 927 模块
@@ -12,32 +14,30 @@
 - [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) ⭐4 · 2026-12-11 — GPT-6.3 Astra智力指数64排第二：比Fable 5.2低1分，成本约1/4，幻觉率64%是新短板，persistent reasoning最长24小时
 - [OpenAI API Dec 11 shutdown: gpt-5 and o3 families retire onto a sol/terra/luna replacement map...](https://developers.openai.com/api/docs/deprecations) ⭐4 · 2026-12-11 — OpenAI API 12-11 关停 gpt-5/o3 全档：sol/terra/luna 三档替换表，pro 不是新模型名而是 gpt-6.2-sol 加 reasoning.mode: pro
 - [Amazon's Ergo Open Weights Model - The Batch #383](https://www.deeplearning.ai/the-batch/issue-383) ⭐4 · 2026-12-11 — Amazon 开源 Ergo：1.1T 总参 MoE 专攻 coding agent，AA 指数 38 居开源第二，时间约为 Kimi 五分之一
-- [Codex 0.177.3 ships GPT-6.3 Astra as the bundled default model](https://github.com/openai/codex/releases/tag/rust-v0.177.3) ⭐3 · 2026-12-11 — Codex 0.177.3：默认模型换 GPT-6.3 Astra，上 Bedrock 与 Vertex，Persistent reasoning 在两家云被藏
-- [Claude Code v2.1.346: sandbox git repo creation, plugin secret warnings, OTel error typing](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) ⭐3 · 2026-12-11 — Claude Code 2.1.346：沙箱可开 allowNewRepositories 建 git 仓，卸插件警告密钥残留，OTel 补 error.type
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 678 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 907 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 487 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
-| 基础设施 | 282 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
-| 产品与商业 | 359 | AI 产品、大厂战略、融资、监管、市场结构。 |
-| 研究与学习 | 173 | 论文、课程、提示工程、长文、方法论。 |
+| 模型与实验室 | 679 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 909 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| AI 编程 | 488 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| 基础设施 | 283 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
+| 产品与商业 | 360 | AI 产品、大厂战略、融资、监管、市场结构。 |
+| 研究与学习 | 176 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 244 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 3907
-- 公开展示卡片: 3130
-- 有全文内容: 2994
-- 最近 7 天信号: 174
+- 原始条目: 3916
+- 公开展示卡片: 3139
+- 有全文内容: 3006
+- 最近 7 天信号: 145
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `openai`, `agents`, `coding-agents`, `claude-code`, `multi-agent`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `codex`, `prompt-injection`
+`arxiv`, `benchmark`, `evaluation`, `openai`, `agents`, `coding-agents`, `claude-code`, `multi-agent`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `prompt-injection`, `codex`
 
 ## 自动化约定
 

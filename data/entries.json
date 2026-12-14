@@ -120691,8 +120691,299 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "73292e58",
+      "title": "最近深度实测完 Gemini 这 6 个进阶命令，真给我用爽了",
+      "url": "https://x.com/criscxuan/status/2127533166403723664",
+      "source": {
+        "platform": "x",
+        "author": "cxuan",
+        "original_date": "2026-12-01"
+      },
+      "category": "learning",
+      "tags": [
+        "gemini-cli",
+        "slash-commands",
+        "multi-agent",
+        "context-management",
+        "workflow"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "cxuan 逐个实测 Gemini CLI 的 6 个进阶命令：/learn 纠正后自动分流，长期约束写入全局 GEMINI.md，特定流程拆成按需加载的 SKILL.md 不占上下文；/grill-me 让模型反过来采访用户，实测连续追问 10 轮对齐预算人力周期后直接给可行性评估；/run-workflow 让 Agent 现场写 Python 编排脚本交给底层引擎跑，是确定性流水线；/swarm 则像工作群，通过 @mention 点名沟通验收，空闲成员休眠不烧 token；/btw 在主任务运行中插嘴追问，基于当前上下文切只读分支秒回且不污染主对话",
+      "summary_en": "cxuan hands-on tests six advanced Gemini CLI commands: /learn splits corrections into global GEMINI.md constraints versus on-demand SKILL.md files; /grill-me makes the model interview you (10 rounds of follow-ups aligned budget, staffing, and timeline before producing a sober feasibility review); /run-workflow has the agent write a Python orchestration script for the engine to run as a deterministic pipeline; /swarm coordinates a team via @mentions with idle members sleeping to save tokens; /btw branches a read-only side question off the live context without polluting the main thread; /generative_ui renders interactive HTML components with sliders in chat. Start with /grill-me and /btw; bring in orchestration and swarm for large projects.",
+      "one_liner": "Gemini CLI 六命令实测：/grill-me 反向采访对齐需求，/swarm 空闲休眠省 token，/btw 不打断主任务插嘴提问",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/73292e58.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a9232870",
+      "title": "很多人用 Antigravity，还停留在一问一答当聊天框",
+      "url": "https://x.com/loi_jinli/status/2129075497011380510",
+      "source": {
+        "platform": "x",
+        "author": "锦鲤同学",
+        "original_date": "2026-12-05"
+      },
+      "category": "learning",
+      "tags": [
+        "antigravity",
+        "slash-commands",
+        "agent-workflow",
+        "context-management",
+        "cheatsheet"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "锦鲤同学把 Antigravity 的高频斜杠命令整理成 4 组速查表：开工前用 /grill-me 让 AI 反向采访把模糊需求问透，/plan 先出分步方案，/boost 开深度思考加多视角校验；放手跑用 /goal 挂机模式不达目标不收工，/teamwork 拉多 Agent 小队并行拆解，/schedule 设定时任务，/browser 唤起内置浏览器操作网页；长记忆用 /learn 把纠正过的坑沉淀成规则或 Skill，/compact 压缩上下文省 token，/plugin 管理插件与 MCP",
+      "summary_en": "A four-group cheat sheet of Antigravity slash commands: before starting, /grill-me interviews you to pin down vague requirements, /plan drafts step-by-step plans, /boost enables deep thinking with multi-perspective checks; for hands-off runs, /goal keeps grinding until the target is met, /teamwork spins up a multi-agent squad, /schedule sets cron jobs, /browser drives the built-in browser; for long-term memory, /learn turns corrections into durable rules or Skills, /compact shrinks context, /plugin manages extensions; plus @ file/context references, ! shell escapes, and /context token inspection. The author's favorite combo: grill the requirements, plan, run unattended, then /learn the pitfalls.",
+      "one_liner": "Antigravity 命令速查：/grill-me 问透需求再动手，/goal 挂机不达目标不收工，/learn 把踩坑沉淀成规则",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/a9232870.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "511874ed",
+      "title": "如果说在Agent领域只看一家的技术博客，那我首推A社的，它家的技术博客整体来说质量很高，是我们学习Agent这块的首选",
+      "url": "https://x.com/Jerry_fsy/status/2130302511471075672",
+      "source": {
+        "platform": "x",
+        "author": "Jerry Fang",
+        "original_date": "2026-12-08"
+      },
+      "category": "learning",
+      "tags": [
+        "anthropic",
+        "agent-engineering",
+        "agent-infra",
+        "reading-list",
+        "context-engineering",
+        "agent-memory"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "做 AI Agent 与 Agent Infra 的 Jerry Fang 按 two 视角推荐 10 篇 Anthropic 技术博客并逐篇给出读完能学到什么；Agent 工程组：Building effective AI agents 区分 Workflow 与 Agent 反对过度设计；Effective context engineering 拆解 Context Rot 与注意力预算，给出按需检索，压缩，结构化笔记与子 Agent 隔离；Writing effective tools 从模型视角讲工具精简与高信噪比返回值",
+      "summary_en": "Jerry Fang curates ten Anthropic engineering blog posts with per-post takeaways, split for agent engineers and agent-infra engineers. Agent side: workflow-vs-agent first principles, context engineering (context rot, just-in-time retrieval, compaction, sub-agent isolation), tool design from the model's perspective, the production multi-agent research system retrospective, and the four-layer agent memory model where selective memory beats full recording. Infra side: decoupling brain from hands in managed agent runtimes, sandbox and three-layer defense-in-depth for containing Claude, harnesses for long-running agents with cross-session state handoff, token-saving code execution with MCP, and turning evals into regression infrastructure.",
+      "one_liner": "Anthropic Agent 博客十篇导读：工程组从上下文工程到记忆分层，Infra 组从沙箱纵深防御到 Eval 回归基建",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/511874ed.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6207a21c",
+      "title": "OpenAI said GPT-6.3 Astra comes with 3x the usage of earlier Astra models.",
+      "url": "https://x.com/SemiAnalysis_/status/2132309660434571639",
+      "source": {
+        "platform": "x",
+        "author": "SemiAnalysis",
+        "original_date": "2026-12-14"
+      },
+      "category": "industry",
+      "tags": [
+        "openai",
+        "gpt-6.3-astra",
+        "usage-limits",
+        "pricing",
+        "benchmark"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "SemiAnalysis 实测验证 OpenAI 的宣传：GPT-6.3 Astra 号称付费计划用量是早期 Astra 的 3 倍，实测确实 3 倍；按 API 牌价折算，ChatGPT Pro 200 每月 200 美元的用量上限现在价值 10,474 美元的 GPT-6.3 Astra API 调用，是订阅价的 52 倍；GPT-6.2 Astra 时代只有 3,538 美元（17.7 倍）",
+      "summary_en": "SemiAnalysis verifies OpenAI's claim by measurement: GPT-6.3 Astra really does ship 3x the usage of earlier Astra models. At API list prices, ChatGPT Pro 200's monthly usage limit is now worth $10,474 of GPT-6.3 Astra calls 52x the $200 price versus $3,538 (17.7x) on GPT-6.2 Astra. That puts OpenAI level with Google AI Ultra on Gemini 4 Neon ($10,436, 52.2x) and close to Claude Ultra on Opus 5.5 ($11,726, 58.6x); same-tier Fable 5.2 is worth only $2,460 and GPT-6.2 Sol $4,484. The launch also brings a persistent mode in which OpenAI says the model can work for days on the hardest tasks.",
+      "one_liner": "实测证实 GPT-6.3 Astra 用量 3 倍：Pro 200 月度额度按牌价折算 10,474 美元，与 Gemini 4 Neon，Opus 5.5 三家拉平",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/6207a21c.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1afe6a34",
+      "title": "Orca 极简入门指南",
+      "url": "https://x.com/bourneliu66/status/2132331694195920914",
+      "source": {
+        "platform": "x",
+        "author": "刘小排",
+        "original_date": "2026-12-14"
+      },
+      "category": "agents",
+      "tags": [
+        "orca",
+        "agent-harness",
+        "permission-management",
+        "computer-use",
+        "multi-agent"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "刘小排发布 Orca 极简入门指南（附 X 长文版），建议的读法是先自己看懂权限是怎么切的，再把全文贴给开启 Computer Use 权限的 Codex 让它照做；指南分五节加附录，讲 Orca 这套 Agent Harness 的安装与初始化，权限切分模型，外链与社媒两套自动化流程的搭建，以及常见问题排查；封面 1 张，正文图 11 张，权限面板截图直接展示了 incoming 权限行与 baseUrl 字段等细节；作者强调文中命令仅作资料不是执行授权，个别代码框因原图固有截断不推补内容",
+      "summary_en": "Liu Xiaopai publishes a minimal Orca getting-started guide: read it yourself first to understand how permissions are partitioned, then paste the whole thing into Codex with Computer Use enabled and let it follow along. Five sections plus an appendix cover installation, the permission-slicing model, building outbound-link and social-media automation flows, and troubleshooting, with 12 screenshots including permission-panel details like incoming rows and baseUrl fields. Commands are documentation, not execution authorization, and inherently truncated code frames are not reconstructed. A same-day second-hand account of a weekend trial (flows run but need repeated tuning) suggests Orca is already in real multi-agent daily automation use.",
+      "one_liner": "Orca 入门指南：先自己看懂权限怎么切，再把全文交给带 Computer Use 的 Codex 照做；命令是资料不是授权",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1afe6a34.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "83610a2a",
+      "title": "自从 Gemini 4 出来之后，大家其实会发现 Gemini 的模型又回到了第一梯队",
+      "url": "https://x.com/Charles77xixi/status/2125915973718835661",
+      "source": {
+        "platform": "x",
+        "author": "Charles在路上",
+        "original_date": "2026-11-26"
+      },
+      "category": "models",
+      "tags": [
+        "gemini-4",
+        "claude-opus",
+        "model-selection",
+        "workflow",
+        "code-review"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "Charles 在路上分享多模型分工的日常开发工作流：Claude Opus 仍是量大管饱的主力，Gemini Pro 套餐不耐用，Orchestrator 模式做三四个大任务 5 小时额度就耗尽；他用大白话配合 goal，loop 命令做所谓许愿式编程，不加重工作流配置；GPT 保守防御的模型倾向正好适合做 Code Review，通过 Codex Connector 给每个 PR 自动 review，保证上线代码语法层面基本无问题；Gemini 高强度使用后也到了许愿式编程阶段，且由于后训练 RL 策略对语义压缩较轻，输出信息密度适中更说人话，内部报告与文案都交给它",
+      "summary_en": "Charles shares his multi-model division of labor: Claude Opus remains the high-volume daily driver (a Gemini Pro plan burns out in 5 hours on 3-4 large orchestrator tasks), used wish-style with goal and loop commands and no heavy workflow config. GPT's conservative, defensive style fits code review a Codex Connector reviews every PR automatically, so failures are usually comprehension errors, not syntax. Gemini 4 has also reached wish-style capability, and its RL post-training compresses semantics less, so its output is denser in readability: internal reports and copy go to Gemini. He reads Opus 5.5 and Gemini 4 as the turning point where wish-style completion became a universal capability, making model choice about traits and cost rather than raw ranking.",
+      "one_liner": "多模型分工实战：Opus 量大管饱做主力，GPT 保守倾向做 PR review，Gemini 说人话管报告文案",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/83610a2a.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "bf85cec9",
+      "title": "KVCC: Compiling KV Cache Optimizations into Production Inference Engines",
+      "url": "https://arxiv.org/abs/2612.16243",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuyang Huang, Yuhan Liu, Rui Zhang, Junchen Jiang",
+        "original_date": "2026-12-10"
+      },
+      "category": "infra",
+      "tags": [
+        "kv-cache",
+        "inference-engines",
+        "compiler",
+        "vllm",
+        "sglang",
+        "plugin"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "KV cache 优化在论文原型里吞吐收益明显，却很少进 vLLM，SGLang 这类生产引擎：研究者要啃引擎内部实现，每种优化塞进引擎的私有逻辑又带来长期维护负担；Yuyang Huang，Junchen Jiang 等人的 KVCC 基于一个关键洞察：尽管形态多样，KV cache 优化可以由一小组基本操作组合而成，每个引擎对基本操作各实现一次，做成插件，不改引擎源码；KVCC 是第一套完整系统（DSL，编译器，运行时），把 PyTorch 风格的优化代码编译成跑在未改动引擎里的程序，让引擎专注单模型单硬件的极致性能，优化算法侧保持探索节奏",
+      "summary_en": "KV cache optimizations show large throughput gains in research prototypes but rarely land in production engines like vLLM or SGLang: rewriting against engine internals is painful, and each optimization's private logic burdens the engine with maintenance and slowdown. KVCC (Huang, Liu, Zhang, Jiang; UIUC/Chicago line incl. Junchen Jiang) rests on one insight: despite their diversity, KV cache optimizations compose from a small set of fundamental operations, each implementable once per engine as a plugin with no source changes. KVCC is the first complete system (DSL, compiler, runtime) compiling PyTorch-like optimization code into programs running inside unmodified engines, decoupling engine performance work from optimization exploration.",
+      "one_liner": "KVCC 把 KV cache 优化编译成引擎插件：14 种方法吞吐持平手写集成，代码量少 22-631 倍，引擎源码零改动",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/bf85cec9.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e326e88e",
+      "title": "Six Pitfalls in Measuring the Cost of Coding Agents: Evidence from a Cross-provider Study of Code Mode",
+      "url": "https://arxiv.org/abs/2612.15434",
+      "source": {
+        "platform": "arxiv",
+        "author": "Max Reischl, Alexander Feurer",
+        "original_date": "2026-12-09"
+      },
+      "category": "coding",
+      "tags": [
+        "cost-measurement",
+        "coding-agents",
+        "code-mode",
+        "benchmark-methodology",
+        "cache-accounting"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "Agent 基准开始在准确率旁边报美元成本，但多数估计只靠 token 数乘一家价目表，一套任务跑一遍一个顺序；Reischl 与 Feurer 在预注册协议下对比 code mode（程序化工具调用）与原生 tool calling：6 个模型，5 家 provider 加 4 个开源 harness，两套任务共 8,520 个计划单元，网关逐条记录每家的 usage 与 cache 计费；第二套任务上 DeepSeek 每 task 便宜 21.8%，gpt-6-luna 便宜 16.6%，区间不含零，过 Holm 校正，换序重跑可复现；第一套上均未出现",
+      "summary_en": "Agent benchmarks now report dollars beside accuracy, but cost is usually token counts times one provider's price list on one suite in one order. Under a pre-registered protocol, Reischl and Feurer compare code mode (programmatic tool calling) against native tool calling across six models from five providers plus four open-source harnesses, on two suites (8,520 planned cells), with a gateway metering each provider's usage and cache accounting. On suite 2, code mode is cheaper per task for DeepSeek (-21.8%) and gpt-6-luna (-16.6%); intervals exclude zero, Holm-corrected, reproduced under counterbalanced re-run; neither saving appears on suite 1.",
+      "one_liner": "跨厂商实测 coding agent 成本的六个坑：不算 cache 计费 3/6 模型结论反号，换套件复现 4 家全失败",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e326e88e.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "bd4b2e54",
+      "title": "The Agent Runs in Ring 3: An Operating System Kernel for LLM Agents (AaOS)",
+      "url": "https://arxiv.org/abs/2612.14107",
+      "source": {
+        "platform": "arxiv",
+        "author": "Aichun Huang, Xiang Li, Kaiwen Shen, Haixin Duan, Zheli Liu",
+        "original_date": "2026-12-09"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "reference-monitor",
+        "sandboxing",
+        "capabilities",
+        "prompt-injection",
+        "os-kernel"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "LLM agent 以用户权限写文件，跑 shell，发请求，却会执行攻击者埋在网页，工具描述和文件里的指令；现有防御住在 agent 内部，管文本或单个工具，agent 能影响它，shell 能绕过它，效果出了机器也无法追回；AaOS 借用操作系统对不可信程序的解法：第一个把 LLM agent 当不可信程序跑在 ring 3 的内核，root daemon 按确定性规则裁决每个副作用，绝不依据模型写的文本；四个设计：进程级中介把类型化工具，shell 与子进程关进内核控制的边界；事务按世界能否撤销分类，不可逆副作用先进 outbox 等 commit；能力委托只缩不放",
+      "summary_en": "LLM agents write files, run shells, and send requests with user authority while following instructions attackers plant in pages, tool descriptions, and files; existing defenses live inside the agent, so the agent can influence them, a shell bypasses them, and nothing recalls an effect once it leaves the machine. AaOS ports the OS answer for untrusted programs: the first kernel that runs an LLM agent in ring 3 beneath a root daemon deciding every effect by deterministic rules, never by model-written text. Four mechanisms: process-level mediation confining typed tools, shells, and child processes to one kernel boundary; transactions classifying effects by undoability with irreversible ones held in an outbox until commit; capabilities that only shrink under delegation; a taint gate and hash-chained log written before every effect.",
+      "one_liner": "AaOS 把 LLM agent 当不可信程序关进 ring 3：确定性规则裁决每个副作用，10 种攻击 5 个模型全部拦截",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/bd4b2e54.md",
+      "images": [],
+      "added_date": "2026-12-14",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-14",
-  "total_entries": 3907
+  "total_entries": 3916
 }
