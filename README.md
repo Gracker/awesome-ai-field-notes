@@ -10,10 +10,10 @@
 - [OpenFace: The permanent archive for open-source AI weights and datasets](https://openface.co/) ⭐4 · 2026-12-12 — OpenFace把开源权重做成BT v2永久归档：36.8TB已验证，404个归档354个濒危，HF缓存可零成本转做种
 - [The Extended Riemann Hypothesis: Verification Status (openai/math family 384)](https://math.mit.edu/~drew/erh) ⭐4 · 2026-12-12 — MIT 独立复核 OpenAI ERH 证明：199784 行 Lean 1081 模块沙箱核查 all pass，含 abc 证明 927 模块
 - [OpenAI openai/math Repository: Manuscripts and Proof Artifacts from an Unnamed Internal Model](https://github.com/openai/math) ⭐5 · 2026-12-11 — OpenAI 公开 math 仓库：内部模型产出 748 篇数学手稿 379 个 family，含 Lean 形式化与 abc 猜想预印本
-- [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume) ⭐4 · 2026-12-11 — 软件工厂该追求低产量：好产品靠少而精的 diff，理想是每天一个真正好的 PR，瞄准产量是灾难性错误
-- [OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) ⭐4 · 2026-12-11 — GPT-6.3 Astra智力指数64排第二：比Fable 5.2低1分，成本约1/4，幻觉率64%是新短板，persistent reasoning最长24小时
-- [OpenAI API Dec 11 shutdown: gpt-5 and o3 families retire onto a sol/terra/luna replacement map...](https://developers.openai.com/api/docs/deprecations) ⭐4 · 2026-12-11 — OpenAI API 12-11 关停 gpt-5/o3 全档：sol/terra/luna 三档替换表，pro 不是新模型名而是 gpt-6.2-sol 加 reasoning.mode: pro
-- [Amazon's Ergo Open Weights Model - The Batch #383](https://www.deeplearning.ai/the-batch/issue-383) ⭐4 · 2026-12-11 — Amazon 开源 Ergo：1.1T 总参 MoE 专攻 coding agent，AA 指数 38 居开源第二，时间约为 Kimi 五分之一
+- [PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics](https://arxiv.org/abs/2612.19022) ⭐4 · 2026-12-11 — 循环智能体harness＋分子动力学，闭环加速聚合物热导率材料发现
+- [PLAMI: Efficient Robot Agents for Long-Horizon Manipulation](https://arxiv.org/abs/2612.19034) ⭐4 · 2026-12-11 — PLAMI：规划／监控／干预冻结VLA策略，兼得执行效率与长程推理恢复
+- [HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering](https://arxiv.org/abs/2612.19018) ⭐4 · 2026-12-11 — HarnessKG：可演化超图记忆，把LLM上下文工程做成可审计的harness机制
+- [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031) ⭐4 · 2026-12-11 — 惩罚停止后智能体是否仍守规范？四种制裁机制均未能实现真正的规范内化
 
 ## 频道导航
 
@@ -31,8 +31,8 @@
 
 - 原始条目: 3921
 - 公开展示卡片: 3144
-- 有全文内容: 3006
-- 最近 7 天信号: 150
+- 有全文内容: 3011
+- 最近 7 天信号: 144
 - 输出目录: `dist/`
 
 ## 热门标签

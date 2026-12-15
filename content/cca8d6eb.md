@@ -2,8 +2,8 @@
 
 - **原文链接**: https://arxiv.org/abs/2612.02332
 - **PDF**: https://arxiv.org/pdf/2612.02332
-- **作者**: (see source)
-- **日期**: None
+- **作者**: Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang et al.
+- **日期**: 2026-12-01
 - **分类**: agents
 - **来源类型**: paper
 - **标签**: game-agent, generalist-agent, real-time-inference, episodic-memory, open-weights

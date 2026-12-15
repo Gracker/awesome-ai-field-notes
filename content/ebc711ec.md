@@ -2,8 +2,8 @@
 
 - **原文链接**: https://arxiv.org/abs/2612.02428
 - **PDF**: https://arxiv.org/pdf/2612.02428
-- **作者**: (see source)
-- **日期**: None
+- **作者**: Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin et al.
+- **日期**: 2026-12-01
 - **分类**: models
 - **来源类型**: paper
 - **标签**: video-generation, generative-rendering, graphics, specification-ladder, survey

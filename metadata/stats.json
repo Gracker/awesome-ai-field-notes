@@ -4,9 +4,9 @@
   "active_entries_raw": 3222,
   "archived_entries": 660,
   "score_pending_entries": 39,
-  "this_week_added": 150,
-  "entries_with_content": 3006,
-  "content_files_total": 3983,
+  "this_week_added": 144,
+  "entries_with_content": 3011,
+  "content_files_total": 3988,
   "channel_distribution": {
     "agents": 909,
     "models": 679,
@@ -36,7 +36,7 @@
     "dataset": 1,
     "video": 1
   },
-  "last_updated": "2026-12-15 08:31",
+  "last_updated": "2026-12-16 03:18",
   "generator": "openclaw/scripts/generate-modern-site.py",
   "output_dir": "dist"
 }

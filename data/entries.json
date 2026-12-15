@@ -27206,16 +27206,16 @@
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "--- id: f7612873 title: \"GPT-2 规模模型训练干预实验：学习率是最大变量，Dropout 反而有害\" source: Giles Thomas Blog url: published_date: 2026-04-21 category: models/models tags: [gpt-2, training, learning-rate, dropout, weight-decay, lora] qua...",
+      "summary_zh": "Giles Thomas 在自己训练 GPT-2 规模模型（163M 参数，44 小时本地训练）的过程中，对多种训练干预手段进行了系统性测试，旨在找到让模型性能最大化的有效方法。",
       "summary_en": null,
-      "one_liner": "--- id: f7612873 title: \"GPT-2 规模模型训练干预实验：学习率是最大变量，Dropout 反而有害\" source: Giles Thomas Blog url: published_date: 2026-04-21 category: models/",
+      "one_liner": "Giles Thomas 在自己训练 GPT-2 规模模型（163M 参数，44 小时本地训练）的过程中，对多种训练干预手段进行了系统性测试，旨在找到让模型性能最大化的有效方法",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/f7612873.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-31",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "24339048"
@@ -27796,16 +27796,16 @@
       "tags": [],
       "source_type": "github",
       "language": "zh",
-      "summary_zh": "--- id: klbtvlqs title: Claude Code推荐的终端 - Ghostty description: Ghostty 是一个由 Mitchell Hashimoto 用 Zig 语言从零编写的终端工具，2025年正式开源，2026年已成为开发者圈最火的终端工具，Anthropic 官方推荐其为 Claude Code 的首选终端 tags: [Claude Code, 终端, Ghostty, Zig, 开发工具, Anthropic] source: {platform: cubox, author: null, original_date: \"2026-03-29...",
+      "summary_zh": "Ghostty 是一个由 Mitchell Hashimoto 用 Zig 语言从零编写的终端工具，2025年正式开源，2026年已成为开发者圈最火的终端工具，Anthropic 官方推荐其为 Claude Code 的首选终端",
       "summary_en": null,
-      "one_liner": "--- id: klbtvlqs title: Claude Code推荐的终端 - Ghostty description: Ghostty 是一个由 Mitchell Hashimoto 用 Zig 语言从零编写的终端工具，2025年正式开源，2026年已成为开发者圈最火的终",
+      "one_liner": "Ghostty 是一个由 Mitchell Hashimoto 用 Zig 语言从零编写的终端工具，2025年正式开源，2026年已成为开发者圈最火的终端工具，Anthropic 官方推荐其为 Claude Code 的首选终端",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/klbtvlqs.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-31",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "5a50bb51"
@@ -27992,16 +27992,16 @@
       "tags": [],
       "source_type": "x_post",
       "language": "zh",
-      "summary_zh": "--- title: \"Claude Code .claude/ 文件夹完全指南\" url: \" source: {'platform': 'x', 'author': 'Akshay Pachaar', 'original_date': '2026-03-23'} category: \"coding\" tags: ['Claude Code', 'CLAUDE.md', '配置指南', 'Skills', 'Commands', 'Agents'] language: \"en\" q...",
+      "summary_zh": "Claude Code .claude/ 文件夹的完整解剖指南：项目级 vs 全局级两个目录、CLAUDE.md（200 行以内，只写项目特有内容）、rules/（路径范围规则模块化）、commands/（自定义斜杠命令，支持嵌入 shell 命令和参数）、skills/（自动触发工作流，与 commands 区别是自动识别触发）、agents/（独立上下文窗口的子 agent，可限制工具和指定模型）、settings.json（allow/deny 权限控制）。推荐：95% 的项目只需要 CLAUDE.md + settings.json + 1-2 个 commands。",
       "summary_en": null,
-      "one_liner": "--- title: \"Claude Code .",
+      "one_liner": "Claude Code .claude/ 文件夹的完整解剖指南：项目级 vs 全局级两个目录、CLAUDE.md（200 行以内，只写项目特有内容）、rules/（路径范围规则模块化）、commands/（自定义斜杠命令，支持嵌入 shell 命令和参数）",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/9cbi80c7.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-31",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "7ca13420"
@@ -28384,16 +28384,16 @@
       "tags": [],
       "source_type": "x_post",
       "language": "zh",
-      "summary_zh": "--- title: \"你不知道的 Claude Code：架构治理与工程实践\" url: \" source: {'platform': 'x', 'author': 'Tw93', 'original_date': '2026-03-21'} category: \"coding\" tags: ['Claude-Code', '架构治理', '上下文管理', 'Skills', 'Hooks', 'Subagents', '工程实践'] language: \"zh\" quality_score: ...",
+      "summary_zh": "Tw93基于半年深度使用Claude Code的踩坑总结。提出六层架构模型，核心洞察：Claude Code不是'回答'而是反复循环的代理过程（收集上下文→采取行动→验证结果）。上下文治理是关键——200K上下文中固定开销约15-20K（MCP工具定义是最大隐形杀手，5个Server占25K tokens即12.5%）。提出上下文分层加载策略：CLAUDE.md常驻→rules按路径加载→Skills按需加载→Subagents隔离加载→Hooks不进上下文。",
       "summary_en": null,
-      "one_liner": "--- title: \"你不知道的 Claude Code：架构治理与工程实践\" url: \" source: {'platform': 'x', 'author': 'Tw93', 'original_date': '2026-03-21'} category: \"coding",
+      "one_liner": "Tw93基于半年深度使用Claude Code的踩坑总结",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/efaw158d.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-31",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "3f437cab",
@@ -30027,16 +30027,16 @@
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "--- title: \"What 81,000 People Want from AI（Anthropic 81K 用户访谈研究）\" url: \" source: \"Anthropic\" source_url: \" source_title: \"What 81,000 People Want from AI\" tags: ['ai', 'anthropic', 'research', 'user-study'] language: ...",
+      "summary_zh": "Anthropic 对 159 个国家 80,508 名用户进行访谈调研，揭示人们对 AI 的真实期望与恐惧，最大研究显示人们最想要的是职业卓越、时间自由和个人成长",
       "summary_en": null,
-      "one_liner": "--- title: \"What 81,000 People Want from AI（Anthropic 81K 用户访谈研究）\" url: \" source: \"Anthropic\" source_url: \" source_title: \"What 81,000 Peopl",
+      "one_liner": "Anthropic 81K 用户访谈揭示：人们对 AI 的真实期望与恐惧",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/efe9888a.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -31151,16 +31151,16 @@
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "--- id: abea8210 title: Gemini 3.1 Flash TTS：表现力最强控制粒度最细的语音合成模型 title_en: Gemini 3.1 Flash TTS: Our Most Expressive and Controllable Text-to-Speech Model Yet source: Google AI url: date: 2026-04-15 tags: [...",
+      "summary_zh": "Google 于 2026 年 4 月发布 Gemini 3.1 Flash TTS，这是迄今为止表现力最强、控制粒度最细的语音合成模型。",
       "summary_en": null,
-      "one_liner": "--- id: abea8210 title: Gemini 3.",
+      "one_liner": "Google 于 2026 年 4 月发布 Gemini 3.1 Flash TTS，这是迄今为止表现力最强、控制粒度最细的语音合成模型",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/abea8210.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-31",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "b37b2087"
@@ -32567,17 +32567,17 @@
       "category": "models",
       "tags": [],
       "source_type": "x_post",
-      "language": "zh",
-      "summary_zh": "--- title: \"OpenAI 模型登陆 AWS\" url: \" summary_zh: \"OpenAI 前沿模型和 Codex 现已通过 Amazon Bedrock 全面可用，企业可以通过已有的安全合规和治理工作流构建 OpenAI 应用为 AWS 用户提供了一个熟悉的合规的方式来接入 OpenAI 的强大能力，降低了企业级 AI 应用的门槛\" summary_en: \"OpenAI frontier models and Codex are now generally avail...",
-      "summary_en": null,
-      "one_liner": "--- title: \"OpenAI 模型登陆 AWS\" url: \" summary_zh: \"OpenAI 前沿模型和 Codex 现已通过 Amazon Bedrock 全面可用，企业可以通过已有的安全合规和治理工作流构建 OpenAI 应用为 AWS 用户提供了一个熟悉的",
+      "language": "both",
+      "summary_zh": "OpenAI 前沿模型和 Codex 现已通过 Amazon Bedrock 全面可用，企业可以通过已有的安全、合规和治理工作流构建 OpenAI 应用。为 AWS 用户提供了一个熟悉的、合规的方式来接入 OpenAI 的强大能力，降低了企业级 AI 应用的门槛。",
+      "summary_en": "OpenAI frontier models and Codex are now generally available on AWS through Amazon Bedrock, giving enterprises a familiar way to build on OpenAI through existing security, compliance, and governance workflows.",
+      "one_liner": "OpenAI 前沿模型和 Codex 现已通过 Amazon Bedrock 全面可用，企业可以通过已有的安全、合规和治理工作流构建 OpenAI 应用",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/32228d71.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -34132,16 +34132,16 @@
       "tags": [],
       "source_type": "paper",
       "language": "zh",
-      "summary_zh": "--- title: \"LLM Powered Autonomous Agents（基于大语言模型的自主智能体）\" url: \" source: \"arXiv (Wang et al.)\" source_url: \" source_title: \"A Survey on Large Language Model based Autonomous Agents\" tags: ['ai', 'llm', 'agent', 'survey', 'research'] l...",
+      "summary_zh": "全面综述基于大语言模型的自主智能体研究，提出统一框架涵盖大多数现有工作，覆盖社会科学、自然科学和工程领域的应用，以及评估策略和未来挑战",
       "summary_en": null,
-      "one_liner": "--- title: \"LLM Powered Autonomous Agents（基于大语言模型的自主智能体）\" url: \" source: \"arXiv (Wang et al.",
+      "one_liner": "LLM 自主智能体综述：从构建框架到社会科学、自然科学、工程应用全景解析",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/2b7120ec.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -34411,16 +34411,16 @@
       "tags": [],
       "source_type": "x_post",
       "language": "zh",
-      "summary_zh": "--- title: \"LLM Knowledge Bases\" url: \" source: {'platform': 'x', 'author': 'Andrej Karpathy', 'original_date': '2026-04-05'} category: \"infra\" tags: ['LLM', '知识库', 'Obsidian', 'Markdown', 'RAG', '个人知识管理'] language: \"en\" quality_score: 4 date: \"unkno...",
+      "summary_zh": "Karpathy 分享他用 LLM 构建个人知识库的工作流：raw/ 目录存放原始文档，LLM 增量\"编译\"成 .md wiki（含摘要、反向链接、概念分类文章）；用 Obsidian 作为 IDE 前端查看原始数据、编译产物和可视化；wiki 达到约 100 篇文章/40 万字后，可以直接向 LLM agent 提问复杂问题。关键发现：不需要 fancy RAG，LLM 自己会维护索引文件和文档摘要。输出形式包括 Markdown 文件、幻灯片（Marp 格式）、matplotlib 图像。还会用 LLM 做 wiki 健康检查（不一致数据、缺失数据、新文章候选）。",
       "summary_en": null,
-      "one_liner": "--- title: \"LLM Knowledge Bases\" url: \" source: {'platform': 'x', 'author': 'Andrej Karpathy', 'original_date': '2026-04-05'} category: \"inf",
+      "one_liner": "Karpathy 分享他用 LLM 构建个人知识库的工作流：raw/ 目录存放原始文档，LLM 增量\"编译\"成 .md wiki（含摘要、反向链接、概念分类文章）；用 Obsidian 作为 IDE 前端查看原始数据、编译产物和可视化",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/nha3a46y.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "a4b97d28"
@@ -36146,16 +36146,16 @@
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "--- title: \"Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？\" url: \" source: \"宝玉\" source_url: \" source_title: \"Forward Deployed Engineer: The Most Wanted Job in AI Era\" tags: ['ai', 'fde'...",
+      "summary_zh": "详解 AI 时代新岗位 Forward Deployed Engineer（FDE）的职责与传统咨询和架构师的区别，以及 Google、OpenAI、Anthropic 三大公司各自的 FDE 战略",
       "summary_en": null,
-      "one_liner": "--- title: \"Forward Deployed Engineer：AI 时代的新宠岗位，到底干什么？",
+      "one_liner": "FDE 岗位全景解析：Google/OpenAI/Anthropic 三种不同的 10 万亿 AI 部署战略",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/aefa6b15.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-31",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "f62abc25"
@@ -36315,16 +36315,16 @@
       "tags": [],
       "source_type": "x_post",
       "language": "zh",
-      "summary_zh": "--- id: 2e8c5f3a title: Greg Brockman (gdb)：Codex 能快速构建游戏和应用，\"想法到产品只需几分钟\" source: x url: author: @gdb (Greg Brockman, OpenAI President) date: 2026-04-17 category: coding-ai/codex tags: [codex, openai, games, apps, vibe-coding, Greg-Brockman] language: en ...",
+      "summary_zh": "Greg Brockman（OpenAI President）发布的 Codex 构建游戏/应用演示引发社区热议。主流观点认为 Codex 代表了创作方式的根本转变——不再受限于语法，直接用自然语言描述需求并快速迭代，想法能在几分钟内变成可用产品。有开发者认为这会让英语成为 2026 年最受欢迎的\"编程语言\"。但也有质疑声音认为生成的代码质量堪忧，仅适合娱乐用途。",
       "summary_en": null,
-      "one_liner": "--- id: 2e8c5f3a title: Greg Brockman (gdb)：Codex 能快速构建游戏和应用，\"想法到产品只需几分钟\" source: x url: author: @gdb (Greg Brockman, OpenAI President) date",
+      "one_liner": "Greg Brockman（OpenAI President）发布的 Codex 构建游戏/应用演示引发社区热议",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/2e8c5f3a.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -38260,16 +38260,16 @@
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "--- id: 4f22ba83 title: \"ChatGPT 个人财务工具可绑定银行账户查看全部交易\" source: \"@OpenAI\" url: published_date: 2026-05-16 category: products/products tags: [openai, chatgpt, personal-finance, plaid, gpt-5] qualit...",
+      "summary_zh": "OpenAI 于 2026 年 5 月正式面向美国 ChatGPT Pro 用户推出预览版个人财务工具。用户可将银行账户接入 ChatGPT，获得支出分析、投资组合查看和未来财务规划建议。这是继 2026 年 4 月 OpenAI 收购个人财务创业公司 Hiro 团队后的首个重大产品发布。",
       "summary_en": null,
-      "one_liner": "--- id: 4f22ba83 title: \"ChatGPT 个人财务工具可绑定银行账户查看全部交易\" source: \"@OpenAI\" url: published_date: 2026-05-16 category: products/products tags: [o",
+      "one_liner": "OpenAI 于 2026 年 5 月正式面向美国 ChatGPT Pro 用户推出预览版个人财务工具",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/4f22ba83.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -38314,16 +38314,16 @@
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "--- title: \"AI 让我们重新开始享受自己的职业\" source: \" author: \"[[grapeot]]\" published: 2026-04-17 created: 2026-04-18 descrip...",
+      "summary_zh": "两个朋友的故事引出一个观察：任何职业都是机械劳动和判断的 spectrum，工业化分工把比例推向了机械端。AI 的作用是把它调回来。对已入行的人和应届生，这是同一件事：回到当初选这份工作的理由。",
       "summary_en": null,
-      "one_liner": "--- title: \"AI 让我们重新开始享受自己的职业\" source: \" author: \"[[grapeot]]\" published: 2026-04-17 created: 2026-04-18 descrip.",
+      "one_liner": "两个朋友的故事引出一个观察：任何职业都是机械劳动和判断的 spectrum，工业化分工把比例推向了机械端",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/7I0ONJqt.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -38949,16 +38949,16 @@
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "--- id: ad4e5293 title: 丢掉沉重的记忆：CodexClaude Code 与 OpenCode 的上下文压缩术 title_en: Ditching Heavy Memory: Context Compression in Codex, Claude Code, and OpenCode source: Justin3go url: date: 2026-04-09 tags: [AI编...",
+      "summary_zh": "在使用 AI Agent 深度参与编程任务时，你一定遇到过这种窘境：起初 AI 反应敏捷，指哪打哪；但随着对话轮次增加，它似乎开始变得越来越笨。上下文快用完的时候，AI 会着急完成导致效果不佳，社区中称作 Context Anxiety（上下文焦虑）。",
       "summary_en": null,
-      "one_liner": "--- id: ad4e5293 title: 丢掉沉重的记忆：CodexClaude Code 与 OpenCode 的上下文压缩术 title_en: Ditching Heavy Memory: Context Compression in Codex, Claude Co",
+      "one_liner": "在使用 AI Agent 深度参与编程任务时，你一定遇到过这种窘境：起初 AI 反应敏捷，指哪打哪；但随着对话轮次增加，它似乎开始变得越来越笨",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/ad4e5293.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-26",
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "784b2c06"
@@ -112299,8 +112299,8 @@
       "url": "https://arxiv.org/abs/2612.02442",
       "source": {
         "platform": "arxiv",
-        "author": null,
-        "original_date": null
+        "author": "Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu et al.",
+        "original_date": "2026-12-01"
       },
       "category": "agents",
       "tags": [
@@ -112321,7 +112321,7 @@
       "local_path": "content/a4e36b23.md",
       "images": [],
       "added_date": "2026-12-02",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "4387ab13",
@@ -112335,8 +112335,8 @@
       "url": "https://arxiv.org/abs/2612.02428",
       "source": {
         "platform": "arxiv",
-        "author": null,
-        "original_date": null
+        "author": "Xinye Li, Liuzhou Zhang, Te Sun, Shipeng Luo, Lingshuai Lin, Yijie Jin et al.",
+        "original_date": "2026-12-01"
       },
       "category": "models",
       "tags": [
@@ -112357,7 +112357,7 @@
       "local_path": "content/ebc711ec.md",
       "images": [],
       "added_date": "2026-12-02",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -112367,8 +112367,8 @@
       "url": "https://arxiv.org/abs/2611.41901",
       "source": {
         "platform": "arxiv",
-        "author": null,
-        "original_date": null
+        "author": "Zisu Huang, Zicong Zhang, Jingwen Xu, Rui Wang, Yifan Yang, Muzhao Tian et al.",
+        "original_date": "2026-11-30"
       },
       "category": "agents",
       "tags": [
@@ -112388,7 +112388,7 @@
       "local_path": "content/4387ab13.md",
       "images": [],
       "added_date": "2026-12-02",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "a4e36b23",
@@ -112401,8 +112401,8 @@
       "url": "https://arxiv.org/abs/2612.02431",
       "source": {
         "platform": "arxiv",
-        "author": null,
-        "original_date": null
+        "author": "Muzhao Tian, Anzhe Cheng, Zezi Zeng, Yifan Yang, Yan Li, Xin Gao et al.",
+        "original_date": "2026-12-01"
       },
       "category": "agents",
       "tags": [
@@ -112422,7 +112422,7 @@
       "local_path": "content/03df1e7f.md",
       "images": [],
       "added_date": "2026-12-02",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": [
         "a4e36b23",
@@ -112435,8 +112435,8 @@
       "url": "https://arxiv.org/abs/2612.02332",
       "source": {
         "platform": "arxiv",
-        "author": null,
-        "original_date": null
+        "author": "Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang et al.",
+        "original_date": "2026-12-01"
       },
       "category": "agents",
       "tags": [
@@ -112457,7 +112457,7 @@
       "local_path": "content/cca8d6eb.md",
       "images": [],
       "added_date": "2026-12-02",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -114009,7 +114009,7 @@
       "source": {
         "platform": "blog",
         "author": "Axel Labs",
-        "original_date": null
+        "original_date": "2026-12-03"
       },
       "category": "infra",
       "tags": [
@@ -114028,7 +114028,7 @@
       "local_path": "content/68bf163b.md",
       "images": [],
       "added_date": "2026-12-04",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -114132,7 +114132,7 @@
       "source": {
         "platform": "github",
         "author": "NebuSec",
-        "original_date": null
+        "original_date": "2026-11-30"
       },
       "category": "agents",
       "tags": [
@@ -114151,7 +114151,7 @@
       "local_path": "content/225bb71a.md",
       "images": [],
       "added_date": "2026-12-04",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -116559,7 +116559,7 @@
       "source": {
         "platform": "blog",
         "author": "Fernando Borretti",
-        "original_date": null
+        "original_date": "2026-12-07"
       },
       "category": "industry",
       "tags": [
@@ -116579,7 +116579,7 @@
       "local_path": "content/ff364cd0.md",
       "images": [],
       "added_date": "2026-12-07",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -116590,7 +116590,7 @@
       "source": {
         "platform": "blog",
         "author": "Ibrahim Diallo",
-        "original_date": null
+        "original_date": "2026-12-07"
       },
       "category": "industry",
       "tags": [
@@ -116610,7 +116610,7 @@
       "local_path": "content/c6f5cb26.md",
       "images": [],
       "added_date": "2026-12-07",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -116621,7 +116621,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Ron F. Del Rosario, Klaudia Krawiecka, Christian Schroeder de Witt",
-        "original_date": null
+        "original_date": "2025-09-10"
       },
       "category": "agents",
       "tags": [
@@ -116641,7 +116641,7 @@
       "local_path": "content/e0a9ecab.md",
       "images": [],
       "added_date": "2026-12-07",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -116652,7 +116652,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Harsh Rao Dhanyamraju, Leonidas Raghav, Aaron Lee",
-        "original_date": null
+        "original_date": "2026-06-18"
       },
       "category": "agents",
       "tags": [
@@ -116672,7 +116672,7 @@
       "local_path": "content/eeb27ea3.md",
       "images": [],
       "added_date": "2026-12-07",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -116683,7 +116683,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Theodore O. Cochran",
-        "original_date": null
+        "original_date": "2026-12-03"
       },
       "category": "models",
       "tags": [
@@ -116704,7 +116704,7 @@
       "local_path": "content/10e893e2.md",
       "images": [],
       "added_date": "2026-12-07",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -116715,7 +116715,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Xinyue Zhu, Shuangyu Xie, Kaiyuan Chen, Uksang Yoo, Yuke Zhu, Linxi Fan, Spencer Huang, Ken Goldberg",
-        "original_date": null
+        "original_date": "2026-12-03"
       },
       "category": "agents",
       "tags": [
@@ -116735,7 +116735,7 @@
       "local_path": "content/1047b275.md",
       "images": [],
       "added_date": "2026-12-07",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -116746,7 +116746,7 @@
       "source": {
         "platform": "news",
         "author": "InclusionAI (creator); Artificial Analysis (evaluation)",
-        "original_date": null
+        "original_date": "2026-12-05"
       },
       "category": "industry",
       "tags": [
@@ -116766,7 +116766,7 @@
       "local_path": "content/5dd52930.md",
       "images": [],
       "added_date": "2026-12-07",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -117673,7 +117673,7 @@
       "source": {
         "platform": "google",
         "author": "Google DeepMind",
-        "original_date": null
+        "original_date": "2026-12-08"
       },
       "category": "models",
       "tags": [
@@ -117695,7 +117695,7 @@
       "local_path": "content/babec620.md",
       "images": [],
       "added_date": "2026-12-09",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -120408,7 +120408,7 @@
       "url": "https://math.mit.edu/~drew/erh",
       "source": {
         "platform": "blog",
-        "author": null,
+        "author": "Andrew Sutherland",
         "original_date": "2026-12-12"
       },
       "category": "models",
@@ -120430,7 +120430,7 @@
       "local_path": "content/9bb58167.md",
       "images": [],
       "added_date": "2026-12-13",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -120631,7 +120631,7 @@
     {
       "id": "e2ce864f",
       "title": "Breaking HDCP 2.x -- Part 1: Keys in the Firmware",
-      "url": "https://blog.binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+      "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
       "source": {
         "platform": "blog",
         "author": "Xusheng Li",
@@ -120656,7 +120656,7 @@
       "local_path": "content/e2ce864f.md",
       "images": [],
       "added_date": "2026-12-14",
-      "updated_date": null,
+      "updated_date": "2026-12-16",
       "github_stars": null,
       "related": []
     },
@@ -121129,6 +121129,6 @@
       "related": []
     }
   ],
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "total_entries": 3921
 }
