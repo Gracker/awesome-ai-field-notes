@@ -120982,8 +120982,153 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "76a35466",
+      "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.19031",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yining Yuan, Weiru Liu, Nirav Ajmeri",
+        "original_date": "2026-12-11"
+      },
+      "category": "learning",
+      "tags": [
+        "arxiv",
+        "agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "多智能体系统研究规范的内化而非仅仅服从：比较中心化个体惩罚／群体惩罚／去中心化同伴惩罚及其混合机制，发现混合执行在监督有限时改善服从，但停止惩罚后没有任何机制能让学习型智能体继续遵守规范，说明内化远比执法困难",
+      "summary_en": "Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, centralised group sanctions, decentralised peer sanctions, and their hybrids. Hybrid enforcement improves compliance when central monitoring is limited. However, when agents continue learning without sanctions, no regime sustains its enforcement-phase compliance. To close this internalisation gap, we introduce a self-sanction critic that learns the sanctions associated with an agent's actions and applies the predicted cost internally once external enforcement is withdrawn.",
+      "one_liner": "惩罚停止后智能体是否仍守规范？四种制裁机制均未能实现真正的规范内化",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/76a35466.md",
+      "images": [],
+      "added_date": "2026-12-15",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "90205e03",
+      "title": "A$$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+      "url": "https://arxiv.org/abs/2612.19026",
+      "source": {
+        "platform": "arxiv",
+        "author": "Dheeraj Vattikonda, Michael Noukhovitch, Haolun Wu, Quan Shi, Aaron Courville, Christopher Pal, Siva...",
+        "original_date": "2026-12-11"
+      },
+      "category": "learning",
+      "tags": [
+        "arxiv",
+        "agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "ATA基准把智能体评测从单用户孤立任务扩展到多主体市场经济：智能体需在买家／卖家／平台等多方偏好与约束之间权衡，任务完成度不再是唯一指标，还要衡量对其他参与者的外溢影响，为真实市场部署下的智能体经济交互提供可复现的评测环境",
+      "summary_en": "Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not enough. Outcomes depend on how well agents satisfy the preferences and constraints of multiple entities with competing objectives. In this work, we introduce A$$A, a benchmark for multi-agent interaction in agentic economies, in which both users and providers navigate markets through autonomous agents.",
+      "one_liner": "ATA基准：把智能体评测放进多主体市场经济，而非孤立单用户任务",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/90205e03.md",
+      "images": [],
+      "added_date": "2026-12-15",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "714dc2c9",
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "source": {
+        "platform": "arxiv",
+        "author": "Joo Viterbo Vieira, Jos P. Carvalho, A. Pedro Aguiar",
+        "original_date": "2026-12-11"
+      },
+      "category": "learning",
+      "tags": [
+        "arxiv",
+        "agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "提出HarnessKG：用可演化的超图记忆做LLM上下文工程，把存储／检索／呈现给模型的信息组织成随经验更新的超图结构，针对LLM无持续记忆且推理难审计等结构性局限，属于harness工程的代表性工作",
+      "summary_en": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is stored, retrieved, and presented to the model. Context engineering seeks to optimize these inputs at inference time, but harness design still depends heavily on manual decisions. We introduce HarnessKG, a method that improves an LLM's performance by evolving its external memory, structured as a knowledge hypergraph.",
+      "one_liner": "HarnessKG：可演化超图记忆，把LLM上下文工程做成可审计的harness机制",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/714dc2c9.md",
+      "images": [],
+      "added_date": "2026-12-15",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "b244e1b4",
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "url": "https://arxiv.org/abs/2612.19022",
+      "source": {
+        "platform": "arxiv",
+        "author": "Guoyue Xu, Renzheng Zhang, Yuhan Liu, Sobin Alosious, Mengzhao Jia, Zehong Wang, Qian Ouyang, Yanfan...",
+        "original_date": "2026-12-11"
+      },
+      "category": "learning",
+      "tags": [
+        "arxiv",
+        "agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "PolyCoSci用循环智能体harness驱动分子动力学做聚合物热导率发现：无定形聚合物热导率普遍偏低（0.1至0.5 W每米开尔文），MD模拟昂贵且候选化学空间巨大，智能体借助结构性质关系知识决定采样位置，展示科研智能体与物理仿真闭环的可行路径",
+      "summary_en": "Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure-property relationships to select a polymer family. Here, we present PolyCoSci, a recurrent agent harness in which a large language model (LLM) agent starts each search round from the results of earlier rounds, mimicking what a domain expert would do. In each round, the agent defines a candidate polymer family with a substructure query and selects a batch of polymers ranked by a graph neural network (GNN) trained on MD data.",
+      "one_liner": "循环智能体harness＋分子动力学，闭环加速聚合物热导率材料发现",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/b244e1b4.md",
+      "images": [],
+      "added_date": "2026-12-15",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "b61d9476",
+      "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+      "url": "https://arxiv.org/abs/2612.19034",
+      "source": {
+        "platform": "arxiv",
+        "author": "Sara Pieri, Paul Pacaud, Josef Sivic, Shizhe Chen, Cordelia Schmid",
+        "original_date": "2026-12-11"
+      },
+      "category": "learning",
+      "tags": [
+        "arxiv",
+        "agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "PLAMI协调冻结VLA策略与通用智能体：VLA执行高效但长程推理与失败恢复弱，直接用大模型控机器人推理开销大且延迟明显；PLAMI由智能体负责规划／监控并在必要时干预VLA执行，在长程操作任务上兼顾执行效率与适应性",
+      "summary_en": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control.",
+      "one_liner": "PLAMI：规划／监控／干预冻结VLA策略，兼得执行效率与长程推理恢复",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/b61d9476.md",
+      "images": [],
+      "added_date": "2026-12-15",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-14",
-  "total_entries": 3916
+  "last_updated": "2026-12-15",
+  "total_entries": 3921
 }
