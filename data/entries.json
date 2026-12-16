@@ -121254,8 +121254,408 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "69aa693c",
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "source": {
+        "platform": "blog",
+        "author": "Brian Krebs",
+        "original_date": "2026-12-15"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-security",
+        "agentic-attacks",
+        "cybersecurity"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Brian Krebs 12月15日梳理了ARTEX这类AI驱动自动化攻击平台的扩散路径：7月在GitHub开源，10月开发者因媒体报道下架代码，但已被复制成CyberStrikeAI，Cairn等几十个变体，FBI 12月初联合安全公司发布警告，攻击者偏爱限制更松的中国模型；这类工具不靠零日漏洞，而是把未打补丁系统，配置错误，暴露凭据和密码喷洒串成链，专打安全注意力少的边缘系统；文中的数字很硬：Infrawatch报告一名中文攻击者在81台美国政府服务器种web shell，从微软发布补丁到拿下远程控制不到13小时；Censys查到近150万台暴露服务器存在该漏洞",
+      "summary_en": "Brian Krebs (Dec 15) surveys the proliferation of AI-driven automated attack platforms such as ARTEX, open-sourced on GitHub in July 2026 and forked into dozens of copycat variants (CyberStrikeAI, Cairn) before its code was pulled in October; the FBI joined security firms in a December warning. These platforms need little technical skill beyond an LLM API key - attackers favor China-based models with looser guardrails - and succeed not via zero-days but by chaining low-level issues: unpatched systems, misconfigurations, exposed credentials, password spraying, and leaked API keys, targeting under-defended edge systems like partner portals and legacy services.",
+      "one_liner": "AI攻击平台把低级别问题串成链，专打没人管的边缘系统，技术债成了新前提崩塌点",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/69aa693c.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0148ffd4",
+      "title": "Handen uit de mouwen, voordat we compleet de moeder gehackt worden",
+      "url": "https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie",
+      "source": {
+        "platform": "blog",
+        "author": "Bert Hubert",
+        "original_date": "2026-12-16"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-security",
+        "digital-sovereignty",
+        "government-it"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Bert Hubert 12月16日（荷兰语）写荷兰政府的IT现状：这周DigiD数字身份登录停了半天，九个部委的邮件系统一夜下线，而讨论声很小；他的判断是现在打穿大家的甚至还算不上很强的AI，因为AI攻击者有无限时间，总能找到一个口子；他批评\"数字主权\"被谈得太轻松：路线图做得漂亮，主要内容却是到2028年再制定计划；英国已经动手，用AI扫描政府软件找出1300多个安全漏洞并修掉；他给的做法朴素：盘清哪些软件跑在哪里，能关的关掉，几个月没人照看的系统要么下线要么补监控和更新，全量扫描一次，别再用常年漏水的供应商；他最反对的是顺序搞反：旧债没清之前先给新的AI应用批几亿欧元",
+      "summary_en": "Bert Hubert (Dec 16, in Dutch) surveys the Netherlands' government IT posture: DigiD was down half a day this week, and overnight the email systems of nine ministries went offline with barely any discussion. His argument: even not-very-good AI is breaking through, because AI-powered attackers have unlimited time and will always find a gap. He criticizes how lightly \"digital sovereignty\" is discussed - the government's roadmap is polished but mainly promises a plan by 2028 - while the UK is already acting, scanning its own software with AI to find and fix over 1,300 vulnerabilities.",
+      "one_liner": "DigiD又停了半天：AI攻击者有无限时间总能找到口子，旧IT债不清就没资格谈数字主权",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/0148ffd4.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "bb4c2cde",
+      "title": "How Can I Prove This Wasn't Written by an LLM?",
+      "url": "https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm",
+      "source": {
+        "platform": "blog",
+        "author": "Mat Duggan",
+        "original_date": "2026-12-14"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-writing",
+        "provenance",
+        "watermarking"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Mat Duggan 12月14日起点是一次误伤：他写的文章被提交到Hacker News后，评论区有人断定是LLM垃圾；他的态度是写得烂可以骂，但署名得归他；他的站点没有广告，还推掉过约8000美元的赞助帖；他试了两个可验证的方案：把文章放进公开仓库，以及\"滥用\"Ghost CMS的webhook，每次自动保存草稿就记录一次，把文章一段段改出来的过程公开留痕，代码开源在GitLab，每篇文章附一个可自行核对的验证页；判断：这套东西的价值不在技术，在于把\"是不是AI写的\"从口水仗变成可查的证据",
+      "summary_en": "Mat Duggan (Dec 14) starts from a false accusation: after a reader submitted his piece to Hacker News, comments immediately dismissed it as \"LLM slop.\" His stance is that criticizing the writing is fair but the byline is his - his site runs no ads and he turned down roughly $8,000 in sponsored posts. He tried two verifiable approaches: putting articles in a public repo (he forgets to commit, and doesn't want every rejected draft public), and \"abusing\" Ghost CMS webhooks so every editor autosave triggers a public record of how the piece was rewritten paragraph by paragraph. The code is open-sourced on GitLab and each article carries a verification page readers can check themselves. His point: the value is not technical but that it turns \"did an AI write this\" from a shouting match into inspectable evidence.",
+      "one_liner": "被误判为LLM垃圾后，他给每篇文章做了公开改写留痕，把口水仗变成可自查的证据",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/bb4c2cde.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "b781d003",
+      "title": "You can have power over AI's presence in your life",
+      "url": "https://www.anildash.com/2026/12/15/power-over-ai-in-your-life",
+      "source": {
+        "platform": "blog",
+        "author": "Anil Dash",
+        "original_date": "2026-12-15"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-policy",
+        "user-power",
+        "eff"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Anil Dash 12月15日针对大厂最顺手的话术：把AI侵入日常生活说成\"不可避免\"，这套说法在社交媒体，零工平台，加密货币和博彩应用上都被用过一遍；他的反击思路不是骂，而是给出能替换的东西；最具体的是EFF刚出的浏览器工具Just the Links：把Google，Bing的搜索结果变回一串链接，AI回答仍可选但不再被强制先看一遍；DuckDuckGo和Kagi也有关掉AI结果的开关；同一批工作里还有反对Flock监控摄像头，以及纽约市刚通过的禁止用监控数据给你涨价的法案；Mozilla启动了human-scale AI孵化器资助本地，私密的替代品",
+      "summary_en": "Anil Dash (Dec 15) takes on Big AI's favorite tactic: framing relentless AI intrusions into everyday life as \"inevitable\" - the same play used for social media, gig apps, crypto and gambling apps. His answer is not outrage but alternatives. The most concrete: EFF's new browser tool \"Just the Links,\" which turns Google and Bing results back into a plain list of links - AI answers stay optional instead of forced; DuckDuckGo and Kagi offer their own AI-result opt-outs. The same effort bundles opposition to Flock surveillance cameras and New York City's new ban on pricing people up from surveillance data, while Mozilla launched a human-scale AI incubator funding local, private alternatives. Dash's conclusion: shaming, arguing, or regulation alone will not bend the trajectory - billions of people trade convenience for everything.",
+      "one_liner": "AI侵入不是不可避免：EFF的Just the Links把搜索结果变回一串链接，替代品才是真杠杆",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/b781d003.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8a19e4fd",
+      "title": "re: Motivated Explanations",
+      "url": "https://blog.jim-nielsen.com/2026/motivated-explanations",
+      "source": {
+        "platform": "blog",
+        "author": "Jim Nielsen",
+        "original_date": "2026-12-15"
+      },
+      "category": "learning",
+      "tags": [
+        "software-engineering",
+        "explanation",
+        "llm"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Jim Nielsen 12月15日这篇是读Grant Sanderson\"如果数学不只是证明\"之后的回应，把论证搬到软件工程：如果外面的人相信LLM生成代码让工程师过时，而业内知道这是误解，该做的是把工程师真正的价值讲出来；他给出的问题：我们做的东西，有没有让人带着信心，信任和理解去完成他们自己的目标？他引Bill Thurston的话，刚接触计算机的人真正想要的通常不是一堆答案，而是理解；他还提到做Remix时与Michael Jackson讨论过的难题：怎么让人意识到有个问题已经有解，而他们还没感觉到痛点",
+      "summary_en": "Jim Nielsen (Dec 15) responds to Grant Sanderson's piece \"If math is more than proof\" and carries its argument into software: if outsiders believe LLM-generated code makes software engineers obsolete while insiders know it is a misunderstanding, the job is to articulate what engineers actually provide. His framing question: does what we make help people reach their own goals with confidence, trust, and understanding? He quotes Bill Thurston - newcomers to a subject usually want understanding, not piles of answers - and recalls a hard problem from building Remix with Michael Jackson: how to make people aware that a solution exists for a pain they have not yet felt. He sees Dan Abramov's React and Bluesky work as exactly this kind of contribution: not necessarily making things work, but making people understand.",
+      "one_liner": "如果数学不只是证明，软件也不只是代码：工程师的另一半工作是让人带着理解走",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/8a19e4fd.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2f9330e1",
+      "title": "We're in the middle of the AI gold rush. Here's how to get rich from it.",
+      "url": "https://x.com/DotComParker/status/2132534797230829933",
+      "source": {
+        "platform": "x",
+        "author": "DotComParker (@DotComParker)",
+        "original_date": "2026-12-14"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-business",
+        "gold-rush",
+        "services",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "DotComParker 12月14日的长文把当下比作1848年淘金潮：大多数淘金者没赚到钱，赚钱的是卖铲子的人，AI时代同理，任务成本暴跌时钱流向拥有系统或会指系统打真问题的人；文内给出七条卖铲子路径和各自的起步时间与收入区间：本地商家AI接待员，小企业自动化，微SaaS，内容代理，行业工作流包，团队培训，AI运营岗位，并各配一个真实案例，如拖车调度员Luis深夜电话演示拿下4家497美元试用；三条底线规则：选每天重复发生的痛点，卖结果而不是卖技术，先做演示再收钱；这类数字没法逐条核实，更可靠的是它的验证方法：比较夜班用AI接听与照常回拨的成单差，扣掉服务费才算续费依据",
+      "summary_en": "DotComParker's Dec 14 long article frames the present as an 1848-style gold rush: most miners never got rich - the money went to those selling picks and shovels. As AI collapses task costs, value shifts from task-doers to whoever owns the system or can point it at a real problem. The piece lays out seven \"shovel\" paths with typical ramp times and income ranges: AI receptionists for local businesses, small-business automations, micro-SaaS/templates, content agencies, profession-specific workflow packs, team AI training, and AI operations roles - each with a case story, e.g. Luis, a former towing dispatcher whose 11 PM recorded demo of an AI receptionist booking a tow won four $497 pilots from 35 cold pitches. Three ground rules: target pain that repeats daily, sell outcomes not technology, demo before you charge.",
+      "one_liner": "AI淘金潮里别挖金卖铲子：七条服务路径各配案例，数字存疑但先做演示再收钱这条是真的",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/2f9330e1.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4150ee97",
+      "title": "跟着土豆姐学 AI 编程，11 个值得收藏的 Agent 实战技巧",
+      "url": "https://x.com/meow2149/status/2131425675798270280",
+      "source": {
+        "platform": "x",
+        "author": "meow2149 (@meow2149)",
+        "original_date": "2026-12-12"
+      },
+      "category": "coding",
+      "tags": [
+        "ai-coding",
+        "agent-tips",
+        "context-engineering",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "meow 12月12日整理了Lauren Tan（@poteto）的11条AI编程经验，覆盖需求沟通，提示词，代码质量，上下文工程与多agent协作；要点包括：让agent用自己的话复述需求以暴露理解偏差；扩充专业词汇，能点名Optimistic UI这类概念才提得出要求；用\"妄想式提示词\"设定提速100倍，删一半代码这类大胆目标但验收标准必须客观；在提示词里加empirical，要求先复现问题记录基线再实测验证；把token投入复现，边界测试和形式化验证而不是多agent互审",
+      "summary_en": "meow2149 (Dec 12) compiles 11 AI-coding lessons from Lauren Tan (@poteto), spanning requirements communication, prompt design, code quality, context engineering and multi-agent collaboration. Highlights: have the agent restate requirements in its own words to surface misunderstanding; expand professional vocabulary (naming concepts like Optimistic UI or perceived latency gets better results than vague asks); use \"delusional prompts\" - bold goals like 100x speedups or deleting half the code without breaking anything - with objective acceptance criteria; put \"empirical\" in prompts so the agent reproduces the bug, records baselines and verifies by actually running things; spend tokens on reproduction, boundary tests, property tests and formalization rather than multi-agent adversarial review; and the most actionable one, ablation experiments on agent instructions: rerun",
+      "one_liner": "Lauren Tan的11条agent实战技巧，最实用的一条是用消融实验决定AGENTS.md里哪条规则该删",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/4150ee97.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "fb48dd84",
+      "title": "对于 OpenClaw 来说，RTK 的思路验证了我们一直在做的一个原则：信息对 agent 是有成本的",
+      "url": "https://x.com/xxxjzuo/status/2030439268888277500",
+      "source": {
+        "platform": "x",
+        "author": "Jason Zuo (@xxxjzuo)",
+        "original_date": "2026-03-08"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-tooling",
+        "token-efficiency",
+        "rtk",
+        "openclaw",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Jason Zuo 3月8日引用Pedram Amini用RTK几天的统计：1104次命令的输出从6330万token压到3760万，省了40.6%，其中约2470万省在同一条测试命令上，64次rtk vitest run占了全部节省的约96%；RTK的思路是在结果送进agent之前先压短，因为命令行每次返回一大串结果，助手都得读，信息对agent是有成本的；他同时提到OpenClaw的对应做法：清理会话里过期的工具结果，压缩之前的对话，用到某项技能时再加载说明；要提醒的是40.6%不能外推：换个很少跑这类测试的项目，节省比例会差很远",
+      "summary_en": "Jason Zuo (Mar 8) cites Pedram Amini's RTK statistics after several days of use: across 1,104 commands, output shrank from 63.3M to 37.6M tokens (a 40.6% cut), with ~24.7M of the savings from a single test command - 64 rtk vitest runs accounted for ~96% of the total. RTK's premise: information has a cost for agents, so the CLI compresses command output before it reaches the assistant, which otherwise reads everything a tool returns. Zuo connects this to OpenClaw's own practices: expiring stale tool results from the session, compressing earlier conversation, and loading skill instructions on demand. Caveats worth carrying: the 40.6% figure does not extrapolate - projects that rarely run vitest-style suites will see far smaller cuts; and it is worth checking what survives compression when tests fail, since seeing expected vs actual values (e.g.",
+      "one_liner": "RTK实测给AI助手省40.6% token，但96%的节省来自一条测试命令，比例不能外推",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/fb48dd84.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "915b4546",
+      "title": "最近我在折腾 OpenClaw 的多 Agent 架构，最大的感受只有一句话：",
+      "url": "https://x.com/sitinme/status/2025480931314635177",
+      "source": {
+        "platform": "x",
+        "author": "sitin (@sitinme)",
+        "original_date": "2026-02-22"
+      },
+      "category": "agents",
+      "tags": [
+        "openclaw",
+        "multi-agent",
+        "workflow",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "sitin 2月22日分享了用OpenClaw搭多agent架构的办法：在Telegram里建几个群，每个群都是同一个机器人，消息发到哪个群就由哪个助手接手；主助手负责日常沟通和调度，写作助手改稿，资讯助手搜集行业信息，分析助手做研究；每个助手有自己的对话记录，但共用一个进程，省得挨个启动，监控和更新，代价是这个进程一停几个群的助手就都停；判断拆分是否合适的标准：看从查资料到写稿这一步，如果搜集资料翻了几十条消息而写稿只用其中两组数据，把数字，出处和要回答的问题带过去就行；要是每次改稿都得把资料群的聊天记录整个搬过去，这两个群不如合并",
+      "summary_en": "sitin (Feb 22) shares his OpenClaw multi-agent setup: several Telegram groups, each with the same bot, where the group a message lands in decides which assistant takes over - a main assistant for daily communication and dispatch, a writing assistant for drafts, an information assistant for industry research, an analysis assistant for deep dives. Each assistant keeps its own conversation history while sharing one process, avoiding per-agent startup, monitoring and updates; the tradeoff is a single point of failure - one process down takes every group down. His test for whether a split is right: look at the handoff from research to writing.",
+      "one_liner": "一个机器人拆几个Telegram群跑多agent，拆得对不对就看查资料到写稿那一步要搬多少上下文",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/915b4546.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "cc7afde6",
+      "title": "转译：把下面这段加到你的 Codex 自定义指令里，体验会好太多：",
+      "url": "https://x.com/dotey/status/2035590649081196710",
+      "source": {
+        "platform": "x",
+        "author": "宝玉 (@dotey)",
+        "original_date": "2026-03-22"
+      },
+      "category": "coding",
+      "tags": [
+        "codex",
+        "custom-instructions",
+        "ai-coding",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "宝玉3月转译了Matt Shumer给Codex写的一段自定义指令，核心是三件事：动手之前先想好怎么才算做完，做网页能打开就自己点一遍，写脚本拿真实数据跑一遍看输出，发现不对修完再测；写代码和调试该多严谨就多严谨；汇报时假设对方是个聪明人，只是手头没有代码；判断标准可以用这个对照：\"已经加了导出按钮\"说的是改了什么，\"点了导出，下载的表格里有刚筛出来的那3行\"才说清楚用户点完会拿到什么；可以再加一条：没测到的也说清楚，比如导出3行没问题但用户那份大文件还没拿到，留下这句话才知道原问题还得接着查",
+      "summary_en": "dotey (Mar 22) translates Matt Shumer's custom instructions for Codex into Chinese. The core asks: before acting, define what \"done\" means - for a web page, open it and click through it yourself; for a script, run it on real or representative data and inspect the output, fix, then re-test; be as rigorous as needed while writing code and debugging; and report assuming the reader is smart but has no code in front of them. A good acceptance contrast: \"added the export button\" describes what you changed, while \"clicking export downloads a spreadsheet containing the exact 3 filtered rows\" describes what the user gets. Worth adding one more rule: state what you did not test - the 3-row export works, but the user's large file is still unverified - so open issues stay visible instead of silently disappearing.",
+      "one_liner": "Shumer的Codex指令三件事：先定完成标准，交付前实测，汇报当对方手里没有代码",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/cc7afde6.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "5b82ecbd",
+      "title": "学到了！！把第一性原理写进Claude.md里，会发现惊喜！",
+      "url": "https://x.com/yyyole/status/2034660483563946487",
+      "source": {
+        "platform": "x",
+        "author": "沐阳 (@yyyole)",
+        "original_date": "2026-03-19"
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "claude-md",
+        "prompting",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "沐阳3月19日分享了一段建议写进CLAUDE.md的提示词：目标没说清楚就停下来跟人讨论；目标明确但有更省事的办法，就把替代方案提出来；这套做法是在给Claude Code装一个\"先问目标再动手\"的闸门，比如让它给订单表加索引，它该先问哪条查询慢了；两点保留：一是要求每次回答分两段，先给结果再质疑做法，如果第一步已经改了表，第二步才问为什么要改，顺序反了；二是这类规则该有优先级，答案会改变下一步就先问，只改个错别字就直接改，省得每次都读一段对自己动机的分析；更有效的配套是把规则转成自动化测试，而不是继续往指令文件里堆\"严禁\"",
+      "summary_en": "yyyole (Mar 19) shares a prompt worth adding to CLAUDE.md: if the goal is unclear, stop and discuss; if the goal is clear but a cheaper path exists, propose the alternative. It installs a gate - clarify the goal before acting - so when you ask Claude Code to add an index to the orders table, it first asks which query is slow. Two reservations. First, the same post asks for every answer in two paragraphs (deliver, then challenge the approach); if the first step already altered the table and the second questions why, the order is backwards. Second, such rules need priorities: ask first only when the answer would change the next step - a typo fix should just happen, without a paragraph of motive analysis every time. The stronger companion move is converting rules into automated checks instead of piling more prohibitions into the instruction file.",
+      "one_liner": "往CLAUDE.md写\"目标不清先问\"有用，但要配优先级，不然改个错别字也得读一段动机分析",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/5b82ecbd.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a7f2cc3c",
+      "title": "最近发现 vibe coding 用 cloudflare 真的很香，一把梭：",
+      "url": "https://x.com/0xAA_Science/status/2024437294988742958",
+      "source": {
+        "platform": "x",
+        "author": "0xAA (@0xAA_Science)",
+        "original_date": "2026-02-19"
+      },
+      "category": "coding",
+      "tags": [
+        "cloudflare",
+        "workers",
+        "d1",
+        "vibe-coding",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "0xAA 2月19日分享了一套用Cloudflare做小项目的搭配：Pages放网页，Workers跑接口，D1记结构化数据，R2存文件，全在免费额度内就能跑起来；容易算错的是D1的额度口径：免费档每天500万行读，算的是查询扫过多少行而不是返回多少行；假设相册有1万条记录，每次打开列表全表扫一遍，一天打开500次刚好读完500万行，而Workers每天十万次请求的额度才用了0.5%，这就是\"接口额度才用0.5%数据库却爆了\"的来源；验证办法很直接：往测试库放1万条记录打开一次相册看rows_read，要是翻一页读1万行，先检查筛选和排序有没有用上索引，再考虑升级套餐",
+      "summary_en": "0xAA (Feb 19) shares a Cloudflare stack for small vibe-coded projects: Pages for the frontend, Workers for APIs, D1 for structured data, R2 for files - all runnable within free tiers. The trap is D1's quota semantics: the free tier's 5M daily row-reads count rows SCANNED, not rows returned. A photo album with 10k records that full-table-scans on every list view burns exactly 5M rows at 500 opens/day - while consuming only 0.5% of Workers' 100k daily requests - which explains the puzzle of API quota at 0.5% while the database quota is exhausted. The verification is concrete: load 10k test rows, open the album once, and read rows_read from the query result; if one page turn scans 10k rows, check whether filtering and sorting actually use an index before paying for an upgrade.",
+      "one_liner": "Cloudflare免费档的坑在D1：500万行算的是扫描行数不是返回行数，全表扫一天就爆",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/a7f2cc3c.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "be81bcf4",
+      "title": "这篇关于如何写出好的 Skill 的文章，大部分还是不错的，也有些不严谨之处",
+      "url": "https://x.com/dotey/status/2074732405743624650",
+      "source": {
+        "platform": "x",
+        "author": "宝玉 (@dotey)",
+        "original_date": "2026-07-08"
+      },
+      "category": "coding",
+      "tags": [
+        "skills",
+        "agent-engineering",
+        "critique",
+        "x-bookmark"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "宝玉7月8日点评了一篇讲如何写好Skill的文章，总体认可但指出不严谨之处，尤其区分了两件容易被混为一谈的事：让模型自己摸索流程，和由人提供经验，让模型整理流程；写Skill的价值在于把个人的工作方法固化成可复用，可被agent执行的指令，而好的Skill应该来自验证过的经验，而不是让模型凭空生成一套看起来合理的流程；这条区分对实际维护有直接意义：把自己踩过的坑写清楚，把验证步骤写明，比堆一套模型编的通用最佳实践更能减少agent跑偏；不严谨的部分主要在于一些说法缺少验证支撑，读的时候要区分哪些是经验，哪些是推测",
+      "summary_en": "dotey (Jul 8) reviews an article on writing good Skills, endorsing most of it while flagging imprecise claims - especially the conflation of two different things: letting the model discover a workflow on its own, versus a human supplying hard-won experience and having the model organize it into a Skill. A Skill's value is freezing a personal working method into reusable, agent-executable instructions; good Skills come from verified experience, not from a model generating plausible-sounding process. The distinction matters for maintenance: writing down the traps you actually hit and the verification steps you actually ran beats a stack of generic best practices the model invented. The critique in turn reminds readers to separate evidence-backed advice from speculation when adopting any skill-writing guide.",
+      "one_liner": "写Skill要分清两条路：让模型自己摸索流程，和把人验证过的经验交给模型整理",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/be81bcf4.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-16",
-  "total_entries": 3925
+  "total_entries": 3938
 }
