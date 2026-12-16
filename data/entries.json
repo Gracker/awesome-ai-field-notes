@@ -121127,8 +121127,135 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "2e0337bf",
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "url": "https://arxiv.org/abs/2612.22939",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "agents",
+        "metacognition",
+        "multi-turn",
+        "failure-analysis"
+      ],
+      "source_type": "paper",
+      "language": "en",
+      "summary_zh": "多轮对话失败（上下文丢失，自相矛盾，无法适应）越来越被归因于元认知缺陷，但模型如何跨轮监控自身行为一直缺乏系统研究；作者从心理学范式出发，诱导 LLM 在多轮场景中给出 8 类元认知判断，并将其与内部表征及具体失败模式的出现时点关联，覆盖 10 余个领域；核心发现：模型的元认知判断从第一轮起就偏弱且局限于特定领域，其内部信号与失败发生点共同演化，为多轮失败提供了可诊断的行为与内部特征",
+      "summary_en": "First systematic study of how behavioral and internal signatures of metacognition and multi-turn (MT) failures manifest and co-evolve across conversational trajectories. Adapting paradigms from psychology, the authors elicit 8 types of metacognitive judgments from LLMs in MT contexts and relate them to models' internal representations and to the onset of specific MT failure modes (loss of context, self-contradiction, failure to adapt). Across several models and MT tasks spanning 10+ domains they find LLMs' metacognitive judgments are weak and domain-bound from the very first turn, and that these signatures co-evolve with failure onset, giving a grounded signal for diagnosing why leading models still fail in multi-turn deployment.",
+      "one_liner": "首个系统研究：LLM 元认知判断从第一轮就弱且领域受限，其内部信号与多轮失败发生点共同演化",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/2e0337bf.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "bc6eb8d3",
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "url": "https://arxiv.org/abs/2612.22933",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "self-improvement",
+        "training-autonomy",
+        "multi-agent",
+        "benchmark"
+      ],
+      "source_type": "paper",
+      "language": "en",
+      "summary_zh": "Zevo 把模型改进变成一个持续的自我改进闭环：给定用户目标后，多智能体系统协调训练全生命周期，依据验证反馈和历史执行经验在迭代间调整实验策略；论文还提出训练自主性的四个层级和 ZevoBench（含参考训练配置与独立的验证/测试集）；在 32B 模型指令微调及数学医学法律领域改进上，14 次运行7 个起始模型50 个评测集共完成 139 轮训练消耗 3224 GPU 小时，进化出的模型在独立测试集上有提升",
+      "summary_en": "Introduces Zevo, a self-improving multi-agent system that turns language model development into a continuous, feedback-driven process: given a user-defined objective it coordinates the full lifecycle of model improvement, adapting experimental strategies across iterations based on validation feedback and accumulated execution experience. The paper defines four levels of training autonomy and ZevoBench, a benchmark with reference training configurations plus separate validation and held-out test suites. Evaluated on instruction tuning of a 32B model and domain-specific improvement in math, medicine, and law across 14 runs, 7 starting models, and 50 evaluation sets, Zevo completes 139 training iterations using 3,224 GPU-hours, with evolved models improving on independent held-out tests.",
+      "one_liner": "Zevo 自我改进多智能体系统：14 次运行完成 139 轮训练，提出训练自主性四层级与 ZevoBench",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/bc6eb8d3.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8981651b",
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "url": "https://arxiv.org/abs/2612.22935",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "moe",
+        "inference-serving",
+        "consumer-gpu",
+        "batching"
+      ],
+      "source_type": "paper",
+      "language": "en",
+      "summary_zh": "消费级 GPU 上自托管 MoE 模型面临一个新问题：权重放不进显存，本地引擎只保留专家缓存，它与请求状态争抢显存，导致解码吞吐在某个随上下文变长而缩小的中间批量处达到峰值，串行执行最多损失 6.35 倍吞吐，数据中心的连续批处理方案损失最多 1.86 倍；BigRabbit 用两个工作负载参数预测专家未命中率并证明最优批量唯一，再用在线学习器追踪该最优值，配合 CUDA 虚拟内存池在请求状态与专家缓存之间零拷贝迁移显存，其余请求则暂停到主机内存而非重算；覆盖 35B 到 320B 模型三款消费级 GPU 验证",
+      "summary_en": "Serving self-hosted MoE models on consumer GPUs: because weights exceed GPU memory, local engines keep only an expert cache that competes with request state for memory, so decode throughput peaks at an interior batch size that shrinks as contexts grow. Existing engines miss it: serial execution forfeits up to 6.35x decode throughput and datacenter-style continuous batching loses up to 1.86x. BigRabbit keeps the batch right-sized throughout serving via (1) a performance model predicting expert misses from two workload parameters with a provably unique optimal batch size, (2) an online learner tracking that optimum with a near-clairvoyant guarantee, and (3) a CUDA virtual-memory pool that moves GPU memory between request state and expert cache without copying, pausing surplus requests to host memory. Validated across three consumer GPUs and MoE models from 35B to 320B parameters.",
+      "one_liner": "本地 MoE 服务吞吐峰值藏在中间批量：BigRabbit 用在线学习器追踪最优批量并零拷贝管理显存",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/8981651b.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "b3a27f20",
+      "title": "Agentic Memory Management Is the Next Frontier of Information Retrieval",
+      "url": "https://arxiv.org/abs/2610.32464",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "agent-memory",
+        "information-retrieval",
+        "position-paper"
+      ],
+      "source_type": "paper",
+      "language": "en",
+      "summary_zh": "立场论文：当 AI 代理代替用户消费，保留并使用信息后，信息管理转移到了代理内部，即代理记忆管理（AMM）；作者认为 AMM 是 IR 研究的自然延伸，提出系统级框架，并将记忆对象计算性地分为 constants，functions，operators 三类，各自有不同的检索语义，最后给出涵盖基准，记忆效用原理，参数与非参数记忆混合优化的研究议程",
+      "summary_en": "Position paper arguing that agentic memory management (AMM), the study of structure, analysis, organization, storage, searching, retrieval, and use of information inside an intelligent agent's memory, is a natural extension of IR research now that AI agents consume, retain, and act on information on a user's behalf. The author presents a system-level framework for AMM and a computational taxonomy of memory objects as constants, functions, and operators, each with distinct retrieval semantics, compares AMM with established IR research, and outlines a research agenda covering benchmarks, candidate principles of memory utility, and optimization procedures that mix parametric and non-parametric memory.",
+      "one_liner": "立场论文：代理记忆管理是 IR 的下一个前沿，提出记忆对象三分类 taxonomy 与研究议程",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/b3a27f20.md",
+      "images": [],
+      "added_date": "2026-12-16",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-16",
-  "total_entries": 3921
+  "total_entries": 3925
 }
