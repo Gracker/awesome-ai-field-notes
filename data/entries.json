@@ -121864,8 +121864,256 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "edc8c664",
+      "title": "A Language for Nobody",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody",
+      "source": {
+        "platform": "blog",
+        "author": "Armin Ronacher",
+        "original_date": "2026-12-13"
+      },
+      "category": "coding",
+      "tags": [
+        "programming-languages",
+        "rust",
+        "agents",
+        "compiler"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Armin Ronacher 回顾 agent 时代的语言生态：Anthropic 已把 API 服务器的 Python 栈迁到 Rust，编译慢与占盘大成为高并发 agentic 流程的主要痛点，社区出现 Relaxrustdblaze 等编译器 slopfork 以及 Astral 的 Ohm 分叉，编译速度快两倍多；Anomaly 的 Kit Langton 发布用 agent 在 12 小时内建成的 Blood 语言，以 ripgrep 及其测试为 oracle 爬坡，已重写 fddujqawk；作者真正担心的是纯机器造的语言难以让人投入心力，语言社区可能变成一个人的语言社区",
+      "summary_en": "Armin Ronacher surveys the agent-era language ecosystem: Anthropic moved its API server Python stack to Rust for pre-runtime verification, slow builds and disk bloat became pain points in agentic workflows, spawning compiler slopforks (Relax, rustd, blaze) and Astral's Ohm fork with over 2x faster compiles; Kit Langton's Blood language was built by an agent in 12 hours using ripgrep and its tests as an oracle, and has already rewritten fd, du, jq, awk; Ronacher worries machine-built languages may leave a one-person language community.",
+      "one_liner": "agent 在给 agent 造语言：Rust 栈迁移，编译器 slopfork 兴起，纯 agent 建成的新语言已重写常用 CLI 工具",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/edc8c664.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ef952c73",
+      "title": "AI cyberattacks will be good for software engineers",
+      "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers",
+      "source": {
+        "platform": "blog",
+        "author": "Sean Goedecke",
+        "original_date": "2026-12-13"
+      },
+      "category": "coding",
+      "tags": [
+        "security",
+        "ai-agents",
+        "engineering-careers",
+        "infrastructure"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Sean Goedecke 用 16 世纪火药炮与棱堡筑城的类比讨论 AI 网络攻击对软件工程的影响：攻击成本从专家级投入降到一千美元跑一群 agent，工程能力弱的公司首当其冲，其系统由已离职的工程师搭建只有骨架团队维护，不敢做大变更也无力灾难恢复；英国图书馆勒索攻击三年后核心服务仍未恢复，Woolworths 面临约 1.5 亿美元损失；作者结论是每家大型非科技公司都需要常备灾难恢复工程师队伍，agent 替代不了高风险判断与对系统的熟悉，2030 年代工程师行情看涨",
+      "summary_en": "Sean Goedecke maps 16th-century artillery and bastion fortifications onto AI cyberattacks: attack cost has dropped from expert-level effort to about a thousand dollars of agents, weakly-engineered companies with skeleton teams suffer first, the British Library ransomware postmortem shows core services still unrestored three years later, and Woolworths faces roughly $150M in losses; he concludes every large non-tech company needs a standing disaster-recovery engineering team, and agent-era attacks reward deep engineering judgment rather than replacing it.",
+      "one_liner": "AI 把攻击成本打到一千美元级别，每家大公司都得养一支灾难恢复工程队伍",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ef952c73.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "eb9d78ef",
+      "title": "LLMs set alert thresholds",
+      "url": "https://entropicthoughts.com/llms-set-alert-thresholds",
+      "source": {
+        "platform": "blog",
+        "author": "kqr",
+        "original_date": "2026-12-15"
+      },
+      "category": "models",
+      "tags": [
+        "llm-eval",
+        "reasoning-traces",
+        "sre",
+        "statistics"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "kqr 给一批大模型出同一道运维题：平均 7.1 秒的进程，最近 12 次正常值在 6.94 到 7.57 秒，问超时告警设在多少；作者按误报率与重尾分布给出 7.6 到 24 秒的合理区间，几乎所有模型先算对标准差，发现正常样本落在两倍标准差外后硬撑薄尾技术或随手挑个数辩护；GPT-oss-120b 给 7.5 秒，GLM 5.3 与 DeepSeek V4 Pro 给 8 秒，Opus 5.5 与 GPT 6.3 Astra 给 10 秒；最有信息量的是推理轨迹形状：最终答案几乎总是最早冒出且被提及最多的候选，GLM 5.3 还写出这题可能在评测建议质量，作者归因于 RLVR 揣摩评分器",
+      "summary_en": "kqr gave a batch of LLMs the same ops question: a process averaging 7.1 seconds with 12 recent normal runs between 6.94 and 7.57s where to set the timeout alert. The author derives a 7.6-24s range via heavy-tail fitting; nearly all models compute the standard deviation correctly, then either cling to thin-tail techniques after seeing one normal sample beyond two sigma or pick a number and defend it with hedging vocabulary. GPT-oss-120b said 7.5s, GLM 5.3 and DeepSeek V4 Pro 8s, Opus 5.5 and GPT 6.3 Astra 10s. The reasoning-trace shape is the real finding: the final answer is almost always the earliest, most-mentioned candidate, and GLM 5.3 openly reasoned that the question might be an eval, attributed to RLVR training.",
+      "one_liner": "同一道告警阈值题暴露 LLM 推理轨迹的通病：算对标准差后硬撑薄尾假设，最终答案总是最早冒出的候选",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/eb9d78ef.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0a34ef0d",
+      "title": "Superintelligence Is Not a Useful Concept",
+      "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept",
+      "source": {
+        "platform": "blog",
+        "author": "Fernando Borretti",
+        "original_date": "2026-12-17"
+      },
+      "category": "industry",
+      "tags": [
+        "asi",
+        "ai-safety",
+        "concepts",
+        "ontology"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Fernando Borretti 拆解超级智能（ASI）概念，给三条理由：太宽，指称范围从戴森球拉到 2027 年可能造出的东西，讨论中可以在两端滑动；太强，定义为在所有认知任务上远超顶尖人类，按定义它比最有魅力的人更会说服，只能得出别造它，而我们对大多数认知能力的绝对上限一无所知；最实际的问题是概念只让你问假设存在这样的心智世界会怎样，对怎么从今天的锯齿状能力分布走到 ASI 世界保持沉默，默认设想是递归自我改进撞上秘方，作者直言这是推理里写着然后奇迹发生了；他主张拆开这个概念，改为研究近期 AI 系统的具体属性",
+      "summary_en": "Fernando Borretti argues the superintelligence (ASI) concept fails on three counts: too broad (its referent ranges from a Dyson-sphere optimizer to whatever Anthropic or OpenAI might build in 2027), too strong (defined as exceeding top humans on all cognitive tasks, including persuasion, making it impossible to reason about except 'don't build it'), and useless for the transition it says nothing about how today's jagged capability distribution connects to an ASI world; the default story of recursive self-improvement hitting a secret sauce amounts to 'then a miracle happens'. He recommends dropping the concept for studies of concrete properties of near-term AI systems.",
+      "one_liner": "ASI 是个太宽太强且对过渡期没有帮助的词，该拆开去研究近期 AI 系统的具体属性",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/0a34ef0d.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a6805660",
+      "title": "SkyVault Doesn't Want You Reading This Article",
+      "url": "https://www.wheresyoured.at/skyvault-doesnt-want-you-reading-this-article",
+      "source": {
+        "platform": "blog",
+        "author": "Ed Zitron",
+        "original_date": "2026-12-15"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-industry",
+        "investigative-reporting",
+        "softbank",
+        "gpu-export"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Ed Zitron 公开了 SkyVault AI LLC 委托律所要求他更正并撤回报道的交涉，并摊开整条证据链：软银 2026 年 9 月前后买下这家做模块化数据中心的公司，据华尔街日报称源于黄仁勋的推荐；他顺着日本与中国的工商记录财新与彭博报道，把 NeXPower 对上海星穹合创的投资上海科展持有受限出口的 GB200 与 H200 服务器以及 Alice Huang 与 Cho 曾任职的上海龙瑞建设之间的多次关联串起来；他明确边界：没有证据表明 SkyVault 美国实体与芯片走私有关，主张的是两边都与 Alice Huang 的公司存在明显且未被解释的联系",
+      "summary_en": "Ed Zitron publishes his exchange with lawyers acting for SkyVault AI LLC demanding retraction of his reporting, then lays out the evidence chain: SoftBank bought the modular-datacenter company around September 2026, reportedly on Jensen Huang's recommendation; via Japanese and Chinese corporate records, Caixin and Bloomberg reporting, he connects NeXPower's investment in Shanghai SkyVault, restricted-export GB200 and H200 servers held by a Shanghai entity, and Alice Huang's repeated appearances alongside the construction firm where SkyVault's CTO previously worked. He states the boundary explicitly: no evidence links the US entity to chip smuggling the claim is the unexplained ties on both sides to Alice Huang's companies.",
+      "one_liner": "被律所要求撤稿后，Zitron 公开 SkyVault 与中国关联公司的完整证据链与证据边界",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/a6805660.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "88d2f056",
+      "title": "Rust needs to decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize",
+      "source": {
+        "platform": "blog",
+        "author": "jyn",
+        "original_date": "2026-12-12"
+      },
+      "category": "coding",
+      "tags": [
+        "rust",
+        "open-source-governance",
+        "compilers",
+        "rfc-process"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "jyn 在 Rust 面对 AI 重写系列第四篇中指控 Rust 项目太单一太中心化；证据是数据：Rust 的 RFC 决策速度比 PythonSwiftGo 都慢，2023 年开的语言 RFC 近一半三年后仍无结论，一年后 75% 的 T-lang RFC 悬着，Never 类型和 Allocator API 花了 11 年才稳定；外部压力已经出现，至少 5 个用 LLM 写出的 Rust 编译器动机都是真实痛点；作者主张鼓励分叉工具链而非语言本身，通过 librarification 把名字解析宏展开MIR 降级拆成可复用库，配合自定义 lint 与正式规范",
+      "summary_en": "In the fourth post of his series on Rust facing AI rewrites, jyn argues Rust projects are too centralized, resembling GCC in 2000: RFC decision speed is slower than Python, Swift and Go, with nearly half of 2023 language RFCs still unresolved three years later and 75% of T-lang RFCs pending a year on; the Never type and Allocator API took 11 years to stabilize. External pressure is real at least five LLM-written Rust compilers exist, motivated by genuine pain points like hot-reload and build speed. He proposes encouraging toolchain forks rather than language forks, librarification (name resolution, macro expansion, MIR lowering as reusable libraries), custom lints and a formal spec, admitting it requires cultural change.",
+      "one_liner": "Rust 像 2000 年的 GCC：RFC 决策太慢给了 LLM 重写编译器空间，该 decentralize 工具链而不是语言",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/88d2f056.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "52372894",
+      "title": "Anthropic has a new remote browser in Claude",
+      "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude",
+      "source": {
+        "platform": "blog",
+        "author": "Martin Alderson",
+        "original_date": "2026-12-16"
+      },
+      "category": "agents",
+      "tags": [
+        "claude",
+        "browser-agents",
+        "anti-bot",
+        "web-bot-auth"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Martin Alderson 发现 Claude 悄悄上线远程浏览器，在 ProMaxUltra 套餐逐步放量，新增 browser_form_request 让 Claude 用用户凭据登录网站；重点在它会撞上什么：对多数网站来说客户的 agent 与爬虫攻击者长得一样，Claude 远程浏览器跑在美国 GCP 数据中心，IP 跨国与自动化特征会触发告警或登出，他查过的酒店预订网站几乎全部屏蔽自动化浏览器；agent 被挡住时不会告诉用户，只会换一家能访问的站，流量悄悄流走；Web Bot Auth 是方向但爬虫同样可以自己签名，住宅代理模式完全可能复制",
+      "summary_en": "Martin Alderson reports Claude quietly shipped a remote browser rolling out to Pro/Max/Ultra, with a Playwright-like toolset plus a browser_form_request tool that logs in with the user's own credentials (Anthropic says the agent can't see the password). The real issue is what it collides with: from most sites' perspective a customer's agent looks identical to scrapers and attackers; the browser runs in US GCP datacenters, and IP country jumps plus automation fingerprints trigger security alerts or logouts nearly every hotel-booking site he checked blocks automated browsers. Blocked agents don't tell the user, they silently switch to a reachable site, moving the traffic. Web Bot Auth is a direction but crawlers can sign too, and the residential-proxy pattern may replicate.",
+      "one_liner": "Claude 远程浏览器上线，撞上的问题是客户的 agent 与爬虫攻击者难以区分，被挡时流量悄悄流走",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/52372894.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ee9a46c1",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "source": {
+        "platform": "blog",
+        "author": "Simon Willison",
+        "original_date": "2026-12-13"
+      },
+      "category": "models",
+      "tags": [
+        "gpt-6.3-astra",
+        "video-generation",
+        "code-generation",
+        "3d-modeling"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Simon Willison 实测开放约 48 小时的 GPT-6.3 Astra，2D3D 动画与建模能力出乎意料；它做视频走代码路线：OpenAI 已停掉 Sora，Astra 先用 image_gen 生成六张三格连环画参考图，再为 30 秒视频专门写 1635 行 C++ 动画引擎，眼泪用流体模拟，旁白用 CMU Flite 合成，配乐用 Python 驱动 FluidSynth，Willison 称这是他用过第一个主动想写 C++ 的模型；另两个观察：ChatGPT 记忆悄悄注入了鹈鹕骑车基准上下文，以及 Astra 做游戏的统一审美说明模型输出在向某种平均值收敛",
+      "summary_en": "Simon Willison tests GPT-6.3 Astra about 48 hours after release and finds its 2D/3D animation and modeling surprisingly strong. The video path is code-first: with Sora discontinued, Astra generated six three-panel storyboard images via image_gen, then wrote a dedicated 1635-line C++ animation engine for a 30-second clip tears via fluid simulation, coins and bills fully code-generated, narration via CMU Flite, music via Python-driven FluidSynth. Willison calls it the first model he's used that actively wants to write C++. Side observations: ChatGPT memory silently injected his pelican-on-a-bicycle benchmark context, and a uniform aesthetic across Astra game projects suggests outputs converging toward some average.",
+      "one_liner": "GPT-6.3 Astra 用 1635 行 C++ 动画引擎做视频：不走生成模型路线，走代码路线",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ee9a46c1.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-17",
-  "total_entries": 3945
+  "total_entries": 3953
 }
