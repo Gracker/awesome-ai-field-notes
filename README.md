@@ -12,27 +12,27 @@
 - [re: Motivated Explanations](https://blog.jim-nielsen.com/2026/motivated-explanations) ⭐5 · 2026-12-15 — 如果数学不只是证明，软件也不只是代码：工程师的另一半工作是让人带着理解走
 - [You can have power over AI's presence in your life](https://www.anildash.com/2026/12/15/power-over-ai-in-your-life) ⭐5 · 2026-12-15 — AI侵入不是不可避免：EFF的Just the Links把搜索结果变回一串链接，替代品才是真杠杆
 - [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt) ⭐5 · 2026-12-15 — AI攻击平台把低级别问题串成链，专打没人管的边缘系统，技术债成了新前提崩塌点
-- [We're in the middle of the AI gold rush. Here's how to get rich from it.](https://x.com/DotComParker/status/2132534797230829933) ⭐5 · 2026-12-14 — AI淘金潮里别挖金卖铲子：七条服务路径各配案例，数字存疑但先做演示再收钱这条是真的
-- [How Can I Prove This Wasn't Written by an LLM?](https://matduggan.com/how-can-i-prove-this-wasnt-written-by-an-llm) ⭐5 · 2026-12-14 — 被误判为LLM垃圾后，他给每篇文章做了公开改写留痕，把口水仗变成可自查的证据
+- [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122) ⭐4 · 2026-12-15 — 区分具身 agent 递归自我改进中的可泛化能力增长与单任务轨迹记忆
+- [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](https://arxiv.org/abs/2612.25039) ⭐4 · 2026-12-15 — 为宿主 harness 内的记忆插件给出消息出现定义与存储审计，证明不丢消息也不留静默副本
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 681 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 913 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| 模型与实验室 | 683 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 916 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
 | AI 编程 | 493 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
-| 基础设施 | 284 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
+| 基础设施 | 285 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 365 | AI 产品、大厂战略、融资、监管、市场结构。 |
-| 研究与学习 | 181 | 论文、课程、提示工程、长文、方法论。 |
+| 研究与学习 | 182 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 244 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 3938
-- 公开展示卡片: 3161
-- 有全文内容: 3028
-- 最近 7 天信号: 124
+- 原始条目: 3945
+- 公开展示卡片: 3168
+- 有全文内容: 3035
+- 最近 7 天信号: 131
 - 输出目录: `dist/`
 
 ## 热门标签

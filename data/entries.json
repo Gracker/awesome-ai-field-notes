@@ -121654,8 +121654,218 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "984d27a7",
+      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.25069",
+      "source": {
+        "platform": "arxiv",
+        "author": "Wei Sun",
+        "original_date": "2026-12-15"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-harness",
+        "runtime-optimization",
+        "tool-invocation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "提出 AnchorOpt 框架，把 agent harness 中的运行时优化（工具调用，持久状态修改，错误恢复）当作结构化联合优化问题处理；论文指出干预点位置决定可观察与可执行的内容，信号与策略必须协同设计，且局部修改会通过下游轨迹互相影响，为 harness 工程从手工调参走向系统化优化提供路径",
+      "summary_en": "Introduces AnchorOpt, a framework treating consequential agent-harness runtime decisions (tool invocation, persistent-state modification, error recovery) as a structured joint-optimization problem. Intervention placement determines what can be observed and executed; signals and policies must be co-designed, and local modifications interact through downstream trajectories.",
+      "one_liner": "把 agent harness 的运行时决策（工具调用，状态修改，错误恢复）当作结构化联合优化问题处理",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/984d27a7.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c5bdc8f9",
+      "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+      "url": "https://arxiv.org/abs/2612.25039",
+      "source": {
+        "platform": "arxiv",
+        "author": "Andrew Ryan",
+        "original_date": "2026-12-15"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-memory",
+        "audit",
+        "lossless-context"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Agent harness 中的记忆插件并不拥有完整对话记录：宿主会重放，重试，合并与重启会话；论文给出消息出现（occurrence）的形式化定义，并对插件存储对照宿主 transcript 做审计，以证明插件既不丢消息也不留静默副本，以 Hermes 的 LCM-X 插件为例落地该契约，为 agent 记忆系统的无损性提供可验证标准",
+      "summary_en": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. The paper defines one message occurrence formally and audits the plugin store against the host transcript, proving no message is lost and no silent copy is stored, instantiated as the LCM-X Lossless Context Management plugin for Hermes.",
+      "one_liner": "为宿主 harness 内的记忆插件给出消息出现定义与存储审计，证明不丢消息也不留静默副本",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c5bdc8f9.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "3d15ce32",
+      "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+      "url": "https://arxiv.org/abs/2612.25122",
+      "source": {
+        "platform": "arxiv",
+        "author": "Weiye Hu",
+        "original_date": "2026-12-15"
+      },
+      "category": "agents",
+      "tags": [
+        "benchmark",
+        "recursive-self-improvement",
+        "embodied-agents"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "针对具身 agent 的递归自我改进（RSI），基准强调反复练习同一任务的成功率上升可能只是轨迹记忆而非可泛化能力；RoboRSIBench 通过多任务与扰动设置区分可迁移的能力增长与单任务过拟合，为评估自我改进 agent 提供更严格的标尺",
+      "summary_en": "Foundation models enable embodied agents to improve by iteratively refining their own code, skills, or memory (recursive self-improvement). RoboRSIBench separates transferable capability growth from single-task trajectory memorization: rising success on a repeatedly practiced task can reflect narrow memorization rather than generalizable competence.",
+      "one_liner": "区分具身 agent 递归自我改进中的可泛化能力增长与单任务轨迹记忆",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/3d15ce32.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "009fd3b1",
+      "title": "Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models",
+      "url": "https://arxiv.org/abs/2612.25092",
+      "source": {
+        "platform": "arxiv",
+        "author": "Anastasiia Barkina",
+        "original_date": "2026-12-15"
+      },
+      "category": "models",
+      "tags": [
+        "tokenization",
+        "optimization",
+        "training-dynamics"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "在小型 GPT-2（TinyStories 与 WikiText-103）上检验 token 频率失衡是否解释 AdamW 对 SGD 的优势；论文指出按固定词汇占比定义稀有 token 会选出差异极大的出现份额，改用五种常见出现份额上限后，tokenizer 选择显著改变实测的 SGD 与 AdamW 验证损失差距",
+      "summary_en": "Examines whether token-frequency imbalance explains AdamW's advantage over SGD in language modeling, using a small GPT-2 model on TinyStories and WikiText-103. Defining rare tokens as a fixed fraction of the vocabulary selects very different shares of token occurrences; under five common occurrence-share limits, tokenizer choice measurably changes the SGD-minus-AdamW validation-loss gap.",
+      "one_liner": "实测 tokenizer 选择如何改变小型语言模型中 SGD 与 AdamW 的验证损失差距",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/009fd3b1.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "39f090d5",
+      "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+      "url": "https://arxiv.org/abs/2612.25078",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yasmin Moslem",
+        "original_date": "2026-12-15"
+      },
+      "category": "infra",
+      "tags": [
+        "serving",
+        "latency-estimation",
+        "hardware-selection"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "为未见过的 GPU 与模型估计 LLM 推理延迟：论文量化当 GPU，模型或部署配置偏离训练数据时 TPOT（每输出 token 时间）预测误差的变化，并测量在目标 GPU 上做一次实测能带来多大改善，为 serving 硬件选型提供误差边界与校准方法",
+      "summary_en": "Investigates how the error of LLM serving latency estimates changes when the GPU, model, or deployment configuration differs from the training data, predicting time per output token (TPOT). Measures how much one measured run on the target GPU improves the estimates, giving error bounds and a calibration method for serving hardware selection.",
+      "one_liner": "量化 GPU，模型或配置偏离训练数据时 LLM serving 延迟预测的误差与校准收益",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/39f090d5.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2ebf6595",
+      "title": "Oblivion-Resistant Continual Model Merging via Streaming Subspace Tracking",
+      "url": "https://arxiv.org/abs/2612.25108",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuxin Wu",
+        "original_date": "2026-12-15"
+      },
+      "category": "models",
+      "tags": [
+        "model-merging",
+        "continual-learning",
+        "streaming"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "流式持续合并多个任务模型时，早期任务的准确率常随后续合并而崩塌（task oblivion）；论文提出基于流式子空间追踪的遗忘抵抗合并方法，在保持合并模型整体性能的同时缓解早期任务遗忘，属于持续学习与模型合并交叉方向的最新进展",
+      "summary_en": "Continual model merging combines task-specific models in a streaming manner, but existing methods suffer from task oblivion: accuracy on early arrivals collapses as later models are merged. The paper proposes an oblivion-resistant merging method based on streaming subspace tracking that preserves overall merged-model performance.",
+      "one_liner": "用流式子空间追踪做遗忘抵抗的持续模型合并，缓解早期任务准确率崩塌",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/2ebf6595.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9a40798f",
+      "title": "The Case for Machine Cognition",
+      "url": "https://arxiv.org/abs/2612.25135",
+      "source": {
+        "platform": "arxiv",
+        "author": "Adrian de Wynter",
+        "original_date": "2026-12-15"
+      },
+      "category": "learning",
+      "tags": [
+        "position-paper",
+        "machine-cognition",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "立场论文：学习型 AI 系统展现出类比，规划与表面心智理论等值得认知描述的能力，同时又出现人类不会有的失败；作者梳理机器学习，心理学，神经科学，语言学与哲学的研究如何缺乏可比的方法与证据标准，主张为机器认知研究建立统一评估框架",
+      "summary_en": "Position paper: learnt artificial systems display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures no human or animal would show. Research spans ML, psychology, neuroscience, linguistics and philosophy, each with its own methods and standards of evidence, making findings hard to compare; the authors call for a unified framework for machine cognition research.",
+      "one_liner": "主张为机器认知研究建立统一的方法与证据标准，连接 ML 与认知科学",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/9a40798f.md",
+      "images": [],
+      "added_date": "2026-12-17",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-16",
-  "total_entries": 3938
+  "last_updated": "2026-12-17",
+  "total_entries": 3945
 }
