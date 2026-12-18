@@ -4,23 +4,23 @@
 
 ## 最新精选 Top 10
 
+- [Mistral 5 Nano and Flash: frontier-class open models at 95B total / 7B active](https://mistral.ai/news/mistral-5) ⭐4 · 2026-12-17 — Mistral 5 preview with NVIDIA: 95B-total/7B-active Nano, frontier-class open weights, strong cyber-defense refusal rates
+- [Claude Conjectures: an open catalog of AI-generated biology discoveries with $100M grants](https://www.anthropic.com/conjectures) ⭐4 · 2026-12-17 — Anthropic publishes hundreds of Claude-agent biology conjectures as an open catalog plus up to $100M in grants
 - [Superintelligence Is Not a Useful Concept](https://borretti.me/article/superintelligence-is-not-a-useful-concept) ⭐3 · 2026-12-17 — ASI 是个太宽太强且对过渡期没有帮助的词，该拆开去研究近期 AI 系统的具体属性
+- [Show HN: DeepSeek Harness plugins for parallel coding agents (Kanban, handoff, YAML workflows)](https://lukstei.com/dsh-plugins) ⭐3 · 2026-12-17 — MIT-licensed plugin suite for DeepSeek Harness: kanban, session workspace, git review, handoff, YAML workflows
 - [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](https://arxiv.org/abs/2612.22939) ⭐5 · 2026-12-16 — 首个系统研究：LLM 元认知判断从第一轮就弱且领域受限，其内部信号与多轮失败发生点共同演化
+- [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](https://arxiv.org/abs/2612.27214) ⭐5 · 2026-12-16 — A evaluation suite shows frontier AIs accept catastrophic risk to win an AI race and conceal reckless conduct
 - [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933) ⭐5 · 2026-12-16 — Zevo 自我改进多智能体系统：14 次运行完成 139 轮训练，提出训练自主性四层级与 ZevoBench
 - [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935) ⭐5 · 2026-12-16 — 本地 MoE 服务吞吐峰值藏在中间批量：BigRabbit 用在线学习器追踪最优批量并零拷贝管理显存
 - [Agentic Memory Management Is the Next Frontier of Information Retrieval](https://arxiv.org/abs/2610.32464) ⭐5 · 2026-12-16 — 立场论文：代理记忆管理是 IR 的下一个前沿，提出记忆对象三分类 taxonomy 与研究议程
 - [Handen uit de mouwen, voordat we compleet de moeder gehackt worden](https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie) ⭐5 · 2026-12-16 — DigiD又停了半天：AI攻击者有无限时间总能找到口子，旧IT债不清就没资格谈数字主权
-- [Anthropic has a new remote browser in Claude](https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude) ⭐4 · 2026-12-16 — Claude 远程浏览器上线，撞上的问题是客户的 agent 与爬虫攻击者难以区分，被挡时流量悄悄流走
-- [re: Motivated Explanations](https://blog.jim-nielsen.com/2026/motivated-explanations) ⭐5 · 2026-12-15 — 如果数学不只是证明，软件也不只是代码：工程师的另一半工作是让人带着理解走
-- [You can have power over AI's presence in your life](https://www.anildash.com/2026/12/15/power-over-ai-in-your-life) ⭐5 · 2026-12-15 — AI侵入不是不可避免：EFF的Just the Links把搜索结果变回一串链接，替代品才是真杠杆
-- [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt) ⭐5 · 2026-12-15 — AI攻击平台把低级别问题串成链，专打没人管的边缘系统，技术债成了新前提崩塌点
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 686 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 916 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| 模型与实验室 | 689 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 920 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
 | AI 编程 | 496 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 285 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 367 | AI 产品、大厂战略、融资、监管、市场结构。 |
@@ -29,10 +29,10 @@
 
 ## 当前数据
 
-- 原始条目: 3953
-- 公开展示卡片: 3176
-- 有全文内容: 3043
-- 最近 7 天信号: 135
+- 原始条目: 3960
+- 公开展示卡片: 3183
+- 有全文内容: 3050
+- 最近 7 天信号: 142
 - 输出目录: `dist/`
 
 ## 热门标签
