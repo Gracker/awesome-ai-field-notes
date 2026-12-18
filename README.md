@@ -13,7 +13,7 @@
 - [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933) ⭐5 · 2026-12-16 — Zevo 自我改进多智能体系统：14 次运行完成 139 轮训练，提出训练自主性四层级与 ZevoBench
 - [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935) ⭐5 · 2026-12-16 — 本地 MoE 服务吞吐峰值藏在中间批量：BigRabbit 用在线学习器追踪最优批量并零拷贝管理显存
 - [Agentic Memory Management Is the Next Frontier of Information Retrieval](https://arxiv.org/abs/2610.32464) ⭐5 · 2026-12-16 — 立场论文：代理记忆管理是 IR 的下一个前沿，提出记忆对象三分类 taxonomy 与研究议程
-- [Handen uit de mouwen, voordat we compleet de moeder gehackt worden](https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie) ⭐5 · 2026-12-16 — DigiD又停了半天：AI攻击者有无限时间总能找到口子，旧IT债不清就没资格谈数字主权
+- [Rethinking Claude Code best practices: setup over prompts for long-running sessions](https://claude.dev/blog/rethinking-claude-code-best-practices) ⭐5 · 2026-12-16 — Anthropic playbook: Claude Code best practices moved from prompt writing to a layered secure setup for long autonomous sessions
 
 ## 频道导航
 
@@ -21,7 +21,7 @@
 |---|---:|---|
 | 模型与实验室 | 689 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
 | Agent 与自动化 | 920 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 496 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| AI 编程 | 497 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 285 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 367 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 182 | 论文、课程、提示工程、长文、方法论。 |
@@ -29,15 +29,15 @@
 
 ## 当前数据
 
-- 原始条目: 3960
-- 公开展示卡片: 3183
-- 有全文内容: 3050
-- 最近 7 天信号: 142
+- 原始条目: 3961
+- 公开展示卡片: 3184
+- 有全文内容: 3051
+- 最近 7 天信号: 143
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `openai`, `agents`, `coding-agents`, `multi-agent`, `claude-code`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `codex`, `prompt-injection`
+`arxiv`, `benchmark`, `evaluation`, `openai`, `agents`, `coding-agents`, `claude-code`, `multi-agent`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `codex`, `prompt-injection`
 
 ## 自动化约定
 

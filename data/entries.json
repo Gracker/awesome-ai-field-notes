@@ -122329,8 +122329,42 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "85e47d5f",
+      "title": "Rethinking Claude Code best practices: setup over prompts for long-running sessions",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+      "source": {
+        "platform": "blog",
+        "author": "Lydia Hallie (Anthropic)",
+        "original_date": "2026-12-16"
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "agent-harness",
+        "best-practices",
+        "auto-mode",
+        "sandboxing"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Lydia Hallie 长文：Claude Code 最佳实践的主轴已从写好 prompt 转移到搭好 setup；模型已能长时间自主运行，重点变成让长会话安全且产出能通过你自己的检查；层次包括删掉多余指令，让 auto mode 自动批准命令，为不可撤销操作设 deny 规则（deny 先于分类器但只做文本匹配）；命令放进沙箱且沙箱不是安全边界，长会话跑云端，用 Stop hook 以 exit 2 把失败检查拉回，每个 PR 跑同一套 CI，让 Claude 先审 PR，再用一个会话编排其它会话；受控实验：人工干预降至 13.6%，处理率达 89%（n=1053）",
+      "summary_en": "Anthropic's Lydia Hallie published a long playbook arguing that Claude Code best practices have shifted from prompt craft to session setup. Models now run autonomously for hours, so the goal is making long sessions secure and ensuring code passes your own checks. The layered setup: remove unnecessary instructions; let auto mode approve commands; set deny rules for irreversible actions (deny runs before the safety classifier but matches text only); run commands in sandboxes while treating sandboxes as not a security boundary; run long sessions in the cloud; enforce checks in a Stop hook that returns exit code 2 to loop the session back; run the same CI on every PR; let Claude review PRs first; and have one session orchestrate the others. It cites an internal controlled test: manual interventions dropped to 13.6%, auto mode's handled rate 89% (n=1053).",
+      "one_liner": "Anthropic playbook: Claude Code best practices moved from prompt writing to a layered secure setup for long autonomous sessions",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/85e47d5f.md",
+      "images": [],
+      "added_date": "2026-12-18",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "98485e87"
+      ]
     }
   ],
   "last_updated": "2026-12-18",
-  "total_entries": 3960
+  "total_entries": 3961
 }
