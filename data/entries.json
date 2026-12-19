@@ -122363,8 +122363,160 @@
       "related": [
         "98485e87"
       ]
+    },
+    {
+      "id": "56012748",
+      "title": "HarnessRisk: A Lifecycle-Oriented Benchmark for Agent Harness Safety",
+      "url": "https://arxiv.org/abs/2608.17597",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yajing Bai, Jinhao Duan, Jie Peng, Xianfeng Wu, Sijia Liu, Song Wang, Tianlong Chen",
+        "original_date": "2026-08-18"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-harness",
+        "safety",
+        "benchmark",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "该论文提出 HarnessRisk，一个面向 agent harness 安全的生命周期基准；现有安全基准只覆盖单一攻击机制或少数运行场景，难以比较不同 harness 职责下的安全失效差异；HarnessRisk 把工具，扩展，持久状态，权限和外部动作纳入统一评测，用于定位安全失效在 harness 生命周期中的来源",
+      "summary_en": "Large language models are increasingly deployed through agent harnesses that manage tools, extensions, persistent state, permissions, and external actions. Existing safety benchmarks target individual attack mechanisms or limited operational settings, making cross-responsibility comparison hard. HarnessRisk is a lifecycle-oriented benchmark organizing harness safety into six phases: configuration, capability extension, runtime operation, state persistence, action control, and incident recovery. It has 128 sandboxed cases pairing benign objectives with adversarial instructions in untrusted workflow artifacts. Across three harnesses, six models, and 14 configurations, attack success ranges from 12.6% to 80.9% while utility stays between 75.0% and 97.6%. Harness configuration is the most vulnerable phase, and explicit risk recognition does not reliably lead to safe action.",
+      "one_liner": "HarnessRisk 生命周期基准统一评测 agent harness 的工具，权限，状态与外部动作安全失效",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/56012748.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c4eab978",
+      "title": "Self-Harness: Harnesses That Improve Themselves",
+      "url": "https://arxiv.org/abs/2606.09498",
+      "source": {
+        "platform": "arxiv",
+        "author": "Hangfan Zhang, Shao Zhang, Kangcong Li, Chen Zhang, Yang Chen, Yiqun Zhang, Lei Bai, Shuyue Hu",
+        "original_date": "2026-06-08"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-harness",
+        "self-improvement",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM agent 性能由基座模型与 harness 共同决定，而 harness 设计高度依赖模型行为，仍主要靠人类专家手工完成，扩展性差；论文提出 Self-Harness 框架，让 harness 自动自我改进，以适应日益多样化的模型，降低人工设计成本并提升 agent 表现",
+      "summary_en": "The performance of LLM-based agents is jointly shaped by base models and the harnesses that mediate environment interaction. Harness design is inherently model-specific yet still mostly done by human experts, which scales poorly. Self-Harness is a paradigm where an LLM agent improves its own operating harness without human engineers or stronger external agents, via an iterative loop of Weakness Mining from execution traces, Harness Proposal generating minimal modifications, and Proposal Validation with regression testing. Instantiated on Terminal-Bench-2.0, SWE-bench Verified, and AppWorld with MiniMax M2.5, Qwen3.5-35B-A3B, and GLM-5, every final harness improves held-in and held-out pass rates across all nine model-benchmark combinations, with relative gains up to 132%.",
+      "one_liner": "Self-Harness 让 agent harness 自动自我改进，替代依赖专家的手工设计",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/c4eab978.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d5d17b57",
+      "title": "AutoHarness: improving LLM agents by automatically synthesizing a code harness",
+      "url": "https://arxiv.org/abs/2603.03329",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xinghua Lou, Miguel Lzaro-Gredilla, Antoine Dedieu, Carter Wendelken, Wolfgang Lehrach, Kevin P....",
+        "original_date": "2026-02-10"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-harness",
+        "tooling",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM 作为 agent 时常执行环境严格禁止的动作，例如 Kaggle GameArena 国际象棋比赛中 78% 的 Gemini-2.5-Flash 失败源于非法走子；论文提出 AutoHarness，自动为任务合成代码 harness，约束模型动作空间，减少非法操作带来的失败，免去人工编写 harness 的成本",
+      "summary_en": "When used as agents, language models often attempt actions strictly prohibited by the environment; in the Kaggle GameArena chess competition, 78% of Gemini-2.5-Flash losses were attributed to illegal moves. This paper shows Gemini-2.5-Flash can automatically synthesize a code harness preventing such failures, using a few rounds of iterative refinement with environment feedback. The harness eliminates all illegal moves across 145 TextArena games, letting the smaller Flash model outperform Gemini-2.5-Pro. Pushed further, the model generates an entire policy in code, removing the LLM from decision time; the resulting code-policy beats Gemini-2.5-Pro and GPT-5.2-High on 16 TextArena 1-player games while being more cost effective.",
+      "one_liner": "AutoHarness 自动合成代码 harness，约束 agent 动作空间并减少非法操作失败",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/d5d17b57.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1afeb1c4",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "https://arxiv.org/abs/2612.29424",
+      "source": {
+        "platform": "arxiv",
+        "author": "Qingle Liu, Chunyu Liu, Wenyi Li, Deyao Hong, Yong Yan, Kaicheng Yang, Kaituo Feng, Mingju Gao, Zhen...",
+        "original_date": "2026-12-17"
+      },
+      "category": "agents",
+      "tags": [
+        "benchmark",
+        "video",
+        "agents",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "真实视频制作要求 agent 完成理解原始多模态素材，规划剪辑，调用代码或剪辑工具，渲染成片的完整闭环；现有基准只测孤立视觉子任务，短片段扩散编辑或文本代理；论文发布 FrontierCutBench，包含跨 9 个类别的 225 个真实任务，端到端评测专业视频剪辑与创作 agent",
+      "summary_en": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks isolate visual subtasks, short-clip diffusion edits, or text-only proxies. FrontierCutBench is an end-to-end benchmark of 225 real-world tasks across 9 categories, spanning everyday post-production on short-to-long audiovisual footage plus frontier Code2Video and programmatic creation. Tasks span three tiers of ground-truth determinacy: L1 deterministic, L2 reference-guided, and L3 open-ended rubrics. Across 13 evaluated agents no system reaches 60/100; Manus 2.0 ranks first, followed by GPT-6.3-astra and Gemini 4 Neon, and programmatic creation consistently outpaces real-footage post-production, exposing spatiotemporal precision and narrative control as decisive bottlenecks.",
+      "one_liner": "FrontierCutBench 用 225 个真实任务端到端评测视频剪辑 agent 的完整制作闭环",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1afeb1c4.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "5c17a19d",
+      "title": "Executable annotations of SAE features",
+      "url": "https://arxiv.org/abs/2612.29416",
+      "source": {
+        "platform": "arxiv",
+        "author": "Aditya N. Singh",
+        "original_date": "2026-12-17"
+      },
+      "category": "learning",
+      "tags": [
+        "interpretability",
+        "sae",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "SAE 特征在实践中通过文字描述使用，但特征触发率约在十万分之几的量级，而描述通常按均衡准确率评估；按自然发生率重评后，描述的 F1 跌至 0.01 到 0.05，且描述的概念比特征真实触发普遍性高 40 到 200 倍；论文转向可执行形式的特征标注，让描述在实际发生率下可直接验证",
+      "summary_en": "Sparse autoencoder features are used in practice through their descriptions, yet while features fire at a prevalence around 1e-4, descriptions are evaluated on balanced accuracy. At natural prevalence, descriptions collapse to 0.01-0.05 F1 and describe concepts 40-200x more prevalent. Annotation of a feature is shown equivalent to learning a Boolean function over the one-hot encoding of a token and its context. They annotate every feature of three GemmaScope dictionaries with a monotone linear threshold function over (offset, token) literals, evaluated as per-token detectors on held-out text; annotations outscore LLM descriptions by 5-24x at natural prevalence, resolve dictionary strata balanced evaluation cannot distinguish, and recover known protein structural motifs. 147k features annotated in 7 hours on one node, no LLM in the pipeline.",
+      "one_liner": "SAE 特征描述在真实发生率下失效，executable annotations 让标注可执行可验证",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/5c17a19d.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-18",
-  "total_entries": 3961
+  "last_updated": "2026-12-19",
+  "total_entries": 3966
 }
