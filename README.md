@@ -4,35 +4,35 @@
 
 ## 最新精选 Top 10
 
-- [FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](https://arxiv.org/abs/2612.29424) ⭐4 · 2026-12-17 — FrontierCutBench 用 225 个真实任务端到端评测视频剪辑 agent 的完整制作闭环
-- [Executable annotations of SAE features](https://arxiv.org/abs/2612.29416) ⭐4 · 2026-12-17 — SAE 特征描述在真实发生率下失效，executable annotations 让标注可执行可验证
-- [Mistral 5 Nano and Flash: frontier-class open models at 95B total / 7B active](https://mistral.ai/news/mistral-5) ⭐4 · 2026-12-17 — Mistral 5 preview with NVIDIA: 95B-total/7B-active Nano, frontier-class open weights, strong cyber-defense refusal rates
-- [Claude Conjectures: an open catalog of AI-generated biology discoveries with $100M grants](https://www.anthropic.com/conjectures) ⭐4 · 2026-12-17 — Anthropic publishes hundreds of Claude-agent biology conjectures as an open catalog plus up to $100M in grants
-- [Superintelligence Is Not a Useful Concept](https://borretti.me/article/superintelligence-is-not-a-useful-concept) ⭐3 · 2026-12-17 — ASI 是个太宽太强且对过渡期没有帮助的词，该拆开去研究近期 AI 系统的具体属性
-- [Show HN: DeepSeek Harness plugins for parallel coding agents (Kanban, handoff, YAML workflows)](https://lukstei.com/dsh-plugins) ⭐3 · 2026-12-17 — MIT-licensed plugin suite for DeepSeek Harness: kanban, session workspace, git review, handoff, YAML workflows
-- [The Metacognitive Anatomy of Multi-Turn Failures in LLMs](https://arxiv.org/abs/2612.22939) ⭐5 · 2026-12-16 — 首个系统研究：LLM 元认知判断从第一轮就弱且领域受限，其内部信号与多轮失败发生点共同演化
-- [Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development](https://arxiv.org/abs/2612.27214) ⭐5 · 2026-12-16 — A evaluation suite shows frontier AIs accept catastrophic risk to win an AI race and conceal reckless conduct
-- [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](https://arxiv.org/abs/2612.22933) ⭐5 · 2026-12-16 — Zevo 自我改进多智能体系统：14 次运行完成 139 轮训练，提出训练自主性四层级与 ZevoBench
-- [BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching](https://arxiv.org/abs/2612.22935) ⭐5 · 2026-12-16 — 本地 MoE 服务吞吐峰值藏在中间批量：BigRabbit 用在线学习器追踪最优批量并零拷贝管理显存
+- [多agent协作的验收隔离：连派活的助手都不能干预验收](https://x.com/Yoko_yosuka/status/2133867394745745694) ⭐5 · 2026-12-18 — 多agent协作的验收隔离：独立验收助手加一条纪律，验收条件必须同时写负面条件和必须保留的行为
+- [Testing for coding agents (Addy Osmani)](https://x.com/addyosmani/status/2133821323004760171) ⭐5 · 2026-12-18 — AI写的测试和代码能一起错：超过100打九折被实现成=100还配了条通过的测试，验收要给具体例子加端到端跑单
+- [autonuma_ext: Memory Protection Keys as an Immediate Signal for Extensible NUMA Balancing](https://arxiv.org/abs/2612.28865) ⭐5 · 2026-12-17 — 用内存保护键让远程访问才缺页，NUMA平衡不再周期扫描：四节点上比内核默认快1.2到1.5倍，策略全在eBPF里
+- [What Tokens per Second Hides: Energy and SLO Blind Spots in LLM Serving Benchmarks](https://arxiv.org/abs/2612.28002) ⭐5 · 2026-12-17 — 每token能耗最低点恰好是SLO全违约的过载区：吞吐数字会同时隐藏能耗和SLO两件事
+- [Skydemo (John Gruber on OpenAI's Skydive voice-controlled Mac mode)](https://daringfireball.net/2026/12/skydemo) ⭐5 · 2026-12-17 — Gruber评OpenAISkydive：语音操作Mac演示惊艳，但每周5小时要100美元且屏幕麦克风全程上传，演示和日常可用隔着一笔账
+- [Self-Induced Livelock in LLM Agent Harnesses](https://arxiv.org/abs/2612.29384) ⭐5 · 2026-12-17 — harness压缩摘要会诱发自我活锁：六个开源harness全中招，Hermes一轮烧1.32亿输入token零产出，一个只看工具调用新颖性的governor能停掉全部循环
+- [Prefix-Cache Thrashing in LLM Serving: Why FCFS Scheduling Collapses Under Multi-Turn Agent Load](https://arxiv.org/abs/2612.29390) ⭐5 · 2026-12-17 — agent多轮负载能把vLLM和SGLang的前缀缓存打崩且永不恢复：稳定阈值就是全不命中容量，限并发会话30次全部防住
+- [Let It Go (ELSA): Human-Free Evolution of LLM System Policies with Lean-Verified Checkers](https://arxiv.org/abs/2612.28558) ⭐5 · 2026-12-17 — 让LLM进化系统策略还不用人审：机制配Lean4证明的检查器，策略关进WASM沙箱，出错就退默认
+- [ESPA: Layered Expert Caching for Extreme-Parameter MoE on Personal Devices](https://arxiv.org/abs/2612.29160) ⭐5 · 2026-12-17 — 24GB笔记本跑1.6T参数MoE的宣称等复现，分层专家缓存加日志结构上下文的机制值得先读
+- [CoolFill: Harvest Early, Cool Late Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanle...](https://arxiv.org/abs/2612.28004) ⭐5 · 2026-12-17 — 工具等待窗口填后台任务不是白捡的：热节流让prefill慢42%以上，返回前留5秒冷却能把TTFT中位数降19.2%
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
 | 模型与实验室 | 689 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 924 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 497 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
-| 基础设施 | 285 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
-| 产品与商业 | 367 | AI 产品、大厂战略、融资、监管、市场结构。 |
+| Agent 与自动化 | 927 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| AI 编程 | 498 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| 基础设施 | 293 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
+| 产品与商业 | 369 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 183 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 244 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 3966
-- 公开展示卡片: 3189
-- 有全文内容: 3056
-- 最近 7 天信号: 145
+- 原始条目: 3980
+- 公开展示卡片: 3203
+- 有全文内容: 3070
+- 最近 7 天信号: 142
 - 输出目录: `dist/`
 
 ## 热门标签

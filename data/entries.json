@@ -122515,8 +122515,426 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "c95f4427",
+      "title": "CoolFill: Harvest Early, Cool Late Thermal-Aware LLM Co-Serving for Tool-Calling Agents on Fanless Devices",
+      "url": "https://arxiv.org/abs/2612.28004",
+      "source": {
+        "platform": "arxiv",
+        "author": "Difan Tan, Hua Wang, Changlin Wan, Ke Zhou (HUST)",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "无风扇设备上，本地codingagent等待工具返回时GPU会空出几秒到几十秒，推理引擎顺手把后台任务（文档摘要代码库索引记忆整理）塞进去看似白捡算力华中科大12月17日的CoolFill量化了代价：M4MacBookAir（24GB，4-bitQwen2.5-7B）回放68步coding轨迹加56个后台任务，全部填满让后台交付延迟从1824秒降到643秒，但前台工具返回后的首token时间从3.71秒涨到5.26秒（+41.5%），其中72%发生在GPU交还之后，根源是热节流：",
+      "summary_en": "CoolFill(HUST,Dec17)studiesafanlessM4MacBookAir(24GB,4-bitQwen2.5-7B)replayinga68-stepcodingtracewith56backgroundtasks(summaries,codebaseindexing,memoryconsolidation)backfilledintoGPUidlewindowsduringtoolwaits.Fullbackfillcutsbackgrounddeliverylatencyfrom1824sto643sbutraisesPost-ToolTTFTfrom3.71sto5.26s(+41.5%);72%ofthatcostoccursaftertheGPUishandedback,drivenbythermalthrottling:sustainedprefillclocksdrop1437-972MHz,compute-boundprefillslows42-47%whiledecodeonly20-26%.Aconcreterecoveryeffect:after5sidle,dietemponlyfalls72.4-66.5C,yetnextprefillservicetimedrops5.35-3.27s(closetoa120srest),while10-15sidlesregressto4.19/3.97sduetoconservativewakeclocks(969-1027MHz);therecoveryexpiresin20-60sofdecode.CoolFillisauser-spacelayeronMLXwiththreeparts:atool-return-timepredictor(conditionalfusionoverhistoricalsurvivaltableskeyedbycommandskeleton/binary/subcommand),aspeedsensorthatconvertsafixed-pos",
+      "one_liner": "工具等待窗口填后台任务不是白捡的：热节流让prefill慢42%以上，返回前留5秒冷却能把TTFT中位数降19.2%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/c95f4427.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "20b5bffd",
+      "title": "ARGUS: Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+      "url": "https://arxiv.org/abs/2612.27983",
+      "source": {
+        "platform": "arxiv",
+        "author": "Minyoung Go, Taehyeong Park, MinJae Suh, Soeun Uhm, Jinkyu Lee, Yongjun Park (Yonsei)",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "手机上LLM和游戏同时跑总有一方要让延世大学12月17日的ARGUS先给了数字：GalaxyS25（骁龙8Elite，12GB，关swap）跑Qwen2.5-1.5B同时开PUBGMobile，游戏帧率从90掉到28FPS，LLM解码从107涨到373ms/token；llama.cpp这类引擎用固定策略，不知道旁边还有谁背景是上下文变长后decode成本从读权重转到读KVcache，压KV能同时省统一内存和注意力计算，但没有一个策略在所有任务上最好：BFCL在25%预算下最好的策略也比不压低42到61个点，这类请求根本不该压ARGUS分两层：",
+      "summary_en": "ARGUS(Yonsei,Dec17)quantifiesLLM-vs-gamecontentiononaGalaxyS25(Snapdragon8Elite,12GB,swapoff):runningQwen2.5-1.5BalongsidePUBGMobiledropsthegamefrom90to28FPSandLLMdecoderises107-373ms/token;fixed-strategyengineslikellama.cppdon'tknowanyoneelseisrunning.Context:ascontextsgrow,decodecostshiftsfromreadingweightstoreadingKVcache,socompressingKVsavesbothunifiedmemoryandattentioncomputebutnosinglestrategywinseverywhere(H2Oloseskey-retrievalbitsonRULER,SnapKV/AdaKVhurtBFCLtoolcalling,PyramidKVis34pointsbelowbestonMBPP;at25%budgetthebeststrategyisstill42-61pointsbelowno-compressiononBFCLsuchrequestsshouldn'tbecompressedatall).ARGUShastwolayers.Enginelayer:QCF(QualityCostFunction)keepsthelastN=16positions'queriesandattentionoutputsperlayer,appliescandidatestrategiestotheKVcacheandrecomputesonlythoseattentionrows(noFFN/LMhead,W_oreplacedbyrank-d/256SVD),pickingthesmallestrelativel2perturbationwith",
+      "one_liner": "手机上LLM挤掉游戏帧率的账算清了：QCF花一次decode前向0.77倍的FLOPs预测压缩质量，8K上下文PUBG从37.5回到89.1FPS",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/20b5bffd.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1f88cf63",
+      "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+      "url": "https://arxiv.org/abs/2612.26032",
+      "source": {
+        "platform": "arxiv",
+        "author": "Chihun Choi, Jungyoon Shin, Sangeun Oh, Hyosu Kim, Sunjae Lee (Korea Univ/Central Univ/SKKU)",
+        "original_date": "2026-12-16"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "agents",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "手机上跑GUIagent到底慢在哪？高丽大学等12月16日的BlinkAgent先在GalaxyS26Ultra上量了现有端侧agent：NPU跑UI-TARS-2BScaleCUA-3BInfiGUI-R1-3B，两步的简单任务要26.1到32.5秒，复杂任务到95.2秒，模型推理至少占79.6%；中等和难任务里解码占59.7%（NPU对prefill加速39倍对decode只有1.14倍），prefill这边1080x2400截图加历史截图平均5646个视觉token占输入88.5%他们看ScaleCUA-3B在3778个点击步骤上的注意力：",
+      "summary_en": "BlinkAgent(KoreaU.etal.,Dec16)measureswhereon-deviceGUIagentslosetime:onaGalaxyS26Ultra,NPU-runningUI-TARS-2B/ScaleCUA-3B/InfiGUI-R1-3Bneed26.1-32.5sforsimpletwo-steptasksandupto95.2sforhardones,withmodelinferenceatleast79.6%ofit;decodeis59.7%ofmid/hard-taskinference(NPUprefillspeedup39xvsdecode1.14x),andprefillisdominatedbyscreenshots(avg5,646visualtokensperstep,88.5%ofinput).AttentionanalysisonScaleCUA-3Bover3,778clickstepsshowsbackgroundtakes29.6%ofvisualtokensbutonly15.9%ofattention.BuiltonQwen2.5-VL-3Bwith+153.5Mparameters(4.1%),BlinkAgentchangesthepipelinethreeways:(1)element-basedtokenreductionviatheUiAutomationaccessibilitytree28x28patchesassignedtothehighest-coverageelement,facility-locationgreedyrepresentativeselectionwithin4x4windows(lambda=0.25),smallgroupskeepatleastonetoken,backgroundcompressedharder;(2)directactionoutputtwolearnabletokensattheinputend,apositionheadpicksthe",
+      "one_liner": "端侧GUIagent一步9.5秒的大头是解码：BlinkAgent用无障碍树减token加动作头直出，一步2.05秒还比最准基线高10.7个点",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/1f88cf63.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "309c95dc",
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xin Xu, Yuxiang Liu, Yang Liu, Jiayu Lu",
+        "original_date": "2026-12-17"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "agents",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "一个codingagent可能读完了对的文件，却永远没法把它们放在一起看：harness为了缩短对话把旧消息压成摘要，摘要把下一步还要的文件丢了，模型重读，又触发一次压缩，这次丢的是另一个文件12月17日一篇50页的论文把这种循环命名为自诱导活锁，测的六个开源harness里有Hermes和OpenClaw，全部在特定设置下复现，四个一直转到180秒计时器到期方法是把模型换成脚本，文件到齐就动手，连脚本都困住的循环才算数；事先登记的62个预测对了60个具体案例：",
+      "summary_en": "Acodingagentcanreadtherightfilesandstillneverseethemtogether:theharnesscompressesoldmessagesintosummariestoshortentheconversation,thesummarydropsafilethenextstepneeds,themodelre-readsit,whichtriggersanothercompressionthatdropsadifferentfile.ADec17paper(XinXuetal.,50pages)namesthisself-inducedlivelockandtestssixopen-sourceharnessespi,Hermes,opencode,CodexCLI,OpenClaw,OpenHandsSDKallofwhichreproduceitunderspecificsettings;fourspinuntila180stimer,twohitstep/retrycaps.Method:replacethemodelwithascriptthatactsonceallfilesarepresent,soonlytrueharness-causedloopscount;62pre-registeredpredictionsofwhichfilecounts/sizeswouldlivelockhit60.Concretecases:Hermes(revbddd22be,64kcontext,one-shot)ran716compactions,3,583reads(3,577duplicate),0writes,and132,051,919inputtokenswithnoresult;inlibrarymodeeachround'sfirstsuccessfulreplyresettheattemptcounter,andeverycompactiondroppedusageto37-40%ofthresholdsot",
+      "one_liner": "harness压缩摘要会诱发自我活锁：六个开源harness全中招，Hermes一轮烧1.32亿输入token零产出，一个只看工具调用新颖性的governor能停掉全部循环",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/309c95dc.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6f16eb4e",
+      "title": "Prefix-Cache Thrashing in LLM Serving: Why FCFS Scheduling Collapses Under Multi-Turn Agent Load",
+      "url": "https://arxiv.org/abs/2612.29390",
+      "source": {
+        "platform": "arxiv",
+        "author": "Akshat Valse, Mahdi Samani, Ali Jannesari (Iowa State)",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "多轮agent每轮重发越来越长的上下文，靠GPU前缀缓存跳过重复prefill；一旦到达速率超过引擎全不命中时的吞吐，SGLang和vLLM的FCFS调度就进入几乎没有命中直到跑完都不恢复的抖动12月17日的论文（8页正文加191页附录，替代并扩展2611.08902）：200个会话挤进1分钟，7B和8B的30次初始运行全部中招（A40上8比8），会话延迟中位数乘20.8到35.4，未命中prefilltoken乘9.5到25.9；摊到10分钟30分钟照样崩，4卡TP4的32B上8次全丢命中FCFS加LRU模型里他们证明稳定阈值就等于全不命中的容量，与命中代价无关；",
+      "summary_en": "Multi-turnagentsresendever-longercontextseachroundandrelyontheGPUprefixcachetoskiprepeatedprefill;oncearrivalrateexceedstheengine'sfull-missthroughput,SGLangandvLLM'sFCFSschedulingentersathrashingstatewithalmostnocachehitsthatneverrecoversuntilthequeuedrains.ADec17paper(8pages+191-pageappendix,supersedingarXiv2611.08902):with200sessionssqueezedinto1minute,30/30initialrunson7B/8Bmodelscollapsed(8/8onanA40);mediansessionlatencymultiplied20.8-35.4xandmissedprefilltokens9.5-25.9x;spreadingarrivalsover10and30minutesstillcollapsed,andTP432Bon4GPUslostallhitsin8/8runs.InanFCFS/LRUmodeltheyprovethestabilitythresholdequalsthefull-misscapacity,independentofhitcost;measuredrecoveryboundarysitsat1.0055xthefull-missrate(CI[0.9709,1.0371]).Thefixislimitingconcurrentsessions:losslessqueueingpreventedcollapsein30/30trials.Theyalsoshowload-awareescaperoutingcascadesa400-sessionsurgeacrossall4replicas,wit",
+      "one_liner": "agent多轮负载能把vLLM和SGLang的前缀缓存打崩且永不恢复：稳定阈值就是全不命中容量，限并发会话30次全部防住",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/6f16eb4e.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e102c1bc",
+      "title": "What Tokens per Second Hides: Energy and SLO Blind Spots in LLM Serving Benchmarks",
+      "url": "https://arxiv.org/abs/2612.28002",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yichen Li et al. (AIPerf 2027)",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "AIPerf2027的一篇短文：一张RTX4090上用vLLM和llama.cpp跑Qwen2.5做了57次测量，发现每token能耗在过载区最低，而那里请求全都不满足1秒首token10秒端到端的SLO；满足SLO的负载比最低能耗点长文本多花2.34倍短文本多5.6%还有一个没解释的观察：一次一个请求时，llama.cpp在连接复用下的吞吐是vLLM（AWQ）的2.35倍，每个请求新开连接时两者几乎打平作者建议把SLO达成率每个合规token的能耗HTTP连接方式一起报告",
+      "summary_en": "AshortAIPerf2027paper:57measurementsononeRTX4090withvLLMandllama.cppservingQwen2.5showper-tokenenergyislowestintheoverloadedregionexactlywhererequestsallmiss1stime-to-first-tokenand10send-to-endSLOs;SLO-compliantloadsspend2.34xmoreenergyonlongtextsand5.6%moreonshortonesversustheminimum-energypoint.Anunexplainedobservation:onerequestatatime,llama.cppunderHTTPconnectionreusereaches2.35xthethroughputofvLLM(AWQ),whileper-requestfreshconnectionsnearlyequalizethem.TheauthorsrecommendreportingSLOattainment,energypercomplianttoken,andconnectionmodetogether.",
+      "one_liner": "每token能耗最低点恰好是SLO全违约的过载区：吞吐数字会同时隐藏能耗和SLO两件事",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/e102c1bc.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7435a95f",
+      "title": "Let It Go (ELSA): Human-Free Evolution of LLM System Policies with Lean-Verified Checkers",
+      "url": "https://arxiv.org/abs/2612.28558",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jiahao Zhou, Chengliang Lin, Mingkai Dong, Haibo Chen (SJTU IPADS)",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "ELSA接着zapOS的话头，让LLM在线进化系统策略，但把人从审阅环节拿掉前提是策略和机制分开：隔离的策略只能通过返回的决定影响系统，正确性于是变成拿固定机制的规则去检查每个决定，不用验证不断变化的策略代码每个机制配一个在Lean4里证明了充分且必要的检查器，策略跑在按机制定制的WebAssembly沙箱里，任何拒绝或故障都退回默认策略，切换靠LLM生成的状态迁移CacheLib和Megatron-LM上下文并行上：缓存未命中最多降15.8%，命中率固定负载上升3.78个点多周漂移下升1.03到1.76个点，注意力快1.20到1.92倍端到端训练快1.27到1.94倍；",
+      "summary_en": "ELSA(JiahaoZhou,ChengliangLin,MingkaiDong,HaiboChen,Dec17)continueszapOS'slineoflettingLLMsevolvesystempoliciesonline,butremovesthehumanfromreview.Premise:separatepolicyfrommechanismanisolatedpolicycanonlyinfluencethesystemthroughitsreturneddecisions,socorrectnessreducestocheckingeachdecisionagainstfixedmechanismrulesratherthanverifyingevolvingpolicycode.EachmechanismgetsacheckerinLean4provensufficientandnecessary;thepolicyrunsinamechanism-specificWebAssemblysandboxwhereanyrejectionorfaultfallsbacktothedefaultpolicy,withswitchingdrivenbyLLM-generatedstatemigration.OnCacheLibandMegatron-LMcontextparallelism:cachemissreductionupto15.8%,hitrateup3.78pointsunderfixedloadand1.03-1.76pointsundermulti-weekdrift,attention1.20-1.92xandend-to-endtraining1.27-1.94xfaster;sandboxoverhead3-6%vsnativeC(13-141%forgenericWASM);migratedstategivesupto3.95pointshigherpost-switchhitrate,pausessub-millisecon",
+      "one_liner": "让LLM进化系统策略还不用人审：机制配Lean4证明的检查器，策略关进WASM沙箱，出错就退默认",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/7435a95f.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "06520200",
+      "title": "Chigusa: Elastic GPU Sharing for Multiple GenAI Applications on One Device",
+      "url": "https://arxiv.org/abs/2612.27712",
+      "source": {
+        "platform": "arxiv",
+        "author": "Kaiwen Xue et al.",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "Chigusa（KaiwenXue等，12月17日）让多个GenAI应用在一台设备的GPU上并存，靠运行时自己知道的卸载策略做弹性调度，交互延迟比最好的透明GPU共享快1.7倍，后台吞吐高1.45倍，详见原文",
+      "summary_en": "Chigusa(KaiwenXueetal.,Dec17)letsmultipleGenAIapplicationscoexistonasingledeviceGPU,usingruntime-awareoffloadpoliciesforelasticscheduling.Interactivelatencyimproves1.7xoverthebesttransparentGPUsharingapproach,with1.45xhigherbackgroundthroughput.",
+      "one_liner": "多个GenAI应用挤一块GPU：运行时感知的卸载策略比透明共享交互延迟快1.7倍",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/06520200.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9a3a7634",
+      "title": "ESPA: Layered Expert Caching for Extreme-Parameter MoE on Personal Devices",
+      "url": "https://arxiv.org/abs/2612.29160",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zhixuan Liu et al.",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "ESPA（ZhixuanLiu等，12月17日）声称在24GBGPU的笔记本上跑1.6T参数在12GB内存的手机上跑748B参数，解码比oMLX快到15倍，靠的是分层专家缓存日志结构的上下文和合并检索这些数字等复现再说，机制值得读",
+      "summary_en": "ESPA(ZhixuanLiuetal.,Dec17)claimstorun1.6T-parametermodelsona24GBGPUlaptopand748Bona12GB-memoryphone,withdecodeupto15xfasterthanoMLX,vialayeredexpertcaching,log-structuredcontext,andmergedretrieval.Thenumbersawaitindependentreproduction;themechanismsareworthreading.",
+      "one_liner": "24GB笔记本跑1.6T参数MoE的宣称等复现，分层专家缓存加日志结构上下文的机制值得先读",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/9a3a7634.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c57a31df",
+      "title": "autonuma_ext: Memory Protection Keys as an Immediate Signal for Extensible NUMA Balancing",
+      "url": "https://arxiv.org/abs/2612.28865",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jean-Pierre Lozi, Yu Liang, Julia Lawall (Inria Paris)",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "infra",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "Linux的NUMAbalancing靠周期扫描发现放错节点的页，默认设置迁一个26GiB进程要10到60秒，激进配置也要7到8秒且每页都多挨缺页Inria12月17日的autonuma_ext用的是现成硬件信号：",
+      "summary_en": "NUMAbalancing'speriodicpagescanningisslow:migratingamisplaced26GiBprocess(NASMG)takes10+stomove90%ofmemoryonIntel-2n64cunderdefaults,andaggressivesettingsstilltake7-8swhiletaxingeverypagewithfaults.autonuma_ext(Inria,Dec17)exploitsmemoryprotectionkeys(Skylake-SP+/Zen3+,4bitsperpage,per-threadPKRU):giveeachNUMAnode'smemoryakey,openonlythelocalnode'skeyperthreadlocalaccessesneverfault,thefirstremoteaccessfaultsimmediately(keyfault,3.6-5.2us).Aunitisa2MiBhugepageor256KiBrange;theallowed-setistemporarilynarrowedtothefaultingnodewitha100-200msobservationwindowtolearnwhichnodesuseaunit.Thekernelprovidesmechanismonly;policylivesineBPFstruct_opscallbacks(key_fault,unit_due,node_left,replica)withper-unit64-bitstate,kernel-validatedreturnvalues,anddefault-rulefallback.Opt-inviaanewprctl,usableunprivilegedthroughLD_PRELOADonunmodifiedprograms.Ontwo4-nodeGrid'5000machines,theRevisitpolicybeatsNB1.21",
+      "one_liner": "用内存保护键让远程访问才缺页，NUMA平衡不再周期扫描：四节点上比内核默认快1.2到1.5倍，策略全在eBPF里",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/c57a31df.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e7101678",
+      "title": "Skydemo (John Gruber on OpenAI's Skydive voice-controlled Mac mode)",
+      "url": "https://daringfireball.net/2026/12/skydemo",
+      "source": {
+        "platform": "blog",
+        "author": "John Gruber (Daring Fireball)",
+        "original_date": "2026-12-17"
+      },
+      "category": "industry",
+      "tags": [
+        "blog",
+        "industry",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "JohnGruber12月17日在DaringFireball评OpenAI新发的Skydive：装在Mac上对着它说话就实时替你操作电脑的模式，配两分钟广告片他的切入点是2010年乔布斯解释MacBook为什么不上触屏：竖着的触屏演示效果好看但手臂会酸，人体工学不成立Gruber反驳Altman把它比作键鼠到多点触控跃迁的说法：WIMP的突破靠专门设计的Macintosh，多点触控靠全新形态的iPhone，语音优先同样需要从头设计的设备，而Skydive更像JeffHan2006年TED上那块演示惊艳却从不是产品的大平板成本算得细：",
+      "summary_en": "JohnGruber(Dec17,DaringFireball)reviewsOpenAI'sSkydive:aMac-residentmodewhereyoutalkanditoperatesyourcomputerinrealtime,withatwo-minutead.Hisframeisanoldlesson:in2010Jobsexplainedverticaltouchscreensdemowellbutfailergonomics;GruberpushesbackonAltman'skeyboard-to-multitouchanalogyWIMPbreakthroughsneededapurpose-builtMacintosh,multitouchneededanew-form-factoriPhone,sovoice-firstinteractionneedsapurpose-builtdevice,andSkydiveresemblesJeffHan's2006TEDwall:stunningdemo,neveraproduct.Costmath:SkydivestreamsyourwholescreenandmicrophonetoOpenAIservers;$100/moProgetstheslowversionmax5hours/week,$200/mogets10,$500/mo($6,000/year)gets25hoursor2.7hoursonthefastversion.Hegrantstherealvalueforuserswhocannotusetheirhands(thedisabled-creatorPremiereclipisgenuinelymoving),butthead'sable-bodiedprotagonistpushingawaykeyboardandtrackpadtosay'scrolldownabit'wouldbefasteronthetrackpad.",
+      "one_liner": "Gruber评OpenAISkydive：语音操作Mac演示惊艳，但每周5小时要100美元且屏幕麦克风全程上传，演示和日常可用隔着一笔账",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/e7101678.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "031f99cf",
+      "title": "Pluralistic: More of something, worse automation driven by workers vs bosses",
+      "url": "https://pluralistic.net/2026/12/16/see-you-in-2027",
+      "source": {
+        "platform": "blog",
+        "author": "Cory Doctorow (Pluralistic)",
+        "original_date": "2026-12-16"
+      },
+      "category": "industry",
+      "tags": [
+        "blog",
+        "industry",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "CoryDoctorow12月16日的Pluralistic讲了一条反复出现的规律：自动化由工人推动时目的是把活干得更好，由老板推动时目的是把产量做上去对照很具体：25年前商业媒体天天写老板怎么应付非要在工作中用互联网的员工，现在同一批刊物写的是怎么应付拒绝用AI的员工他称为反向半人马的那类人是被机器派活的：机器下指令，人来补位；真正喜欢AI的程序员是自己选择怎么用另一层是市场势力：有垄断地位的公司本来就想让客户接受更差的产品和更高的价格，AI同时提高吞吐并削弱工人议价能力，产出就是更多更差的东西他把这条线追到卢德分子：",
+      "summary_en": "CoryDoctorow(Dec16,Pluralistic)tracesarecurringpattern:automationpushedbyworkersaimstodothejobbetter;pushedbybosses,itaimstoraiseoutput.Concretemirror:25yearsagobusinessmediawroteaboutbossescopingwithemployeeswhoinsistedonusingtheinternetatwork;thesameoutletsnowwriteaboutcopingwithemployeeswhorefusetouseAI.Henamesthereverse-centaurthepersonconscriptedasthemachine's辅助,takingordersfromsoftwareversustheprogrammerwhogenuinelyenjoyschoosinghowtouseAI.Asecondlayerismarketpower:firmswithmonopolypositionsalreadywantcustomerstoacceptworseproductsathigherprices,andAIraisesthroughputwhileweakeningworkerbargainingpower,sotheoutputismoreofsomething,worse.HefollowsthethreadtotheLuddites:seven-year-apprenticedweaversusingthemostadvancedmachineswhoopposedcloththatfellapart,whilebosseslikedthemachinespreciselybecausetheyweresimpleenoughforchildrenincludingwar-orphanedchildrenkidnappedintofactories.Doctor",
+      "one_liner": "工人推自动化是为了把活干好，老板推是为了产出更多：AI部署的成败先问是谁在推",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/031f99cf.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "eaeb83f3",
+      "title": "多agent协作的验收隔离：连派活的助手都不能干预验收",
+      "url": "https://x.com/Yoko_yosuka/status/2133867394745745694",
+      "source": {
+        "platform": "x",
+        "author": "横 (@Yoko_yosuka)",
+        "original_date": "2026-12-18"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "横12月18日写了自己审一个大项目时碰到的问题：几个AI助手都说改好了，负责协调的那个看完汇报也觉得可以交，打开项目一看这边没改到位那边两处改动还打起架来后来他自己给助手们分工，定了条规矩：连派活的助手都不能干预验收比如验收动画，用户可以把要求写细到哪一帧该出现什么，负责动画的助手按要求找错，另一个助手修，再由独立的助手验收，没过就退回重修，过了之后最初派活的助手还得翻出用户原来的要求再查一遍为什么要查这一遍：假设提的bug是返回时最后一帧闪白，修复的助手把返回动画整个关了，那一帧白屏确实没了，可用户要的转场也没了所以验收条件要写成两条：",
+      "summary_en": "Yoko_yosuka(Dec18)describesreviewingalargemulti-agentprojectwhereeveryassistantclaimeddonebutchangesconflicted.Thefixwasdivisionoflaborplusanotablerule:eventheorchestratingassistantcannotinterferewithacceptance.Example:foranimationacceptancetheusercanspecifyper-framerequirements;theanimationassistantfindsfaults,anotherfixes,anindependentassistantacceptsandrejectsfailures,andafterpassing,theorchestratorre-checksagainsttheuser'soriginalrequirements.Thekeyinsight:ifthebugisawhiteflashonthelastframeofthereturntransitionandthefixerjustdisablesthereturnanimation,theflashisgonebutsoisthetransitiontheuserwantedsoacceptancecriterianeedtwoclauses:nowhiteflashANDtheoriginaltransitionplaysintact.Missingthesecondclause,anynumberofreviewingassistantswillhappilytickthebox.",
+      "one_liner": "多agent协作的验收隔离：独立验收助手加一条纪律，验收条件必须同时写负面条件和必须保留的行为",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/eaeb83f3.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f7cfa3a8",
+      "title": "Testing for coding agents (Addy Osmani)",
+      "url": "https://x.com/addyosmani/status/2133821323004760171",
+      "source": {
+        "platform": "x",
+        "author": "Addy Osmani",
+        "original_date": "2026-12-18"
+      },
+      "category": "coding",
+      "tags": [
+        "coding",
+        "daily-intake"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "AddyOsmani12月18日用一个具体失败讲AI写代码的测试坑：订单超过100美元打九折，刚好100美元的订单收了90美元，测试还全过AI把超过理解成达到（total=100），接着又很认真地写了条单元测试断言100美元订单享受折扣代码和测试对上了，跟需求差了10美元他的建议是直接给两个例子：100美元收100，101美元收90.90；修bug时先别动代码，让它把测试写出来跑给你看，先看到那笔订单测不过，再看改完能不能通过换成重写整个购物车，验收再往前一步：让测试像用户一样找商品加购物车付款，付完既看确认页金额对不对，也去历史订单里找订单在不在；",
+      "summary_en": "AddyOsmani(Dec18)usesaconcretefailure:'ordersover$100get10%off'a$100orderwascharged$90andalltestspassed,becausetheAIread'over'as'atorabove'(total=100)andthendutifullywroteaunittestassertingthe$100ordergetsthediscount.Codeandtestsagree;therequirementisoffby$10.Hisadvice:handthemodeltwoconcreteexamplesinstead$100charged$100,$101charged$90.90;whenfixing,don'ttouchcodefirst,haveitwritethetestandshowitfailing.Forafullcartrewrite,pushacceptancefurther:testsshouldactlikeauser(findproduct,addtocart,pay),checktheconfirmationpageamountANDfindtheorderinhistory;internalcartstaterepresentationcanbelefttotheagent.Helikesthetriagequestion:wherewouldyouwantacolleaguetowakeyouat3am?Afailedavataruploadcanwait;chargedmoneywithamissingordercannot.Ifaprojecthasnoend-to-endtest,firstrunoneorderendtoendandleavebehindasinglecommandtheagentcanrunoneverycartchange.",
+      "one_liner": "AI写的测试和代码能一起错：超过100打九折被实现成=100还配了条通过的测试，验收要给具体例子加端到端跑单",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/f7cfa3a8.md",
+      "images": [],
+      "added_date": "2026-12-19",
+      "updated_date": "2026-12-19",
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-19",
-  "total_entries": 3966
+  "total_entries": 3980
 }
