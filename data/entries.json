@@ -122933,8 +122933,164 @@
       "updated_date": "2026-12-19",
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "84bd21d0",
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "url": "https://arxiv.org/abs/2612.29415",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "kv-cache",
+        "speech-models",
+        "memory",
+        "eviction",
+        "full-duplex"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "全双工语音对话模型同时听和说，双方每帧音频都会向KV缓存追加状态，内存随会话时长增长而非仅随语音量增长；作者在MiniCPM-o 4.5与Raon-SpeechChat上分析缓存内容，发现丢失token的代价不只取决于新近度和累积注意力，还取决于内容以及token属于用户还是智能体；预算驱逐可导致模型抢话且回复丢失内容，而next-token loss对此追踪很差；提出的DuplexKV用与骨干联合训练的L0-Gate结合注意力与新近度评分，并用JET在LLM裁判对生成回复的判定上微调门控；在Full-Duplex-Bench用户打断任务上，即使小预算也取得最高裁判分，对话越长优势越大",
+      "summary_en": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn while the reply loses its content, a failure that the next-token loss tracks poorly because the loss scores a given reply token by token rather than the reply that the model generates under eviction. We propose DuplexKV, a lightweight $L_0$-Gate trained jointly with the backbone under a fixed cache...",
+      "one_liner": "全双工语音模型KV缓存驱逐的实证分析与L0门控驱逐策略，小预算下判分最高",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/84bd21d0.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ea78c981",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "url": "https://arxiv.org/abs/2612.29403",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "process-reward-models",
+        "evaluation",
+        "benchmark-shortcuts",
+        "auroc"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Process reward model常用步骤级AUROC评测，但在吸收标签约定（首个错误步骤及其后全部标记为错）下，该指标可以奖励一个完全不读推理内容，只知道步骤在解答中位置的验证器；跨语料池化时还会奖励知道步骤来自哪个语料库的模型；由于AUROC是步骤对的平均，两种捷径都能被精确测量；作者在留出集上测得93.84%的步骤对来自不同语料，仅知道语料来源的打分器即可达到很高AUROC；这项工作提示PRM评测结论可能大量来自语料计数与组合捷径而非真实推理评估，评测设计需要排除这些捷径",
+      "summary_en": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a step sits in a solution. Pooled over several corpora, it also rewards knowing which corpus a step came from. Because AUROC is an average over pairs of steps, both shortcuts can be measured exactly. On our held-out set under absorbing labels, 93.84% of the pairs compare steps from different corpora, and a scorer that reads no text and knows only the corpus, fit on a separate split, reaches pooled AUROC 0.9228, against 0.9151 for a fine-tuned 31B verifier. Imposing absorbing labels on otherwise identical data raises the AUROC of a position-only score by as much as 0.3124. We propose A[hazard], a...",
+      "one_liner": "步骤级AUROC评测Process Reward Model存在仅凭语料来源就能刷分的捷径，需警惕",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/ea78c981.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f04c8495",
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "url": "https://arxiv.org/abs/2612.29399",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "chain-of-thought",
+        "faithfulness",
+        "evaluation",
+        "intervention"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "干预式方法通过给模型喂入被修改的推理链并记录答案变化来评估思维链忠实性，但答案变化只在两个前提成立时可解释：教师强制的原始链重放能在自由生成下复现模型答案，且干预确实改变了推理链蕴含的信息；作者指出这两个前提通常都未被检验，提出CRISP协议：一个生成器写出语义保持的对照扰动与目标语义扰动，长度与风格近似匹配；用相对机会水平的准确率下降比率给出带参考点的度量；该工作把CoT忠实性实验的效度条件形式化，为后续干预式评估提供了更严格的协议模板",
+      "summary_en": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and the intervention changes what the chain implies. Neither assumption is usually tested. We introduce CRISP, a Controlled Reasoning Intervention with a Style-matched Perturbation. One generator writes a semantics-preserving control and a targeted semantic perturbation at approximately matched length and style. The ratio of the accuracy drop to the control's accuracy above chance has reference points at 0 and 1 and needs no baseline. Replay validity requires this replay to reproduce the model's answer. Intervention validity requires the perturbation to lower an evaluator's answer recovery. Both...",
+      "one_liner": "CRISP：给干预式CoT忠实性度量提出可复现的效度前提与风格匹配扰动协议",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/f04c8495.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9e0f7494",
+      "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+      "url": "https://arxiv.org/abs/2612.29398",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "human-ai-teaming",
+        "co-adaptation",
+        "multi-agent",
+        "game-theory"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "人机协作的长期目标是团队表现超过最强成员，但对106个实验的元分析显示人类-AI团队平均优于人类单独（Hedges g=0.64）却劣于人与AI中更强一方（g=-0.23）；作者提出一个协作数学框架，其中共同适应本身就是团队难以超越最强成员的原因：团队建模为通过彼此心理模型互相适应的两个伙伴，借用多智能体学习研究的博弈动力学分解，关键洞察是团队的联合更新可分解为拉向均衡的力与其他成分；该框架解释了为何AI在多数配对中拉低团队上限，并给出何时协作有效的可检验条件",
+      "summary_en": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We propose a novel mathematical framework for human--machine teaming in which co-adaptation itself can make teaming hard. We model a team as two partners who each adapt to the other through a mental model of the other. We build on a decomposition of game dynamics from the study of learning in multi-agent systems. Our key insight is that the team's joint update splits into a pull toward equilibrium and a curl, a rotation that appears when the two mental models disagree, even when both partners share the goal. Misaligned goals also create curl when the partners' models of the task let their actio...",
+      "one_liner": "人类-AI协作的数学框架：互相适应本身可能让团队无法超越最强成员",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/9e0f7494.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "363e2c2b",
+      "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+      "url": "https://arxiv.org/abs/2612.29360",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "depth-pruning",
+        "compression",
+        "in-context-learning",
+        "transformers"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "层剪枝删除整个transformer块后再修复模型，现有准则按删除在修复前造成的损伤选块，但无法区分两个同等损伤的删除哪个会被修复弥补，因为这取决于剩余层的学习能力；逐个修复测试不可行（36层删9层就有9400万种组合），实践中只能退回删除后部连续块等启发式；作者基于in-context learning是隐式权重更新的视角，用少量前向传播按删除对模型上下文学习能力的伤害给删除组合打分，从而在远少于暴力搜索的开销下找到更好的剪枝组合",
+      "summary_en": "Depth pruning removes whole transformer blocks and then repairs the model. Existing criteria choose the blocks by the damage a removal does before repair. But they cannot tell which of two equally damaging removals repair will undo, because that depends on whether the remaining layers can still learn. Repairing and testing every candidate is out of reach (removing 9 of 36 layers alone leaves 94 million sets), so practice falls back on heuristics such as dropping a contiguous block of late layers. We instead find a better set with a few forward passes, drawing on the view that in-context learning is an implicit weight update. We therefore score a removal by how much it hurts the model's in-context learning ability. Over 1.6K prune-and-repair runs on five language models, we find that this probe helps predict post-repair quality better than present-damage scores alone, and more so with ...",
+      "one_liner": "用in-context learning是隐式权重更新的视角，为层剪枝挑出可修复的删除组合",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/363e2c2b.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-19",
-  "total_entries": 3980
+  "last_updated": "2026-12-20",
+  "total_entries": 3985
 }
