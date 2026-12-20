@@ -123089,8 +123089,313 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "71325ee8",
+      "title": "我已经挺久不怎么看代码开发了，主要得益于前期花大量精力，反复迭代的相当完善的架构设计，还有基础设施建设，再加上完备的测试",
+      "url": "https://x.com/Philo2022/status/2021501807185326131",
+      "source": {
+        "platform": "x",
+        "author": "Philo2022",
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "architecture",
+        "testing",
+        "ai-coding"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Philo2022 说自己已经很久不逐行看代码也能推进开发：前期反复打磨架构设计，搭好基础设施，补齐测试之后，日常改动可以被测试兜底，AI 辅助写码的产出可以放心合入；他认为看的重点应该从代码本身转移到架构与测试资产的建设上；这条经验对想把 Claude Code 类工具引入既有工程的团队有直接参考价值",
+      "summary_en": "Philo2022 says he rarely reads code line-by-line anymore: after iterating on architecture, building infrastructure, and adding thorough tests early on, everyday changes are backed by tests, so AI-assisted output can be merged with confidence; he argues attention should shift from reading code to building architecture and test assets.",
+      "one_liner": "架构和测试建好之后，代码可以少看，AI 产出交给测试兜底",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/71325ee8.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "40465335",
+      "title": "2026年了，我发现我已经离不开 Claude Code 了",
+      "url": "https://x.com/yanhua1010/status/2022157972613300368",
+      "source": {
+        "platform": "x",
+        "author": "yanhua1010",
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "claude-code",
+        "writing-workflow",
+        "obsidian"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "yanhua1010 分享 2026 年的日常：他已经离不开 Claude Code，用它处理事务，写作和编程；其中花心思最多的是写作，他把素材收集，写稿，配图和发布整条流水线都搬进了 Obsidian，让 AI 助手直接在笔记库里干活；这篇帖子是一个重度个人用户对 AI 编码工具日常工作化的真实使用记录",
+      "summary_en": "yanhua1010 shares his 2026 routine: he now depends on Claude Code for chores, writing, and coding; writing gets the most care - he moved collecting material, drafting, illustrating, and publishing entirely into Obsidian so the AI assistant works inside his notes.",
+      "one_liner": "重度用户把写作全流程搬进 Obsidian，让 Claude Code 在笔记库里干活",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/40465335.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e17b147d",
+      "title": "为什么是 Obsidian？",
+      "url": "https://x.com/xxxjzuo/status/2035935691767447976",
+      "source": {
+        "platform": "x",
+        "author": "xxxjzuo",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "obsidian",
+        "claude-code",
+        "personal-km"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Jason Zuo 解释为什么选 Obsidian 作为 AI 协作底座：让 Claude Code 与 Obsidian 读写同一批 Markdown 笔记，用纯文本本地文件承载日记，周回顾等个人知识流程；模型可插拔，数据永远在自己手里，是这条工作流的核心考量；对想搭建个人 AI 知识库的读者是具体的选型参考",
+      "summary_en": "Jason Zuo explains why he picked Obsidian as the base for AI collaboration: Claude Code and Obsidian read and write the same local Markdown notes for journaling and weekly reviews, keeping the data local while swapping models freely.",
+      "one_liner": "Obsidian 加 Claude Code 共享本地 Markdown，数据在自己手里的 AI 工作流",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e17b147d.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "0cc734ed",
+      "title": "我这边现在能稳定无人值守跑 4 到 8 个小时",
+      "url": "https://x.com/baoweiheihei/status/2037840982180557273",
+      "source": {
+        "platform": "x",
+        "author": "baoweiheihei",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "autonomous-coding",
+        "agent-loop",
+        "evaluation"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "baoweiheihei 介绍他让编程助手稳定无人值守跑 4 到 8 小时的做法：每轮只允许做很小的改动，实际运行后由独立的评估环节判断效果，再把值得保留的结果作为上下文交给下一轮；小步快跑加客观验收，代替一次性大改，是长时自主编码任务不跑偏的关键约束",
+      "summary_en": "baoweiheihei describes how he keeps a coding agent running unattended for 4-8 hours: each round makes only a small change, an independent evaluation judges the real running result, and only the keepers are handed to the next round as context.",
+      "one_liner": "每轮小改动加独立评估验收，编程助手无人值守跑 4 到 8 小时",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/0cc734ed.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "441e985e",
+      "title": "推荐一个比较有意思的 Codex 插件：Sol Advisor",
+      "url": "https://x.com/Xudong07452910/status/2084439171939422464",
+      "source": {
+        "platform": "x",
+        "author": "Xudong07452910",
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "codex",
+        "plugin",
+        "multi-agent",
+        "verification"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Xudong Han 推荐 Codex 插件 Sol Advisor 并拆解它的任务分配机制：主会话不直接采信子任务的汇报，而是查看实际代码改动，重跑测试验证，发现问题就把任务退回重做，最终由主会话决定能否提交；这种以验证为准的多智能体编排思路，可以移植到其他编码 agent 的工作流里",
+      "summary_en": "Xudong Han recommends Sol Advisor, a Codex plugin, and breaks down its task allocation: the main session never trusts a subtask's self-report - it inspects the actual diff, reruns tests, returns failed tasks, and decides whether the result can be committed.",
+      "one_liner": "Sol Advisor 不信子任务汇报：看 diff 重跑测试，不过就退回",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/441e985e.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c1013562",
+      "title": "送给大家的七夕礼物：开源书 深入理解 AI Agent开源书发布 2.0 版了！",
+      "url": "https://x.com/bojie_li/status/2090095996625928534",
+      "source": {
+        "platform": "x",
+        "author": "bojie_li",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "open-source-book",
+        "ai-agents",
+        "evaluation",
+        "post-training"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "李博杰宣布开源书 深入理解 AI Agent开源书发布 2.0 版：这一版把异步执行和多模态整合到同一章讲述，并用一个线上失败案例贯穿评估，后训练与持续改进的完整链条；开源书持续跟随领域演进更新，是中文世界系统学习 agent 工程的少数成体系材料之一",
+      "summary_en": "Li Bojie announces version 2.0 of the open-source book Understanding AI Agents: async execution and multimodality are merged into one chapter, and a real production failure case threads through evaluation, post-training, and continuous improvement.",
+      "one_liner": "开源书 2.0：异步与多模态合章，用线上失败案例串起评估到持续改进",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/c1013562.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "872d2c7b",
+      "title": "斯坦福已经开课专门讲自进化 / 自我优化（Self-Improving AI Agents）的智能代理了，CS329A",
+      "url": "https://x.com/yuanhao/status/2091780424376684691",
+      "source": {
+        "platform": "x",
+        "author": "yuanhao",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "stanford",
+        "course",
+        "self-improving",
+        "agents"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "yuanhao 推荐斯坦福新开课程 CS329A，主题是自进化与自我优化（Self-Improving）的 AI Agent；他特别点名第三讲：当智能体修改了自己的答案或策略之后，如何判断它是否真的改对了，这是自我改进系统最核心的验证问题；课程材料公开，值得跟进",
+      "summary_en": "yuanhao recommends Stanford's new course CS329A on self-improving AI agents, highlighting lecture 3: after an agent revises its own answers or strategy, how do you verify it actually improved - the core validation problem for self-improving systems.",
+      "one_liner": "斯坦福 CS329A 讲自进化 Agent，核心问题是改完怎么验证改对了",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/872d2c7b.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2b1da85b",
+      "title": "DeepSeek Harness 团队今天发了一篇讲 Super-agent 架构的长文，是我最近读到最有条理的 Agent 系统设计文章",
+      "url": "https://x.com/Zen_with_AI/status/2116950592342114706",
+      "source": {
+        "platform": "x",
+        "author": "Zen_with_AI",
+        "original_date": "2026-11-02"
+      },
+      "category": "agents",
+      "tags": [
+        "deepseek",
+        "super-agent",
+        "architecture",
+        "routing"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "山景城小路解读 DeepSeek Harness 团队的 Super-agent 架构长文，聚焦多任务设计：谁负责分派任务，后续消息应该发给哪个执行体，以及尽量减少路由器决策次数到底省了什么；文中把调度职责与消息路由讲得条理清晰，是近期少有的成体系 agent 系统设计材料；原帖发布于 2026-11-02",
+      "summary_en": "A detailed reading of the DeepSeek Harness team's long article on Super-agent architecture: who dispatches tasks, where follow-up messages should go, and what saving router decisions actually buys; one of the most organized agent system design writeups recently.",
+      "one_liner": "DeepSeek Harness 的 Super-agent 架构解读：分派，路由与省决策",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/2b1da85b.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1f8eeae7",
+      "title": "谁在倒黄：老黄离场背后的权力与利益，以及中美科技关系的下一步",
+      "url": "https://x.com/qinbafrank/status/2121523434400461090",
+      "source": {
+        "platform": "x",
+        "author": "qinbafrank",
+        "original_date": null
+      },
+      "category": "industry",
+      "tags": [
+        "chip-export",
+        "geopolitics",
+        "nvidia"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "qinbafrank 分析美国芯片出口政策背后的利益分歧与各方博弈，并以马来西亚机房的实地案例说明：知道芯片卖到了哪里还不够，更要追问谁在实际使用它；文章把出口管制，算力走私与中美科技关系的下一步走向放在同一框架里讨论，信息密度高",
+      "summary_en": "qinbafrank analyzes the interest conflicts behind US chip export policy, using Malaysian data centers to show that knowing where chips went matters less than who is actually using them; export controls, compute smuggling, and the next phase of US-China tech relations in one frame.",
+      "one_liner": "芯片出口管制的利益分歧：知道芯片在哪，还要问谁在用",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/1f8eeae7.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e78aef33",
+      "title": "Echo Loop",
+      "url": "https://x.com/demboacornmi/status/2134272047467643009",
+      "source": {
+        "platform": "x",
+        "author": "demboacornmi",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "english-learning",
+        "tool",
+        "listening"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "向量残差介绍自建的英语学习工具 Echo Loop：导入一段英语音频和字幕后，同一段材料可以循环用于精听，跟读，盲听和复述练习，系统再按间隔提醒回来复习；把听力训练做成可迭代闭环的思路，对做语言学习类 AI 应用的开发者有参考价值",
+      "summary_en": "A self-built English learning tool: import an audio clip with subtitles, then reuse the same material for intensive listening, shadowing, blind listening, and retelling, with spaced review reminders; a closed-loop take on listening practice.",
+      "one_liner": "Echo Loop：一段音频字幕循环练精听跟读复述，按间隔复习",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e78aef33.md",
+      "images": [],
+      "added_date": "2026-12-20",
+      "updated_date": "2026-12-20",
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-20",
-  "total_entries": 3985
+  "total_entries": 3995
 }

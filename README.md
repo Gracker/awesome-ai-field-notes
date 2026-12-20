@@ -4,40 +4,40 @@
 
 ## 最新精选 Top 10
 
+- [送给大家的七夕礼物：开源书 深入理解 AI Agent开源书发布 2.0 版了！](https://x.com/bojie_li/status/2090095996625928534) ⭐5 · 2026-12-20 — 开源书 2.0：异步与多模态合章，用线上失败案例串起评估到持续改进
+- [谁在倒黄：老黄离场背后的权力与利益，以及中美科技关系的下一步](https://x.com/qinbafrank/status/2121523434400461090) ⭐5 · 2026-12-20 — 芯片出口管制的利益分歧：知道芯片在哪，还要问谁在用
+- [斯坦福已经开课专门讲自进化 / 自我优化（Self-Improving AI Agents）的智能代理了，CS329A](https://x.com/yuanhao/status/2091780424376684691) ⭐5 · 2026-12-20 — 斯坦福 CS329A 讲自进化 Agent，核心问题是改完怎么验证改对了
+- [推荐一个比较有意思的 Codex 插件：Sol Advisor](https://x.com/Xudong07452910/status/2084439171939422464) ⭐5 · 2026-12-20 — Sol Advisor 不信子任务汇报：看 diff 重跑测试，不过就退回
+- [我这边现在能稳定无人值守跑 4 到 8 个小时](https://x.com/baoweiheihei/status/2037840982180557273) ⭐5 · 2026-12-20 — 每轮小改动加独立评估验收，编程助手无人值守跑 4 到 8 小时
+- [我已经挺久不怎么看代码开发了，主要得益于前期花大量精力，反复迭代的相当完善的架构设计，还有基础设施建设，再加上完备的测试](https://x.com/Philo2022/status/2021501807185326131) ⭐5 · 2026-12-20 — 架构和测试建好之后，代码可以少看，AI 产出交给测试兜底
 - [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415) ⭐5 · 2026-12-20 — 全双工语音模型KV缓存驱逐的实证分析与L0门控驱逐策略，小预算下判分最高
 - [Curse of Corpus: Do Models Reason Beyond Counting and Composition?](https://arxiv.org/abs/2612.29403) ⭐5 · 2026-12-20 — 步骤级AUROC评测Process Reward Model存在仅凭语料来源就能刷分的捷径，需警惕
+- [为什么是 Obsidian？](https://x.com/xxxjzuo/status/2035935691767447976) ⭐4 · 2026-12-20 — Obsidian 加 Claude Code 共享本地 Markdown，数据在自己手里的 AI 工作流
 - [Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt](https://arxiv.org/abs/2612.29398) ⭐4 · 2026-12-20 — 人类-AI协作的数学框架：互相适应本身可能让团队无法超越最强成员
-- [In-Context Learning as a Rehearsal of Recovery for Depth Pruning](https://arxiv.org/abs/2612.29360) ⭐4 · 2026-12-20 — 用in-context learning是隐式权重更新的视角，为层剪枝挑出可修复的删除组合
-- [CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness](https://arxiv.org/abs/2612.29399) ⭐4 · 2026-12-20 — CRISP：给干预式CoT忠实性度量提出可复现的效度前提与风格匹配扰动协议
-- [多agent协作的验收隔离：连派活的助手都不能干预验收](https://x.com/Yoko_yosuka/status/2133867394745745694) ⭐5 · 2026-12-18 — 多agent协作的验收隔离：独立验收助手加一条纪律，验收条件必须同时写负面条件和必须保留的行为
-- [Testing for coding agents (Addy Osmani)](https://x.com/addyosmani/status/2133821323004760171) ⭐5 · 2026-12-18 — AI写的测试和代码能一起错：超过100打九折被实现成=100还配了条通过的测试，验收要给具体例子加端到端跑单
-- [autonuma_ext: Memory Protection Keys as an Immediate Signal for Extensible NUMA Balancing](https://arxiv.org/abs/2612.28865) ⭐5 · 2026-12-17 — 用内存保护键让远程访问才缺页，NUMA平衡不再周期扫描：四节点上比内核默认快1.2到1.5倍，策略全在eBPF里
-- [What Tokens per Second Hides: Energy and SLO Blind Spots in LLM Serving Benchmarks](https://arxiv.org/abs/2612.28002) ⭐5 · 2026-12-17 — 每token能耗最低点恰好是SLO全违约的过载区：吞吐数字会同时隐藏能耗和SLO两件事
-- [Skydemo (John Gruber on OpenAI's Skydive voice-controlled Mac mode)](https://daringfireball.net/2026/12/skydemo) ⭐5 · 2026-12-17 — Gruber评OpenAISkydive：语音操作Mac演示惊艳，但每周5小时要100美元且屏幕麦克风全程上传，演示和日常可用隔着一笔账
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
 | 模型与实验室 | 693 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 928 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 498 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| Agent 与自动化 | 930 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| AI 编程 | 502 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 293 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
-| 产品与商业 | 369 | AI 产品、大厂战略、融资、监管、市场结构。 |
-| 研究与学习 | 183 | 论文、课程、提示工程、长文、方法论。 |
+| 产品与商业 | 370 | AI 产品、大厂战略、融资、监管、市场结构。 |
+| 研究与学习 | 186 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 244 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 3985
-- 公开展示卡片: 3208
-- 有全文内容: 3075
-- 最近 7 天信号: 103
+- 原始条目: 3995
+- 公开展示卡片: 3218
+- 有全文内容: 3085
+- 最近 7 天信号: 112
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `openai`, `agents`, `coding-agents`, `multi-agent`, `claude-code`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `agent-harness`, `codex`
+`arxiv`, `benchmark`, `evaluation`, `openai`, `agents`, `coding-agents`, `claude-code`, `multi-agent`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `codex`, `agent-harness`
 
 ## 自动化约定
 
