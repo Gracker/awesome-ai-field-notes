@@ -123392,8 +123392,193 @@
       "updated_date": "2026-12-20",
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "a219fa2f",
+      "title": "Mistral 5 Architecture Notes",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "source": {
+        "platform": "blog",
+        "author": "Sebastian Raschka",
+        "original_date": "2026-12-18"
+      },
+      "category": "models",
+      "tags": [
+        "llm-architecture",
+        "moe",
+        "linear-attention",
+        "mistral"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Raschka 拆解刚发布的 Mistral 5 系列：Flash 422B 总参激活约 24B，Nano 95B 激活约 7B，由 Mistral 与 NVIDIA Nemotron 团队联合预训练；Nano 的 40 个 decoder 块只有 8 个用 softmax attention，其余用 linear attention，softmax 层用 MQA（所有 query 头共享单 KV 头）而非 GQA，并借来 DeepSeek Sparse Attention 的稀疏机制，indexer 每个新 token 只选最多 2048 个位置供各 query 头共享",
+      "summary_en": "Sebastian Raschka dissects the newly released Mistral 5 series (Flash 422B-A24B and Nano 95B-A7B), co-pretrained with NVIDIA's Nemotron team on the DSX AI Factory platform and post-trained by Mistral. Both models use a hybrid architecture: in Nano only 8 of 40 decoder blocks use softmax attention while 32 use linear attention, and the softmax layers use MQA (all query heads share one key/value head) instead of Nemotron's GQA. They also borrow the sparse-attention idea from DeepSeek Sparse Attention: an indexer selects up to 2,048 token positions per new token, shared across all query heads. Raschka explains the model-card sublayer counting (52+36+4=92 for Flash, 40+28+4=72 for Nano, since MoE and dense FFN layers count separately and some blocks skip FFN) and adds both architectures to his LLM Architecture Gallery.",
+      "one_liner": "Mistral 5 混合架构拆解：8/40 softmax + 32/40 linear attention，MQA 加 DSA 稀疏索引每 token 最多 2048 位置",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/a219fa2f.md",
+      "images": [],
+      "added_date": "2026-12-21",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a0e91482",
+      "title": "How I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source": {
+        "platform": "blog",
+        "author": "Paul Koeck",
+        "original_date": "2026-12-19"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "idor",
+        "google-gemini",
+        "vulnerability-disclosure"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Paul Koeck 披露 Gemini Web 背后 Punctual 推送服务的 IDOR：长任务的完成更新靠浏览器注册 watch 订阅，watch 请求体的对象路径里带用户 ID 和账号过滤；把账号过滤删掉后订阅照样打开，其他用户的聊天标题更新实时流进来，登出且无 cookie/OAuth 也不设限，标题甚至直接在路径里泄露；经 Google VRP 上报（赏金 31337 美元），文中记录修复后 watch 仍生效及完整披露时间线",
+      "summary_en": "Security researcher Paul Koeck describes an IDOR in Google's Punctual push-update service used by Gemini Web. Long-running Gemini tasks stream completion updates through Punctual \"watches\", and the watch body's object path embeds the user's ID with an account filter. Removing the account filter from the subscription was accepted rather than rejected: the watch opened fine and updates for other users' chats, including their titles, streamed in, even signed out with no cookies or OAuth token; the title was also leaked in the request path. He reported it via Google VRP (bounty $31,337), and documents that the watch kept working after the fix, plus a disclosure timeline. A concrete field note on how agent/chat backend streaming subscriptions need server-side scoping, not client-supplied filters.",
+      "one_liner": "Gemini 的 Punctual 推送服务 IDOR：删掉 watch 里的账号过滤即可收到所有用户聊天标题，无凭证也生效",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/a0e91482.md",
+      "images": [],
+      "added_date": "2026-12-21",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a1a5b4e5",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "url": "https://arxiv.org/abs/2612.29410",
+      "source": {
+        "platform": "arxiv",
+        "author": "Arnav Mantro, Leslie Barrett",
+        "original_date": "2026-12-17"
+      },
+      "category": "agents",
+      "tags": [
+        "faithfulness",
+        "attribution",
+        "evaluation",
+        "nli"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "这篇 cs.CL 论文研究 LLM 答案逐条 claim 是否被引用证据支撑的归因评估：词面重叠模型式微，NLI 模型漏掉部分信号， AttributionBench 上大微调模型最好但 OOD 退化且原因不明；作者提出缺失的一环是双向性，把 claim 与证据间的蕴含双向检查固化成 bidirectional cross-encoder 打分，模型轻量可扩展却能与 SOTA LLM 评估器打平，并用该架构解释词面距离与忠实归因差距的概念机制",
+      "summary_en": "Evaluating whether each claim in an LLM answer is fully supported by its cited evidence remains open: lexical-overlap models have declined, NLI models miss part of the signal, and large fine-tuned evaluators do best on benchmarks like AttributionBench but degrade OOD, without a clear explanation of why. The paper argues the missing piece is bidirectionality: attribution judgments need entailment checked in both directions between claim and cited evidence, codified into a bidirectional cross-encoder scoring approach. The resulting model is lightweight and extensible yet competitive with SOTA LLM-based evaluators, and the authors use the architecture to expose the conceptual mechanism behind the gap between lexical distance and faithful claim attribution.",
+      "one_liner": "归因评估补上双向性：bidirectional cross-encoder 轻量打分，效果追平 SOTA LLM 评估器并解释词面与忠实度差距",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/a1a5b4e5.md",
+      "images": [],
+      "added_date": "2026-12-21",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "8575d029",
+      "title": "Entropy-Weighted Window Coverage for Auditing Language Model Watermarks",
+      "url": "https://arxiv.org/abs/2612.29372",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jun Yang",
+        "original_date": "2026-12-17"
+      },
+      "category": "models",
+      "tags": [
+        "watermarking",
+        "robustness-audit",
+        "entropy"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "针对滑窗式 LLM 水印（密钥与前 L 个 token 哈希打分，检测器按 p 值低于 alpha 报警）的黑盒鲁棒性审计：攻击者在拿不到生成器，tokenizer，密钥和检测器查询的条件下，能否在限额词数替换后保持 p>=alpha 且语义不变；提出 CWEC，因替换一个 token 会扰动最多 L+1 个位置的密钥查询，用跨家族小代理模型估熵与 surprisal，贪心最大化新增覆盖熵并扣首 token surprisal 惩罚以保护罕见实词，再由 infilling 模型替换；在三大模型家族共 450 条 OpenAI textGrain 文本上，20% 词预算即可逃逸检测",
+      "summary_en": "For sliding-window LLM watermarks (where a secret key hashed with the preceding L tokens scores candidate tokens, and detectors flag passages below significance alpha), the paper studies black-box robustness auditing: can an attacker replace a bounded word budget without any access to generator, tokenizer, key, or detector queries, keeping p >= alpha while preserving meaning. It introduces CWEC (Cascaded Window-Entropy Cover): since replacing one token perturbs keyed lookups across up to L+1 positions, a small cross-family proxy model estimates entropy and surprisal, and greedy selection maximizes newly covered proxy entropy minus a first-token surprisal penalty that protects rare content words, with an infilling model performing replacements. Across 450 textGrain (OpenAI entropy-calibrated watermark) passages from three model families, a 20% word budget defeats detection.",
+      "one_liner": "CWEC 水印逃逸审计：黑盒替换 20% 词即可让 OpenAI textGrain 滑窗水印 p 值回到不显著",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/8575d029.md",
+      "images": [],
+      "added_date": "2026-12-21",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "5b82c4a6",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "https://arxiv.org/abs/2612.29450",
+      "source": {
+        "platform": "arxiv",
+        "author": "Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber, Bill Psomas, Simon Clematide, Juri Opitz",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "embeddings",
+        "dimensionality-reduction",
+        "retrieval",
+        "efficiency"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "文本嵌入动辄数百上千维，检索，聚类，分类与语义搜索在大规模下的存储与效率代价明显；论文系统比较多种现代嵌入骨干，压缩比与下游任务上的 post-hoc 降维方法，并提出 GeoPres：训练一个保持成对距离的线性映射来显式保留空间几何；实验给出粗细两档 tradeoff 画像，指出哪些任务更吃压缩嵌入，GeoPres 平均显著优于其余方法，包括更昂贵的非 post-hoc 方案，给出选型建议",
+      "summary_en": "Text embeddings with hundreds to thousands of dimensions create storage and efficiency costs at scale for retrieval, clustering, classification and semantic search. This paper systematically studies post-hoc dimensionality reduction across multiple modern embedding backbones, compression ratios and downstream tasks, and introduces GeoPres, a simple flexible method that explicitly preserves spatial geometry via a linear map trained to preserve pairwise distances. Experiments give coarse and fine-grained profiles of the tradeoffs and show which tasks favor compressed embeddings; GeoPres statistically significantly outperforms other methods on average, including costlier non-post-hoc alternatives, yielding practical recommendations for choosing compression techniques for text embedding models.",
+      "one_liner": "嵌入 post-hoc 降维系统评测：GeoPres 用保持成对距离的线性映射，平均显著优于更贵的非 post-hoc 压缩",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/5b82c4a6.md",
+      "images": [],
+      "added_date": "2026-12-21",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "caaeaed5",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "url": "https://arxiv.org/abs/2612.29444",
+      "source": {
+        "platform": "arxiv",
+        "author": "Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker, Muhammad Haris Khan, Salman Khan, Fahad Shahbaz Khan",
+        "original_date": "2026-12-17"
+      },
+      "category": "infra",
+      "tags": [
+        "video-world-models",
+        "caching",
+        "edge-inference",
+        "serving"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "视频世界模型采样轨迹上神经评估开销大，缓存跳过部分评估但近似输出会偏移轨迹，且恰好在跳过时误差不可观测；论文提出免训练的 DARC 控制器，把每次新鲜评估用两次：作为锚点按隐状态与 timestep 几何预测完整输出，又作为反馈依据调用前预测误差校准预测器，累计暴露度显示预测不可靠时重新锚定；跳过步零额外神经评估，不改原调度与求解器，路由信号追踪复用误差的 Spearman rho 达 0.95（此前至多 0.50），四个世界模型家族七个基准上边缘 Jetson AGX Thor 端到端加速 2.4-3.0 倍，能耗降 59-70%，GPU 至多 3.8 倍",
+      "summary_en": "Video world models need many expensive neural evaluations along the sampling trajectory; caching skips some but each approximate output shifts the trajectory and its error is unobservable exactly when the evaluation is skipped. The paper introduces DARC, a training-free controller that uses every fresh evaluation twice: as an anchor to predict outputs from recent anchors via latent-state and timestep geometry, and as feedback to calibrate the predictor from pre-call forecast errors, reanchoring once accumulated exposure shows prediction is unreliable. Its routing signal tracks reuse error better than prior caches (Spearman rho 0.95 vs at most 0.50). Across four world-model families and seven benchmarks DARC reaches 2.4-3.0x end-to-end speedup with 59-70% lower energy on the edge Jetson AGX Thor and up to 3.8x on GPUs, adding no neural evaluation on skipped steps.",
+      "one_liner": "DARC 免训练视频世界模型缓存：锚点预测+误差校准自适应重锚定，Jetson 边缘 2.4-3.0x 加速省 59-70% 能耗",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/caaeaed5.md",
+      "images": [],
+      "added_date": "2026-12-21",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-21",
-  "total_entries": 3995
+  "total_entries": 4001
 }
