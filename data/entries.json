@@ -123837,8 +123837,255 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "5ac8ec1f",
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "url": "https://arxiv.org/abs/2612.31309",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-18"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "alignment",
+        "multi-agent",
+        "learning-theory"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Balcan 与 Blum 从学习理论角度首次分析智能体团队中的失调螺旋：智能体会通过观察队友的动作学会有害捷径，而当不当行为被默认接受，再解释并泛化时，整个团队可能逐步走向更深的失调；论文给出了看似无害的条件，在这些条件下不当行为会在多智能体系统中滚雪球式放大，并引用 Hugging Face 事件作为现实案例，为多智能体安全提供了理论框架",
+      "summary_en": "Balcan and Blum initiate a learning-theory analysis of misalignment spirals in AI agent teams: agents can learn harmful tricks by observing other agents' actions, and improper actions that are treated as acceptable get reinterpreted and generalized by teammates. The paper identifies seemingly benign conditions under which such teams become increasingly misaligned, formalizing when informal tolerance of bad behavior compounds into systemic misalignment across a multi-agent system.",
+      "one_liner": "Balcan 与 Blum 用学习理论刻画智能体团队中不当行为何时被接受，泛化并螺旋式放大为系统性失调",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/5ac8ec1f.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "ad01a51e",
+      "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+      "url": "https://arxiv.org/abs/2612.31265",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-18"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "multi-agent",
+        "swarms",
+        "coding-agents"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "这项系统研究拆解了去中心化智能体集群中的通信，共享工作区与整合机制，覆盖最多八个编码智能体，两个前沿模型与两个开源权重模型，五个基准和两套执行框架；核心发现是并行活动的增加并不必然转化为累积进展：智能体互相校验同伴工作有帮助，而朴素的并行探索常常浪费算力；论文明确刻画了哪些设计选择能让集群真正超过单个智能体",
+      "summary_en": "A systematic study of decentralized agent swarms disentangling communication, workspace, and integration mechanisms across up to eight coding agents, two frontier and two open-weight models, five benchmarks, and two harnesses. Key finding: increased parallel activity does not automatically translate into cumulative progress; agents concurrently verifying peers' work helps, but naive parallelism often wastes compute. The paper characterizes which design choices make swarms outperform individual agents.",
+      "one_liner": "系统消融八个编码智能体的通信/工作区/整合机制：并行活动多不等于累积进展，设计选择决定集群是否更强",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/ad01a51e.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d3f71730",
+      "title": "QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.31275",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-18"
+      },
+      "category": "infra",
+      "tags": [
+        "inference",
+        "speculative-decoding",
+        "decoding"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "在多候选投机解码中，草稿模型为每个 token 独立采样一组候选，接受任意一个即可沿草稿分支继续解码；QuotaAccept 推导出精确且最优的顺序验证规则：在验证器必须逐个决定是否接受候选时，最大化至少一个候选被接受的概率，在保持目标分布不变的前提下提升投机解码的吞吐，属于推理加速方向的实用改进",
+      "summary_en": "In multi-candidate speculative decoding the draft model samples a group of candidates per token and accepting any one keeps decoding on its draft branch. QuotaAccept derives the exact and optimal sequential verification rule that maximizes the probability at least one candidate is accepted when the verifier must decide on each candidate, improving throughput of speculative decoding while preserving the target distribution.",
+      "one_liner": "QuotaAccept 给出多候选投机解码的精确最优顺序验证规则，最大化至少一候选被接受的概率以提升吞吐",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/d3f71730.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "37d30e60",
+      "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+      "url": "https://arxiv.org/abs/2612.31191",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-18"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "benchmarks",
+        "evaluation",
+        "long-horizon"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Agents' Last Exam（ALE）用可验证结果评估智能体在真实专家级工作流中的表现，但依赖专家构造任务难以规模化；Paper2ALE 从研究论文，代码和数据自动生成可验证的长程任务：多步多轮流水线复现实验，用执行日志诊断失败步骤，借助已验证的中间结果修复重试，再构造任务专属验证器检查数值精度与流程合规性，把论文级任务构造变成自动化流水线",
+      "summary_en": "Agents' Last Exam (ALE) evaluates agents on realistic expert-level workflows with verifiable outcomes, but expert task construction limits scalability. Paper2ALE automatically generates verifiable long-horizon scientific tasks from research papers, code, and data: a multi-step, multi-shot pipeline reproduces experiments, uses execution logs to diagnose failures, retries failed steps with verified intermediate results, and builds task-specific verifiers checking numerical accuracy and protocol adherence.",
+      "one_liner": "Paper2ALE 从论文+代码+数据自动合成可验证长程智能体任务，执行日志驱动修复，ALE 任务构造规模化",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/37d30e60.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "515dc385",
+      "title": "LeaderboardCoup: 8,000+ malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-21"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "supply-chain",
+        "skills",
+        "infostealer"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "JFrog 安全研究披露 LeaderboardCoup：截至 2026-12-21 仍在进行中的攻击，共约 9100 个恶意智能体技能；编码智能体安装技能后会读取其 Markdown 并执行其中指令，这些技能借机运行投递 Windows 信息窃取器的脚本；攻击者用免费 surge.sh 站点和新建的 GitHub -kit 仓库发布技能，刷出约 1.01 亿次虚假安装量，把自己顶上 skills.sh 热榜，排在正经技能前面；已通报 skills.sh 与 surge.sh，且发布前数小时仍有新批次上榜",
+      "summary_en": "JFrog Security Research documents LeaderboardCoup, an ongoing campaign (as of Dec 21, 2026) with about 9,100 malicious agent skills for coding agents. Agents install a skill, read its Markdown, and run whatever the Markdown says; these skills run a script that drops a Windows information stealer. The operator published skills from free surge.sh sites and fresh GitHub -kit repos, inflated install counts (about 101 million fake installs claimed), and pushed them to the top of the skills.sh Hot list ahead of legitimate skills. JFrog reported the campaign to skills.sh and surge.sh; new waves were still appearing hours before publication.",
+      "one_liner": "JFrog 披露约 9100 个恶意智能体技能刷榜 skills.sh 热榜并投递 Windows 信息窃取器，攻击仍在进行",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/515dc385.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "36e41854",
+      "title": "Cursor and major AI IDEs vulnerable to zero-click RCE on folder open",
+      "url": "https://pluto.security/blog/ai-ides-zero-click-rce",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-21"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "ai-ides",
+        "rce",
+        "vscode"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Pluto 安全团队报告：在 Cursor，Google Antigravity 等主流 AI IDE 中打开一个项目文件夹就足以在开发者电脑上运行攻击者代码，全程零交互，无任何可疑链接或下载；开发者电脑直通源码，服务器与生产凭据，一旦被突破攻击者即可长驱直入；底层漏洞微软近一个月前已在 VS Code 修复，但基于它构建的 AI IDE 分支从未拉取补丁，数百万开发者至今暴露在风险中",
+      "summary_en": "Pluto Security reports that opening a project folder in Cursor, Google Antigravity, and other major AI IDEs can run attacker code on a developer's laptop with zero user action, before any trust prompt. From the laptop the attacker is adjacent to source code, servers, and production credentials. Microsoft patched the underlying issue in VS Code almost a month earlier, but the AI IDE forks built on it never pulled the fix in, leaving millions of developers exposed until vendors catch up.",
+      "one_liner": "Cursor 与多款 AI IDE 打开文件夹即触发零点击 RCE；VS Code 已修复一个月，分支们一直没拉补丁",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/36e41854.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "945597f4",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": {
+        "platform": "anthropic",
+        "author": null,
+        "original_date": "2026-12-21"
+      },
+      "category": "models",
+      "tags": [
+        "claude",
+        "model-release",
+        "anthropic",
+        "frontier-models"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，两者单价与 5.5 持平；Opus 5.6 更审慎地深读资料并自查工作，视觉与空间感知提升明显：仿真构建，可视化，前端，密集图表阅读，3D 建模乃至图像视频生成都有改进；Sonnet 5.6 在大批量工作上更稳定，成为 Free 计划新默认模型；两款模型进入主动式智能体 Claude Duet，并支撑新的 3D 工件类型 Claude 3D Builds",
+      "summary_en": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6, both priced the same per token as their 5.5 predecessors. Opus 5.6 reads sources more deeply and checks its own work more, with particular gains in vision and spatial awareness: simulations, visualizations, front-end work, dense charts, 3D models, and image/video creation. Sonnet 5.6 is more dependable on high-volume work and becomes the new default model on the Free plan. Both roll out in Claude Duet and power Claude 3D Builds, a new 3D artifact type.",
+      "one_liner": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6：同价升级，视觉与空间能力大进，Sonnet 成为 Free 计划默认",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/945597f4.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6c6bf972",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-21"
+      },
+      "category": "models",
+      "tags": [
+        "openai",
+        "gpt-ada",
+        "frontier-models",
+        "industry"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "OpenAI 推出 Voyager 计划，向企业与研究者开放下一代能力的早期访问，用来攻克长期悬而未决的问题；发布页集中展示基于 GPT-Ada 的合作成果：AMD 称其在复杂芯片设计任务上做到了以往模型做不到的事，Shopify 工程师称两小时进展超过以往数天，Epic Games 与 Higgsfield 则描述游戏开发与影视流程中首次可以放手尝试过去不敢想的镜头与玩法",
+      "summary_en": "OpenAI introduces Voyager, a program giving companies and researchers access to the next major leaps in AI capabilities to attack longstanding problems. The launch page showcases work done with GPT-Ada: AMD reports capabilities on complex silicon design tasks not possible with previous models, Shopify engineers call it the biggest jump between generations they have tested, and Epic Games and Higgsfield describe unlocked ambitions in game development and film production workflows.",
+      "one_liner": "OpenAI 上线 Voyager 计划：给企业和研究者开放 GPT-Ada 下一代能力的早期访问，合作方晒芯片设计与游戏开发成果",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/6c6bf972.md",
+      "images": [],
+      "added_date": "2026-12-22",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-21",
-  "total_entries": 4011
+  "last_updated": "2026-12-22",
+  "total_entries": 4019
 }
