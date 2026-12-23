@@ -124056,7 +124056,9 @@
       "added_date": "2026-12-22",
       "updated_date": null,
       "github_stars": null,
-      "related": []
+      "related": [
+        "7f261ffd"
+      ]
     },
     {
       "id": "6c6bf972",
@@ -124707,8 +124709,165 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "ea39f805",
+      "title": "Nine predictions for 2027 from a generative AI realist",
+      "url": "https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a",
+      "source": {
+        "platform": "blog",
+        "author": "Gary Marcus",
+        "original_date": "2026-12-20"
+      },
+      "category": "industry",
+      "tags": [
+        "predictions",
+        "industry",
+        "gary-marcus",
+        "2027"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Gary Marcus 复盘其 2026 年 AI 预测并自评全中：AGI 未到来，家用机器人未量产，中美无决定性差距，神经符号与世界模型路线升温，Oracle 与 CoreWeave 大幅回落，AI 反弹首次成为美国中期选举议题；他称 Claude Code 是年度产品，认为主要厂商已放弃纯规模化叙事，转向 harness，loop 与代码解释器组合，但九条 2027 新预测仅向付费订阅者开放",
+      "summary_en": "Gary Marcus reviews his 2026 AI predictions, claiming all six landed: AGI did not arrive, humanoid domestic robots stayed out of mass production, the US keeps a narrow frontier lead while Chinese models win on price at the lower end, world-model and neurosymbolic bets heated up (Fei-Fei Li's company sold to AMD for over $8B), AI-adjacent stocks corrected hard (Oracle down two-thirds from his 'peak bubble' call, CoreWeave down 60%+), and AI backlash became a midterm election issue for the first time. He calls Claude Code the product of the year, argues major labs have moved past pure 'scale is all you need' toward harnesses, loops and code interpreters, and notes 16 of 17 high-confidence 2025 predictions landed. The nine new predictions for 2027 sit behind Substack's paywall; the visible portion grounds only the 2026 review.",
+      "one_liner": "Marcus 复盘 2026 预测六中六，九条 2027 预测锁在付费墙后",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/ea39f805.md",
+      "images": [],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "cc9428a2",
+      "title": "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+      "url": "https://minimaxir.com/2026/12/nano-banana-3",
+      "source": {
+        "platform": "blog",
+        "author": "Max Woolf (minimaxir)",
+        "original_date": "2026-12-20"
+      },
+      "category": "models",
+      "tags": [
+        "image-generation",
+        "google",
+        "nano-banana-3",
+        "evaluation"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Max Woolf 实测 Google 新发布的 Nano Banana 3：基于 Gemini 3.6 Flash 的自回归多模态架构，价格与 2.1 持平（1K 图 0.033 美元，2K 图 0.05 美元），新增 SVG 生成，多层组合与目标分割等创作向能力；作者对比 ChatGPT Images 后认为其输出首次稳定摆脱 AI slop 质感，提示工程的边际收益明显更高，已将 Nano Banana 3 设为 gemimg 库默认模型",
+      "summary_en": "Max Woolf reviews Google's Nano Banana 3, an autoregressive image model built on Gemini 3.6 Flash, priced the same as 2.1 ($0.033 per 1K image, $0.05 for 2K, which he recommends for detail). New creative features include SVG generation, multi-layer compositional output (each layer billed separately) and object segmentation. After failing for a year to beat 'AI slop' tells in ChatGPT Images via prompt engineering, he finds Nano Banana 3 reliably produces non-slop output on plain text-to-image prompts, and has made it the default model in his gemimg Python library. The piece includes his hands-on testing methodology and cost notes.",
+      "one_liner": "Nano Banana 3 实测：终于摆脱 AI slop 质感的自回归图像模型",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/cc9428a2.md",
+      "images": [],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7f261ffd",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "source": {
+        "platform": "blog",
+        "author": "Simon Willison",
+        "original_date": "2026-12-21"
+      },
+      "category": "models",
+      "tags": [
+        "anthropic",
+        "claude",
+        "model-release",
+        "policy"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Simon Willison 评 Anthropic 发布的 Claude Sonnet 5.6 与 Opus 5.6：定价与上代持平但能力明显升级，假期档附带双倍用量与免费重置；风头被新使用限制政策盖过，Anthropic 联合创始人称从下一款 Opus 起将阻止 LLM 预训练类研究，理由是防止外部借模型发现 compute multiplier；Willison 认为这是拉梯子行为，社区已出现排除 Anthropic 的 MITNC 许可证并扩散到上万仓库",
+      "summary_en": "Simon Willison covers Anthropic's Claude Sonnet 5.6 and Opus 5.6: same pricing as predecessors but apparently major capability upgrades, holiday-period 2x usage limits and a free reset. The release is overshadowed by Anthropic's new usage restrictions: co-founder Sam McCandlish said starting with the next Opus, Anthropic will block research on LLM pretraining, specifically compute multipliers, framing it as RSI safety. Willison reads it as pulling up the ladder behind outside researchers. The community backlash produced MITNC-1.0, a source-available 'MIT + NO CLAUDE' license already appearing in 11,000 repos per HN.",
+      "one_liner": "Claude 5.6 双发升级，却伴随限制外部预训练研究的争议新政",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7f261ffd.md",
+      "images": [],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "github_stars": null,
+      "related": [
+        "945597f4"
+      ]
+    },
+    {
+      "id": "bcd89349",
+      "title": "Human Knowledge and Misuse Risk",
+      "url": "https://borretti.me/article/human-knowledge-and-misuse-risk",
+      "source": {
+        "platform": "blog",
+        "author": "Fernando Borretti",
+        "original_date": "2026-12-21"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-safety",
+        "misuse-risk",
+        "open-weights",
+        "policy"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Fernando Borretti 提出 AI 时代的知识安全悖论：国家需要受教育者维持导弹，雷达与核威慑等尖端技术，但知识越多的人对国家越危险；若对齐后的 AI 劳动力可用，人脑中的知识在经济上冗余而风险犹存，国家可能以 misuse risk 为由收缩人类教育与知识获取；文章指出针对开放权重模型的滥用论证可机械套用到人类自身，是开放权重支持者需要直面的论证结构",
+      "summary_en": "Fernando Borretti argues that after AI, states face a knowledge-security tradeoff: they need educated people to build and maintain advanced technology, but knowledgeable humans are a standing risk. If aligned AI workers become viable, human knowledge becomes economically useless while remaining dangerous, so states may restrict human education on misuse-risk grounds. He shows that arguments against open-weight models (misinformation, cybercrime, bioweapons, misalignment) translate mechanically to humans themselves, and cites J.D. Pressman's comment that discomfort with superintelligent machines should imply discomfort with high-IQ humans. A Hobbesian framing of the intelligence-curse thesis relevant to open-weights policy debates.",
+      "one_liner": "AI 之后人类知识只剩风险没有回报？misuse-risk 论证的镜像",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/bcd89349.md",
+      "images": [],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4c714016",
+      "title": "My challenge to everyone making TLA+ model checkers",
+      "url": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers",
+      "source": {
+        "platform": "newsletter",
+        "author": "Hillel Wayne",
+        "original_date": "2026-12-22"
+      },
+      "category": "coding",
+      "tags": [
+        "formal-methods",
+        "tla-plus",
+        "ai-agents",
+        "model-checking"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Hillel Wayne 统计 2026 年 TLA+ 模型检查器从 2 个（TLC，Apalache）膨胀到 22 个，多数由 AI agent 性能爬坡生成，宣称比 TLC 快百倍甚至 4500 倍；但这些新检查器全靠与 TLC 的差分测试验证正确性，因此只能做 TLC 已能做的事；他发起挑战：实现 TLC 不支持的特性（如 \\EE 时序算子）来扩展可验证边界，而非只造更快的马",
+      "summary_en": "Hillel Wayne counts TLA+ model checkers growing from 2 (TLC, Apalache) at the start of 2026 to 22 by late December, most built by AI agents hill-climbing performance, with claimed 100x to 4500x speedups over the 1997-era Java TLC. But the new checkers validate correctness by differential testing against TLC on the same specs, so they can only do what TLC already does, faster. His challenge: implement features TLC cannot check (temporal-exists operators and other unsupported TLA+ constructs) to expand the frontier of what is verifiable, rather than building a faster horse.",
+      "one_liner": "22 个 TLA+ 检查器都是更快的马，Wayne 挑战 agent 去扩可验证边界",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/4c714016.md",
+      "images": [],
+      "added_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-23",
-  "total_entries": 4039
+  "total_entries": 4044
 }
