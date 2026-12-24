@@ -124866,8 +124866,163 @@
       "updated_date": "2026-12-23",
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "48726dc5",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "url": "https://arxiv.org/abs/2612.37731",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-22"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "agents",
+        "compiler-testing",
+        "llm-orchestration"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "FARM研究LLM编程代理做编译器wrong-code测试时的规模悖论：CPU卸载虽让token成本大降候选量提升3.6倍，但有效率从68%跌到22%，反而比单用Claude Code找到的独立有效bug更少作者把它建模为两级编排问题，用软加倍Thompson Sampling有效性门控调度事件触发builder回调和四级惰性在线去重解决28组配对GCC实验中，解耦短上下文执行让单次LLM成本降42%-47%，每有效bug成本2.84美元对13.16美元项目累计提交218个真实bug报告，其中156个确认68个修复，覆盖GCCLLVMSolidity编译器SMT求解器与CompCert",
+      "summary_en": "LLM coding agents excel at compiler wrong-code testing, but naive CPU offloading creates a throughput paradox: token cost drops and candidate volume rises 3.6x, yet validity collapses from 68% to 22% and fewer distinct valid bugs are found than with standalone Claude Code. FARM formulates this as a two-level orchestration problem and combines soft-doubling Thompson Sampling, validity-gated scheduling, event-triggered builder callbacks, and four-level lazy online deduplication. Across 28 paired GCC runs, decoupled short-context execution cuts per-run LLM cost by 42-47%; in end-to-end comparison, cost per valid bug is $2.84 vs $13.16 for standalone Claude Code. The project's agents filed 218 real-world bug reports (156 confirmed, 68 fixed), including 107 GCC wrong-code reports and 71 LLVM reports.",
+      "one_liner": "FARM用解耦编排解决LLM代理编译器测试的成本-有效性悖论，每有效bug成本13.16降至2.84美元",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/48726dc5.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "fd5f2c7a",
+      "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+      "url": "https://arxiv.org/abs/2612.37651",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-22"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "coding-agents",
+        "security",
+        "sft"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "LLM编程代理写出的功能正确代码仍可能带安全漏洞PurpAgent是首个把安全推理融入编程代理的脚手架：核心思路是把仓库证据转成明确的安全义务，在原有编码轨迹内引导验证与修复配套的PurpAgent 27B用合成编码轨迹与安全审查轨迹做交互监督微调，让单个模型原生胜任两种角色在SusVibes基准上，该脚手架对七个后端的联合功能+安全通过率比mini-SWE-agent提升2.15到14.52个百分点；27B模型取得36.56% FuncPass与17.74% SecPass，同规模开源模型领先，红队测试下Secure Apps比例从35.0%升至55.0%",
+      "summary_en": "Functionally correct code written by LLM agents can still introduce security vulnerabilities. PurpAgent Harness is the first scaffold that integrates security reasoning into coding agents: it translates repository evidence into explicit security obligations that guide verification and repair within the original coding trajectory. PurpAgent 27B is trained via mutual supervised fine-tuning on synthesized coding and security-review trajectories so a single model performs both roles. On SusVibes, the harness improves joint functional-and-security pass rate (SecPass) by 2.15-14.52 points over mini-SWE-agent across seven backends; PurpAgent 27B reaches 36.56% FuncPass and 17.74% SecPass, and third-party red-teaming lifts Secure Apps from 35.0% to 55.0%.",
+      "one_liner": "PurpAgent把仓库证据转为显式安全义务嵌入编码代理，SecPass最高提升14.52个百分点",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/fd5f2c7a.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7e489db5",
+      "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+      "url": "https://arxiv.org/abs/2612.37607",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-22"
+      },
+      "category": "infra",
+      "tags": [
+        "arxiv",
+        "inference",
+        "kv-cache",
+        "multi-agent"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "多智能体LLM系统共享模型时，可把发送方KV缓存交接给接收方以免重复prefill，但导入缓存未必匹配接收方上下文AttuneKV是首个让接收方首token时延与内存都低于稠密prefill的KV交接方法：只转发接收方第一个token，用层级注意力给消息位置排序决定重算，用删除各entry引起的注意力输出变化排序决定保留在12288输入token下，TTFT较稠密prefill加速2.92倍，交接内存降2倍，且避免KVCOMM约24GiB的锚点池，精度仅从77.10%降到76.95%，已被ICLR 2027接收",
+      "summary_en": "When multi-agent LLM systems share a model, the sender's KV cache can be handed off to avoid redundant prefilling, but the imported cache may not match the receiver's context. AttuneKV is the first KV handoff method to bring both receiver time-to-first-token and memory below dense prefill: it forwards only the first receiver-side token, then uses layerwise attention to rank message positions for recomputation and the attention-output change from removing each entry to rank positions for retention. At 12,288 incoming tokens it achieves a 2.92x TTFT speedup over dense prefill, cuts handoff memory 2.0x, avoids KVCOMM's ~24 GiB anchor pool, and holds 76.95% accuracy vs 77.10% for dense prefill on a ~10K-token workload. Accepted at ICLR 2027.",
+      "one_liner": "AttuneKV接收方感知KV缓存交接，多代理推理TTFT加速2.92倍且内存减半",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/7e489db5.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "58478417",
+      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+      "url": "https://arxiv.org/abs/2612.37726",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-22"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "research-practice",
+        "llm-influence",
+        "evaluation"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "作者提取2017到2027年ICLR全部10万篇投稿的研究想法（问题方法评测），追踪研究者所用技术工具箱的演化出人意料的是，Holm校正这类几十年前的统计方法在2027年出现与agent harness等新突破同样陡峭的使用峰值与往年99%的峰值工具不同，2027年30%的飙升工具找不到推广它们的近期论文，说明是LLM在推荐这些方法；这28个工具在其使用者的10%论文里还是核心贡献结论：LLM已经深度影响AI研究的评测实践，并开始塑造新方法的设计，配套ICLR 2027博客2026年12月2日发布",
+      "summary_en": "The authors extract the research idea (problem, method, evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit used to solve technical challenges evolves. Decades-old statistical techniques such as Holm correction spiked in 2027 as sharply as recent breakthroughs like agent harnesses. Unlike 99% of spiking tools in past years, 30% of tools spiking in 2027 cannot be traced to a recent paper that popularized them, suggesting LLMs recommended them; these 28 tools are a core contribution in 10% of the papers that use them. The findings suggest LLMs already heavily influence evaluation practices and are beginning to shape the design of new methods. Accompanies an ICLR 2027 blog post published December 2, 2026.",
+      "one_liner": "10万篇ICLR投稿分析显示Holm校正2027年使用飙升，三成工具疑似LLM推荐",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/58478417.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "05b5b634",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-22"
+      },
+      "category": "models",
+      "tags": [
+        "moonshot",
+        "kimi",
+        "model-release",
+        "efficiency"
+      ],
+      "source_type": "product",
+      "language": "en",
+      "summary_zh": "",
+      "summary_en": "Moonshot AI introduces Kimi K3.2 Flash, the first Flash (smaller, faster, cheaper) model in the Kimi family, built for everyday work after requests following Kimi K3. It ships a 1M context window with native image and video input support, and delivers strong performance across coding, reasoning, and agentic tasks. The company notes K3.1 Pro remains stronger on more demanding tasks, with a performance gap between K3.2 Flash and Pro that users should weigh when routing workloads.",
+      "one_liner": "Kimi K3.2 Flash发布：首个Flash档小模型，1M上下文原生图文视频输入，主打速度与成本",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/05b5b634.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-23",
-  "total_entries": 4044
+  "last_updated": "2026-12-24",
+  "total_entries": 4049
 }
