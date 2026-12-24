@@ -4,24 +4,24 @@
 
 ## 最新精选 Top 10
 
+- [Hermes Agent v1.1.0 The Marquee Release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0) ⭐3 · 2026-12-23 — Hermes Agent v1.1.0：视频生成扩到 49 个 FAL 模型，插件 SDK beta，多步 computer use 与断线续跑
+- [Codex CLI 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) ⭐3 · 2026-12-23 — Codex CLI 0.180：exec/review 支持 --effort，长时 MCP 任务实时进度，回合中可开会话或 resume
 - [PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651) ⭐5 · 2026-12-22 — PurpAgent把仓库证据转为显式安全义务嵌入编码代理，SecPass最高提升14.52个百分点
 - [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) ⭐5 · 2026-12-22 — Kimi K3.2 Flash发布：首个Flash档小模型，1M上下文原生图文视频输入，主打速度与成本
 - [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](https://arxiv.org/abs/2612.37726) ⭐5 · 2026-12-22 — 10万篇ICLR投稿分析显示Holm校正2027年使用飙升，三成工具疑似LLM推荐
 - [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731) ⭐5 · 2026-12-22 — FARM用解耦编排解决LLM代理编译器测试的成本-有效性悖论，每有效bug成本13.16降至2.84美元
 - [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) ⭐5 · 2026-12-22 — AttuneKV接收方感知KV缓存交接，多代理推理TTFT加速2.92倍且内存减半
+- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://arxiv.org/abs/2612.36899) ⭐4 · 2026-12-22 — 端云混合桌面 agent：每轮按推理复杂度选模型，云端 token 省 42.6%，配量化与投机解码保端侧速度
+- [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744) ⭐4 · 2026-12-22 — 一个预训练 MoE 派生跨内存档嵌套子模型族，半容量保 97.1% 精度省 45.9% 权重内存
 - [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers) ⭐4 · 2026-12-22 — 22 个 TLA+ 检查器都是更快的马，Wayne 挑战 agent 去扩可验证边界
-- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476) ⭐5 · 2026-12-21 — 前沿模型当权重空间程序员可交互式拆掉RL加固的安全对齐，5%权重锁可挡96.4%攻击增益
-- [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://arxiv.org/abs/2612.35488) ⭐5 · 2026-12-21 — LLM agent从零写C++布局布线工具，5项PPA全胜OpenROAD与商业EDA，无需现有引擎
-- [Intellect-4](https://arxiv.org/abs/2612.35428) ⭐5 · 2026-12-21 — 284B开源MoE以prime-agent原生RLM方式训练与评测，14个agentic基准13个胜同底座模型
-- [LeaderboardCoup: 8,000+ malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer) ⭐5 · 2026-12-21 — JFrog 披露约 9100 个恶意智能体技能刷榜 skills.sh 热榜并投递 Windows 信息窃取器，攻击仍在进行
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 703 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 953 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
-| AI 编程 | 507 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
+| 模型与实验室 | 704 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 955 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| AI 编程 | 509 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 307 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 374 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 187 | 论文、课程、提示工程、长文、方法论。 |
@@ -29,15 +29,15 @@
 
 ## 当前数据
 
-- 原始条目: 4049
-- 公开展示卡片: 3274
-- 有全文内容: 3136
-- 最近 7 天信号: 115
+- 原始条目: 4054
+- 公开展示卡片: 3279
+- 有全文内容: 3146
+- 最近 7 天信号: 116
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `agents`, `openai`, `coding-agents`, `multi-agent`, `claude-code`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `agent-harness`, `codex`
+`arxiv`, `benchmark`, `evaluation`, `agents`, `openai`, `coding-agents`, `multi-agent`, `claude-code`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `codex`, `agent-harness`
 
 ## 自动化约定
 

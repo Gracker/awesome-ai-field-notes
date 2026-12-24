@@ -125021,8 +125021,163 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "af37927c",
+      "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+      "url": "https://arxiv.org/abs/2612.36899",
+      "source": {
+        "platform": "arxiv",
+        "author": "DreamX Team (Yong Wang, Xiangxiang Chu, et al.)",
+        "original_date": "2026-12-22"
+      },
+      "category": "agents",
+      "tags": [
+        "desktop-agent",
+        "hybrid-inference",
+        "privacy",
+        "quantization"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "桌面 agent 普遍依赖云端推理，带来隐私和成本两难；本地模型能覆盖大量桌面任务，但复杂长程任务仍需云端互补；WorkX 在每轮对话按推理复杂度和预期工具调用选择本地或云端模型，在共享执行历史上维护各模型独立工作上下文，切换时增量更新，并结合混合精度量化，投机解码，分级状态缓存和自适应温控，在消费级设备算力与散热限制内高效推理；九段模拟多轮对话测试中，混合推理把云端 token 消耗降低 42.61%，API 费用估算降低 38.05%，综合评分从 95.53 降到 86.44；端侧优化取得 2.83 倍和 3.40 倍解码加速",
+      "summary_en": "WorkX is a desktop agent that integrates on-device and cloud inference: at each turn it selects a model based on reasoning complexity and anticipated tool use, and maintains model-specific working contexts over a shared execution history. To fit consumer-device compute and thermal limits it combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. Across nine simulated multi-turn conversations, hybrid inference cuts cloud token consumption by 42.61% and estimated API charges by 38.05% while composite score drops from 95.53 to 86.44; on-device optimizations yield 2.83x decoding speedup on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B. Submitted 22 Dec 2026.",
+      "one_liner": "端云混合桌面 agent：每轮按推理复杂度选模型，云端 token 省 42.6%，配量化与投机解码保端侧速度",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/af37927c.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "212ea9ca",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "https://arxiv.org/abs/2612.37744",
+      "source": {
+        "platform": "arxiv",
+        "author": "Chongjun Tu, Wei Cheng, Peng Ye, et al.",
+        "original_date": "2026-12-22"
+      },
+      "category": "models",
+      "tags": [
+        "moe",
+        "model-compression",
+        "distillation",
+        "nested-models"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "MoE 每 token 只激活少量专家，但全部专家都要驻留显存，单一 checkpoint 无法适配不同内存预算；逐档训练又成倍放大存储；Nested-MoE 提出两阶段框架，把一个预训练 MoE 改造成跨内存档位的严格嵌套完好专家子模型族：先用重排的后向专家排序移除完好专家，保留推理闭环；再做验证器保护的联合蒸馏，小模型通过验证后屏蔽大模型重叠专家的直接梯度；覆盖 Qwen，GLM，DeepSeek 七个 MoE 与九个基准：半容量下 Qwen3.5-35B-A3B 保留 97.1% 教师精度并省 45.9% 权重内存，DeepSeek-V4.1-Flash 省 28.8% 内存",
+      "summary_en": "Nested-MoE adapts one pretrained MoE into a strictly nested family of intact-expert sub-models across memory budgets via a two-stage framework: recalibrated backward expert ordering removes intact experts while preserving reasoning closure, then verifier-protected joint distillation trains sub-model pairs on the same offline teacher responses, blocking direct weight gradients on overlapping routed experts when the smaller passes verification. Across seven multimodal MoE backbones (Qwen, GLM, DeepSeek) and nine benchmarks it beats static expert-pruning baselines, exceeds width-sliced supernets by 10-36 points after recovery, and surpasses Sandwich KD on six models; at half capacity Qwen3.5-35B-A3B retains 97.1% teacher accuracy with 45.9% less BF16 weight memory. Submitted 22 Dec 2026.",
+      "one_liner": "一个预训练 MoE 派生跨内存档嵌套子模型族，半容量保 97.1% 精度省 45.9% 权重内存",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/212ea9ca.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7b85c72a",
+      "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+      "url": "https://arxiv.org/abs/2612.35410",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xintian Li, Zhishuai Zhang, Lu Jie",
+        "original_date": "2026-12-21"
+      },
+      "category": "agents",
+      "tags": [
+        "benchmark",
+        "llm-agents",
+        "ic-design",
+        "evaluation"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "现有基准把通过 DRC 与后仿真当作 LLM 生成模拟 IC 版图的成功标准，但通过验证的版图仍可能在版图依赖与可靠性效应下严重退化；BeyondDRC 构建 30 个 SkyWater SKY130A 模拟电路开放基准，以 248 小时专家参考版图为锚，用五个物理应力测试（冗余过孔，电迁移，衬底耦合，工艺梯度，阱邻近效应）计算严格 Pareto 胜率 Stress-Win%；270 次运行显示：前沿模型验证通过率 86.7% 到 100%，但 94.5% 的通过版图在至少一项应力测试落后人类专家，专家领先最强 agent 15.0 个百分点；简洁版图准则能显著缩小差距，纯视觉反馈无效",
+      "summary_en": "BeyondDRC is an open benchmark of 30 SkyWater SKY130A analog circuits anchored by 248 hours of full-custom human-expert reference layouts, scoring verified agent layouts with Stress-Win%, a strict Pareto win rate over five deterministic first-order physical stress tests (via redundancy, electromigration, resistive substrate coupling, process gradient, well proximity effect). Across 270 runs of nine LLM agents, frontier models pass basic verification on 86.7%-100% of circuits, yet 94.5% of passing layouts trail human experts on at least one stress test; human experts lead the strongest agent by 15.0 points on Stress-Win%. Concise layout guidelines sharply cut losses at zero stress-solver cost, while visual feedback alone fails. Submitted 21 Dec 2026.",
+      "one_liner": "30 个 SKY130A 模拟电路压测基准：过基础验证的 agent 版图 94.5% 仍落后人类专家 15 个百分点",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7b85c72a.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1fbbc677",
+      "title": "Hermes Agent v1.1.0 The Marquee Release",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0",
+      "source": {
+        "platform": "github",
+        "author": "NousResearch",
+        "original_date": "2026-12-23"
+      },
+      "category": "coding",
+      "tags": [
+        "hermes",
+        "agent-framework",
+        "release-notes",
+        "computer-use"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Hermes Agent 正式版从 v1.0.8 升到 v1.1.0，官方称自 v1.0.0 起累计约 9880 commits 与 2250 个合并 PR；要点：按参考图或指定人物与物体导出视频（FAL 模型扩到 49 个）；hermes_sdk 插件 SDK 进入 beta，Python 函数可装饰为 tool；computer use 支持一次规划多步点击，自由绘画小测从 337 秒降到 132 秒；语音延迟降到 1 到 2 秒；长会话压缩改后台预写，触发约 0.1 秒；断网后同一请求最长可续约 6 小时，SSH 机器可注册为命名目标",
+      "summary_en": "Hermes Agent v1.1.0 (Marquee release, Dec 23 2026) rolls up ~9,880 commits and ~2,250 merged PRs since v1.0.0 and fully documents the v1.0.1-v1.0.8 patch tags. Headline features: directing video from reference images/people/objects (FAL models 21 to 49, requires paid Nous or FAL_KEY); hermes_sdk plugin SDK beta turning plain Python functions into tools; computer use that plans multi-step click/keyboard sequences (freeform drawing benchmark 337s to ~132s); Voice Chat first-token latency cut to ~1-2s; long-chat compaction moved to background pre-write (~0.1s trigger); resumable in-flight requests up to ~6 hours after connection loss; hermes machines add for naming SSH machines; Cloud copy now runs side-by-side instead of overwriting.",
+      "one_liner": "Hermes Agent v1.1.0：视频生成扩到 49 个 FAL 模型，插件 SDK beta，多步 computer use 与断线续跑",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/1fbbc677.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6521b4b1",
+      "title": "Codex CLI 0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "source": {
+        "platform": "github",
+        "author": "openai",
+        "original_date": "2026-12-23"
+      },
+      "category": "coding",
+      "tags": [
+        "codex",
+        "cli",
+        "release-notes",
+        "mcp"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "OpenAI Codex CLI 正式版从 0.179.0 升到 0.180.0；codex exec/review 新增 --effort 推理力度设置，本地另可设 --verbosity；符合条件的 workspace-write 会话默认走自动 approval review，并尊重显式 reviewer 与托管策略；长时 MCP 任务可跟踪到结束并显示实时进度；回合进行中可新开会话或按 ID resume；Pre-release 头已到 0.181.0-alpha.13，正式能力以 0.180 为准",
+      "summary_en": "Codex CLI 0.180.0 (tag rust-v0.180.0, Dec 23 2026): reasoning effort is now settable via --effort in codex exec and codex review, with local --verbosity and --reasoning-summary; local commands can control service tier, approval reviewer, web search, and memory reads; eligible workspace-write sessions default to automatic approval review while respecting explicit reviewer choices and managed policies; Codex can follow long-running MCP tasks to completion with live progress in the TUI and codex exec; new sessions, resume by name or ID, and settings can be opened mid-turn; split view opens file links from either chat. Pre-release head is already 0.181.0-alpha.13.",
+      "one_liner": "Codex CLI 0.180：exec/review 支持 --effort，长时 MCP 任务实时进度，回合中可开会话或 resume",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/6521b4b1.md",
+      "images": [],
+      "added_date": "2026-12-24",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-24",
-  "total_entries": 4049
+  "total_entries": 4054
 }
