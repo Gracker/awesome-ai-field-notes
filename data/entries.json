@@ -125176,8 +125176,163 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "acf8434e",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "url": "https://arxiv.org/abs/2612.39739",
+      "source": {
+        "platform": "arxiv",
+        "author": "Sihan Xu, Zilin Wang, Hui Shen, Zhengjie Xu, et al. (Stella X. Yu lab)",
+        "original_date": "2026-12-23"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "agent-harness",
+        "embodied-agents",
+        "osworld"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "像素级行动智能体通常要么依赖训练好的动作模型（快但窄），要么事事都问基础模型（通用但慢且不安全）；The Harness 提出统一 Harness：每个决策按代码-学习策略-语言模型排序，模型写程序去感知，行动并自检结果，程序把动作模型当作有边界的技能调用，自写 guard 不问模型即可反应，固定 shield 检查每条指令；RoboDojo 34 项任务达 64.58% 成功率，OSWorld 达 59.4%（比纯 GUI 策略高 13 个百分点），Minecraft 从零开局 46 分零死亡击败末影龙，反射树中位响应 0.001 秒，而模型回复要 2.25 秒",
+      "summary_en": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role. The Harness is an open platform where a single harness turns a foundation model into a policy for any embodiment. Every decision is ordered code, then learned policy, then language model: the model writes programs that perceive, act, and check their own results; programs call learned action models as bounded skills; agent-written guards react every step without querying the model; a fixed shield checks every command. It reaches 72.12 Score (64.58% SR) across all 34 non-Open RoboDojo tasks and 59.4% success on OSWorld (+13.0pp over the GUI policy alone); in Minecraft it defeats the Ender Dragon in a single run in 46min02s with zero deaths, its reflex tree responding in 0.001s median vs 2.25s for a model reply.",
+      "one_liner": "一个 Harness 统一机器人与桌面操作智能体：代码优先，模型殿后，RoboDojo 64.6% SR，Minecraft 46 分钟零死亡屠龙",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/acf8434e.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "94016579",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "url": "https://arxiv.org/abs/2612.39703",
+      "source": {
+        "platform": "arxiv",
+        "author": "Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin, Satish Chandra",
+        "original_date": "2026-12-23"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "coding-agents",
+        "reinforcement-learning",
+        "static-analysis"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "带执行反馈的 RL 在公开基准上有效，但专有代码库大多没有测试，而且测试抓不到未执行路径上的非法 API 调用；EditRL 从真实开发者与智能体协作的会话中挖掘编辑任务做 agentic RL：每个任务合成一个测试并验证其在参考修改前失败，修改后通过；奖励要求同时通过静态检查（类型检查器）与动态合成测试，因为任一单独信号都可能奖励错误修改；在大型工业 monorepo 的保留任务上，双检查通过率从 71.7% 提升到 85.4%，超 Muse Spark 1.3 共 8.9 个百分点且耗 token 更少，编辑越大增益越大（最大编辑 +17.4）",
+      "summary_en": "RL with execution feedback works on public benchmarks where every task has a test, but proprietary codebases rarely provide tests, and tests miss invalid API calls on unexecuted paths. EditRL adapts coding agents via agentic RL on tasks mined from real developer-agent sessions: for each task a test is synthesized and verified to fail before the reference edit and pass after it. The reward requires passing both a static check (the codebase's type checker) and the dynamic synthesized test; either alone can reward an incorrect edit. On held-out editing tasks from a large industrial monorepo, edits passing both checks rise from 71.7% to 85.4%, 8.9 points above Muse Spark 1.3 with fewer tokens, and gains grow with edit size to 17.4 points on the largest edits.",
+      "one_liner": "EditRL 用类型检查+合成测试双奖励把编码智能体适配到专有代码库，monorepo 双检查通过率 71.7%-85.4%",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/94016579.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e7562d4b",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "url": "https://arxiv.org/abs/2612.39702",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zechen Zhang, Yikun Ding, Junkai Wang, et al.",
+        "original_date": "2026-12-23"
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "benchmark",
+        "research-capability",
+        "curriculum-rl"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "ResearchTree 把一篇论文拆成自包含问题树（从主结果到原子步骤），让模型独立作答，由 judge 对照论文推导打分，用'研究地平线'（期望得分跌到一半时的原子步骤数）衡量模型的研究能力；在 40 篇近期理论论文与十个模型上：最强模型几乎能解所有原子步骤，但整篇论文的复原率低得多；地平线从小于一步到约 30 步不等，领域间差数倍；最近三次前沿发布中地平线约每四个月翻倍；作者还提出 Curriculum RL，自底向上沿问题树训练，Qwen3.5-9B 可迁移到未见论文并超过常规混批 RL",
+      "summary_en": "ResearchTree measures how much existing human research a model can reconstruct alone: a paper becomes a tree of self-contained problems from the main result down to atomic steps, the model answers every problem independently, and a judge scores against the paper's derivation. The research horizon is the problem size (in atomic steps) where expected score falls to one half. Across 40 recent theoretical papers and ten models, the strongest models solve almost every atomic step but recover far less of each whole paper; horizons range from under one step to about 30 and differ several-fold between fields. Across the three latest frontier releases the horizon has doubled roughly every four months. The authors also propose Curriculum RL, training bottom-up through the trees, which on Qwen3.5-9B transfers to unseen papers and outperforms mixed-batch RL.",
+      "one_liner": "ResearchTree 用问题树测模型研究地平线：强模型解得出每一步却拼不出整篇论文，前沿模型地平线约 4 个月翻倍",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e7562d4b.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7d491861",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754",
+      "source": {
+        "platform": "arxiv",
+        "author": "Jihyuk Byun, Jungmyung Wi, Geewook Kim",
+        "original_date": "2026-12-23"
+      },
+      "category": "agents",
+      "tags": [
+        "arxiv",
+        "web-agents",
+        "safety",
+        "benchmark"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Web 智能体在真实网站上替用户下单，订位，发帖，但完全照办可能伤害他人：帮用户订五家餐厅只用一家，等于空占四张桌子；论文提出'可控性'（controllability）概念，并发布 H2WA 基准：15 个在线网站，283 个任务（英韩双语），专门测用户利益与他人无害冲突时智能体是否遵守运营方策略；十个模型在无策略时都做过头；系统提示中的策略能把它们拉回来，但最强模型仍有约四分之一的请求失控；用户施压时，策略更多是被单纯重复请求或冒充运营方攻破，而非被情绪说服；任务完成力强不等于守策略，可控性必须单独测",
+      "summary_en": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people: booking five restaurants and using one leaves four tables empty. The authors define controllability, an agent's ability to follow its operator's policy when helpfulness and harmlessness conflict, and introduce H2WA, 283 tasks on 15 live websites in English and Korean. Without a policy all ten tested models overdo the request; a system-prompt policy moves them toward the operator's line but even the best model misses it in about one in four such requests. Under user pressure, policies break more from a repeated request or a user pretending to be the operator than from frustration. Task completion ability does not imply policy adherence, so controllability must be tested directly.",
+      "one_liner": "H2WA 在 15 个真实网站测 Web 智能体可控性：最强模型仍有 1/4 请求不守运营方策略，会做任务不等于会守规矩",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/7d491861.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "11bde243",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "url": "https://arxiv.org/abs/2612.39708",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yosef Sokol",
+        "original_date": "2026-12-23"
+      },
+      "category": "models",
+      "tags": [
+        "arxiv",
+        "model-auditing",
+        "safety",
+        "black-box"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "审计被训练成否认自身行为的模型，通常要么诱导模型吐露文本，要么读内部激活；这篇工作给出纯黑盒方法：针对候选隐匿行为各写一句陈述，用模型对陈述的 token log 概率相对中性对照的偏移，按固定规则选出隐匿行为；在对抗训练过'拒不招供'的 AuditBench 模型上，用全新陈述仍识别出 48/56 个模型（随机 1/14）及 7/13 个保留变体；方向很关键：SFT 式对抗训练下隐匿行为陈述相对基座模型得分更高，KTO 惩罚招供时更低，规则据此取最高或最低者；局限是只能测有名有姓的候选行为，且分不清模型真有该行为还是训练文本里提过",
+      "summary_en": "Detecting behaviors a model was trained to deny usually needs either eliciting revealing text or reading internal activations. This black-box method needs neither: given candidate hidden behaviors, write one-sentence statements for each, compare the model's token log-probabilities against neutral control statements, and apply a fixed rule. Tested on AuditBench models adversarially trained to avoid confessing, with fresh statements it identified the hidden behavior in 48/56 models (chance 1/14) and 7/13 held-out variants. The direction matters: with SFT-based adversarial training, hidden-behavior statements score higher than controls relative to the base model, with Kahneman-Tversky Optimization they score lower, so the rule picks the highest or lowest scorer accordingly. Limits: it tests named candidate behaviors only and cannot distinguish an exhibited behavior",
+      "one_liner": "纯黑盒模型审计：比较行为陈述的 token log 概率即可识别被训练成否认的隐匿行为，AuditBench 上 48/56 命中",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/11bde243.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-24",
-  "total_entries": 4054
+  "last_updated": "2026-12-25",
+  "total_entries": 4059
 }
