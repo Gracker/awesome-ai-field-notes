@@ -125331,8 +125331,161 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "e5f811cd",
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "source": {
+        "platform": "blog",
+        "author": "Boris Cherny",
+        "original_date": "2026-12-21"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-coding",
+        "software-engineering",
+        "claude-code",
+        "singularity"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Claude Code 创始负责人 Boris Cherny 回顾 1948 年以来编程抽象的三次跃迁：机器码，高级语言，提示词，认为 LLM 正把写软件的摩擦再降一个数量级；Anthropic 近乎 100% 新代码由 Claude 写出，Google 约 75%，单人产出相当于过去 10-100 名工程师而缺陷率反降；他定义软件奇点为构建快于规划，瓶颈从编码转向想象与表达",
+      "summary_en": "Boris Cherny, creator of Claude Code, traces three eras of programming abstraction since 1948: machine code, high-level languages, and prompting AI. He reports that nearly 100% of new code at Anthropic is now written by Claude, Google says three quarters of its new code is AI-generated, and one product engineer's output now equals what 10-100 engineers produced a couple of years ago, while shipped defects have decreased substantially. Task length models can complete autonomously has grown from about 50 minutes (March 2025) to 30-40 hours. He defines the software singularity as the point where software becomes faster to build than to plan: the bottleneck shifts from writing code to articulating what should be built.",
+      "one_liner": "Claude Code 作者提出软件奇点：写代码快过规划代码，瓶颈从编码转向想象与表达",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/e5f811cd.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "3a7f556b",
+      "title": "Sergey Levine Will we unlock general-purpose robotics in 2027?",
+      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
+      "source": {
+        "platform": "blog",
+        "author": "Dwarkesh Patel",
+        "original_date": "2026-12-22"
+      },
+      "category": "industry",
+      "tags": [
+        "robotics",
+        "embodied-ai",
+        "interview"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Dwarkesh 与 UC Berkeley 的 Sergey Levine 长谈 71 分钟，讨论通用机器人能否在 2027 年解锁：Levine 认为机器人是当前最重要却被忽视的 AI 趋势，对话覆盖机器人学习的数据规模，仿真到真机迁移，基础模型在具身控制上的瓶颈与商业化路径，附完整逐字稿",
+      "summary_en": "A 71-minute Dwarkesh Patel conversation with Sergey Levine (UC Berkeley) on whether general-purpose robotics arrives in 2027. Levine argues robotics is the most important and most neglected trend in AI, and the discussion covers data scaling for robot learning, sim-to-real transfer, bottlenecks of foundation models in embodied control, and paths to commercial deployment. Full transcript available.",
+      "one_liner": "Sergey Levine 谈通用机器人 2027 时间表：数据，sim-to-real 与具身控制的瓶颈",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/3a7f556b.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "78a2b89d",
+      "title": "The 2026 Hater's Guide To The AI Bubble",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble",
+      "source": {
+        "platform": "blog",
+        "author": "Ed Zitron",
+        "original_date": "2026-12-23"
+      },
+      "category": "industry",
+      "tags": [
+        "ai-bubble",
+        "economics",
+        "industry-analysis"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Ed Zitron 年度长文盘点 AI 泡沫：散户持有美股 10%，纳指 100 过半市值押注 AI 交易，hyperscaler 万亿资本开支未见对应 AI 收入，数据中心债务借道 SPV 由保险与退休金承接，内存涨价推高建设成本并推高利率形成恶性循环；文章逐一拆解 Oracle，SoftBank，Broadcom 的循环交易，论证能买单的客户基础并不存在",
+      "summary_en": "Ed Zitron's year-end takedown of the AI economy: retail investors now own 10% of the US stock market and more than half of the NASDAQ 100 is tied to the AI trade; hyperscalers have spent over a trillion dollars on capex without revenue growth clearly attributable to AI; hundreds of billions in data-center debt flows through SPVs backed by insurance and retirement funds; memory-price spikes raise build costs while lenders demand higher rates. He dissects circular deals around Oracle, SoftBank and Broadcom and argues the customer base able to pay for the buildout does not exist.",
+      "one_liner": "Zitron 2026 泡沫年度总结：万亿 capex，SPV 债务与不存在的客户基础",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/78a2b89d.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "67ca90b2",
+      "title": "An overview of inference economics",
+      "url": "https://martinalderson.com/posts/inference-economics-overview",
+      "source": {
+        "platform": "blog",
+        "author": "Martin Alderson",
+        "original_date": "2026-12-23"
+      },
+      "category": "infra",
+      "tags": [
+        "inference",
+        "gpu",
+        "economics",
+        "hardware"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Martin Alderson 把一年推理成本写作收拢成单篇总览：Hopper 到 Vera Rubin 三代 GPU 内存增速放缓而 FP8 算力近 4 倍跃升，四年前的 H100 租金仍约 B200 一半，贬值论被高估；解码吞吐受内存带宽除以激活参数约束，OpenRouter 43 个开源模型数据显示输出价格与激活参数相关性 0.76，低激活 MoE 架构是压低服务成本的关键杠杆",
+      "summary_en": "Martin Alderson consolidates a year of inference-cost writing into one overview: Hopper/Blackwell/Vera Rubin specs show memory growth slowing (80GB to 288GB) while FP8 compute jumps nearly 4x per generation; four-year-old H100s still rent for about half a B200's price with just under half the FP8 compute, so depreciation warnings are overblown. Output token throughput is bounded by memory bandwidth divided by active parameters; OpenRouter data across 43 open-weight models shows output price rising with active parameters (correlation 0.76), making low-activation MoE architectures the key lever on serving cost.",
+      "one_liner": "推理经济学总览：内存带宽，激活参数与 43 个开源模型的价格相关性数据",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/67ca90b2.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "05af6583",
+      "title": "My vibe-coded Go WiFi supplicant gets me online!",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant",
+      "source": {
+        "platform": "blog",
+        "author": "Michael Stapelberg",
+        "original_date": "2026-12-25"
+      },
+      "category": "coding",
+      "tags": [
+        "golang",
+        "gokrazy",
+        "coding-agents",
+        "linux"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "树莓派内核 6.18.65 关闭 gokrazy 依赖多年的固件 supplicant 后，Stapelberg 用 coding agent 构建纯 Go 的 gokrazy/vibe-supplicant，基于 nl80211 实现 WPA-PSK 连网；文章回顾 2017 年以来 WiFi 支持的演进（当年判定 C supplicant 太复杂无法用 Go 重写），并示范 agent 适合接手验收标准清晰但探索成本高的系统级工作",
+      "summary_en": "After Raspberry Pi kernel 6.18.65 switched off the firmware supplicant used by gokrazy since 2022, Michael Stapelberg used coding agents to build gokrazy/vibe-supplicant, a pure-Go WPA-PSK WiFi supplicant on top of nl80211. The post recounts the WiFi support history since 2017 (C supplicants judged too complex to rewrite in 2017, the 2022 one-nl80211-message discovery) and argues agents now fit this class of work: clear acceptance criteria (getting online), high exploration cost that previously killed motivation.",
+      "one_liner": "gokrazy 作者用 coding agent 写出纯 Go WiFi supplicant，替代被内核关停的固件方案",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/05af6583.md",
+      "images": [],
+      "added_date": "2026-12-25",
+      "updated_date": "2026-12-25",
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-25",
-  "total_entries": 4059
+  "total_entries": 4064
 }
