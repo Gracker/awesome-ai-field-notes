@@ -125670,8 +125670,298 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "301bf635",
+      "title": "去 AI 味 Skills Top 10：10 个 Claude Skills 横评与选型（shao__meng 转引 juampitech 整理）",
+      "url": "https://x.com/shao__meng/status/2091003945737236959",
+      "source": {
+        "platform": "x",
+        "author": "shao__meng",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "claude-skills",
+        "writing",
+        "humanizer",
+        "de-slop",
+        "tooling"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "shao__meng 转引 juampitech 整理的 10 个去 AI 味 Claude Skills 并逐一拆解：stop-slop 是被多方引用的结构化规则奠基来源，no-ai-slop 定位最小修改的人类编辑并带独立检测态，unslop 来自 Cursor 官方插件库，slopbeth 引入奥威尔六规则与可验证脚本，deslop 唯一覆盖论文与基金申请等科研写作，anti-ai-slop-writing 则在写作时就生效而非后处理。文章按单模式重写、双模式、多模式评分、审查导向、前置约束五种工作方式分类，再按通用散文、学术写作、短文本给出首选与备选，可直接当选型表用",
+      "summary_en": "shao__meng reshares juampitech's curated top-10 list of de-slop Claude Skills with a per-skill breakdown: stop-slop (Hardik Pandya) is the most-installed structured-rules foundation others build on; no-ai-slop (Peter Yang) is a minimal-edit human editor with a separate detect mode; unslop comes from Cursor's official plugin library; slopbeth brings Orwell's six rules plus a verifiable script; deslop is the only one explicitly covering academic writing (papers, abstracts, grant applications, reviewer replies); anti-ai-slop-writing enforces constraints at writing time rather than as post-processing. The piece groups the skills into single-pass rewrite, dual-mode, multi-mode scoring, review-first, and write-time-constraint workflows, then gives first choice and runner-up per content type: general prose, academic writing, and short text.",
+      "one_liner": "10 个去AI味 Skills 按工作模式分类：后处理重写、检测评分与前置硬约束各有侧重，学术写作首选 deslop",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/301bf635.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "00dcb0e6",
+      "title": "AI Agent 的下一道门槛：从真实工作中持续积累经验（Alloomi 全栈闭环与 OpenContext）",
+      "url": "https://x.com/iBigQiang/status/2091774281927860683",
+      "source": {
+        "platform": "x",
+        "author": "iBigQiang",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "ai-agents",
+        "continual-learning",
+        "memory",
+        "opencontext",
+        "alloomi"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "iBigQiang 拆解 Alloomi 让 Agent 从真实业务持续积累经验的全栈路径，围绕四层建闭环：整体上下文把人、对话、文件、决策与反馈放进同一条工作轨迹；自我演进的记忆模型筛选专家判断与客户反馈，经回放与后训练沉淀为模型能力；专家锚定约束学习方向避免在自身错误里循环；受控演进用质量门、监控与自动回滚保证变化可验证可撤销。公开基准包括 LongMemEval-S 97.6%，CL-Bench 从 21.5% 提到 47.6%，SWE-Bench-CL 80.6%。同时开源 OpenContext，把时序上下文、记忆检索、上下文修正与主动调度做成可嵌入的运行时",
+      "summary_en": null,
+      "one_liner": "Agent 第100次做同类任务不该和第1次一样：Alloomi 用四层闭环把专家判断与反馈沉淀为模型能力，并开源 OpenContext 运行时",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/00dcb0e6.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "34918d43",
+      "title": "Anthropic Academy 上线：13 门官方免费课程，含证书",
+      "url": "https://x.com/billtheinvestor/status/2032871520201224325",
+      "source": {
+        "platform": "x",
+        "author": "billtheinvestor",
+        "original_date": null
+      },
+      "category": "learning",
+      "tags": [
+        "anthropic",
+        "courses",
+        "claude",
+        "mcp",
+        "education"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "billtheinvestor 提到 Anthropic 推出 Anthropic Academy，完全免费且无需订阅，包含 13 门官方课程，完成后可获得证书。课程覆盖从 Claude 基础到高级 MCP 的多个层次：Claude 101 面向初学者，Claude Code in Action 面向有编程需求的学习者，Building with the Claude API 提供超过 8 小时的深入内容。对想系统补齐 Claude 工具链知识的人是一条低成本官方路径，课程入口在 anthropic.skilljar.com",
+      "summary_en": null,
+      "one_liner": "Anthropic Academy 免费开放 13 门官方课程：从 Claude 101 到 MCP 与 API 实战，完成可得证书",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/34918d43.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7eda8d79",
+      "title": "Antigravity Orchestrator 实测配置：Gemini 4 Neon High 编排 + GPT-6.2 Sol 执行",
+      "url": "https://x.com/Betaer/status/2126881335167930875",
+      "source": {
+        "platform": "x",
+        "author": "Betaer",
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "antigravity",
+        "orchestrator",
+        "gemini",
+        "model-routing"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "Betaer 分享 Antigravity 的编排配置截图：Orchestrator 模型选 Gemini 4 Neon High，负责规划工作、做设计决策和审查结果；执行模型选 GPT-6.2 Sol，负责搜索、编辑、构建与测试。官方编排设置的说明是，把更大的编排模型与更快更便宜的执行模型搭配，可以用更少 Token 获得更高质量。截图同时显示 Google AI Pro 套餐的模型点数超额开关已开启，Gemini 每周限额剩 78%，是可直接照抄的一手配置参考",
+      "summary_en": null,
+      "one_liner": "Antigravity 编排实测：Neon High 做规划审查，6.2 Sol 做执行，大模型编排配便宜执行器省 Token",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/7eda8d79.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "f5126417"
+      ]
+    },
+    {
+      "id": "3d9febab",
+      "title": "用 Agy Powertools 让 Antigravity 编排 Codex 做工程",
+      "url": "https://x.com/huangjinbo/status/2127589543742459996",
+      "source": {
+        "platform": "x",
+        "author": "huangjinbo",
+        "original_date": null
+      },
+      "category": "coding",
+      "tags": [
+        "antigravity",
+        "codex",
+        "agy-powertools",
+        "multi-agent",
+        "plugins"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "huangjinbo 推荐 Agy Powertools 插件，把 Codex 接入 Antigravity 的编排体系：以插件形式调度 Codex 做工程任务，同时能在 Antigravity 窗口直接看到 Codex 的运行进度。截图显示左栏任务列表包含编排 Codex 实现与补充单测、复核改动并实跑回归验证、合入主分支并推送 origin/main，执行中耗时 3 分 38 秒；右栏 Codex 以 gpt-6.2-sol high 档运行，已改动 6 个文件，速度约 40.1 tok/s。与 0xAllen 此前推荐的插件推荐帖互为补充",
+      "summary_en": null,
+      "one_liner": "Agy Powertools 把 Codex 挂进 Antigravity 编排：左栏排任务右栏看进度，回归验证与推送都在编排内闭环",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/3d9febab.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": [
+        "f5126417"
+      ]
+    },
+    {
+      "id": "802d30e2",
+      "title": "面向人类注意力的 Harness 工程：MiniMax Bunny 拆解与多会话排队论",
+      "url": "https://x.com/Shijie_MiniMax/status/2135958034560291222",
+      "source": {
+        "platform": "x",
+        "author": "Shijie_MiniMax",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "minimax",
+        "harness",
+        "human-attention",
+        "queueing",
+        "multi-session"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "Shijie_MiniMax 长文论证 2026 年 Agent 的瓶颈已从模型转到人的注意力：单会话侧 MiniMax M4 配 MiniMax Code 在 230 道盲测省 57.1% Token 且能连续数小时自主跑完设计到测试；但 NBER 对 50 万开发者的研究显示引入自主编码 Agent 后提交量涨 240% 而合入生产仅涨 30%，Faros 报告代码评审时长中位数涨 441.5%。文章用单服务器排队论把待审积压因子写成 rho/(1-rho)，审阅占用从 50% 推到 95% 时积压非线性涨到 19 倍，并给出 Bunny 面向人类注意力的 Harness 设计作为解法",
+      "summary_en": null,
+      "one_liner": "Agent 瓶颈移到人这一端：提交量涨240%合入仅涨30%，排队论积压因子在审阅占用95%时非线性飙到19倍",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/802d30e2.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1e26c49c",
+      "title": "Capabilities of Gemini 4 in Medicine（Google DeepMind 圣诞发布）",
+      "url": "https://x.com/taotu831/status/2136168827067273340",
+      "source": {
+        "platform": "x",
+        "author": "taotu831",
+        "original_date": "2026-12-22"
+      },
+      "category": "models",
+      "tags": [
+        "gemini",
+        "deepmind",
+        "medicine",
+        "benchmark",
+        "paper"
+      ],
+      "source_type": "x_post",
+      "language": "both",
+      "summary_zh": "Google DeepMind 于 2026 年 12 月 22 日发布论文 Capabilities of Gemini 4 in Medicine，作者列表横跨 DeepMind、Google Research、Stanford、Broad Institute 等机构，第一作者 Samuel Schmidgall 在发布帖中同时宣布这是他在 DeepMind 的最后一篇工作，下周加入 Meta。转写内容包含完整作者名单与机构分布，适合作为 Gemini 4 医疗能力评测的原始出处入口；具体基准数字需读论文原文核对",
+      "summary_en": "Google DeepMind released the paper \"Capabilities of Gemini 4 in Medicine\" on Dec 22, 2026, with an author list spanning DeepMind, Google Research, Google for Health, Stanford, CHOP, the Broad Institute and more; lead author Samuel Schmidgall announced in the release post that this is his last paper with the DeepMind team as he joins Meta. The bookmarked thread preserves the full author roster and affiliations, making it a usable primary-source entry point for Gemini 4's medical-capability evaluation; the actual benchmark numbers need to be verified against the paper itself.",
+      "one_liner": "DeepMind 圣诞发布 Gemini 4 医疗能力论文，作者横跨 DeepMind 与 Stanford 等机构，一作同期宣布转投 Meta",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1e26c49c.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "3194ab05",
+      "title": "DeepSWE 榜单第一遭复现质疑：89 个通过补丁 60 个没解决问题",
+      "url": "https://x.com/liuren/status/2136282153621377339",
+      "source": {
+        "platform": "x",
+        "author": "liuren",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "benchmark",
+        "deepseek",
+        "evaluation",
+        "swe-bench",
+        "leaderboard"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "liuren 复盘 DeepSWE v1.1 榜单争议：DeepSeek V4.1 Flash（1214）以 80.0% 排第一且每题仅 0.16 美元，第二名 GPT-6.3 Astra 77.8% 但每题 6.98 美元。12 月 25 日 Fidian 联创艾哈迈德·贝拉米称复现后官方评分器给 79%，逐个验补丁后真实通过率仅 30% 排第九，89 个被判通过的补丁里 60 个实际没解决问题。文章同时点出利益相关：Fireworks 卖推理服务，Fidian 卖验证器，两边数字都是自报无第三方复核；便宜是真的，第一名是不是真的取决于用哪把尺",
+      "summary_en": null,
+      "one_liner": "DeepSWE 榜首被复现打回第九：评分器判 79% 真实验证仅 30%，榜单测到的可能是评分器盲区而非模型",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/3194ab05.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "7298c59e",
+      "title": "AI 时代最大的公司危机：个体提效与组织低效的剪刀差",
+      "url": "https://x.com/thilon/status/2136087147556044862",
+      "source": {
+        "platform": "x",
+        "author": "thilon",
+        "original_date": null
+      },
+      "category": "industry",
+      "tags": [
+        "organization",
+        "productivity",
+        "ai-adoption",
+        "management"
+      ],
+      "source_type": "x_post",
+      "language": "zh",
+      "summary_zh": "thilon 长文提出 AI 制造的组织剪刀差：生成边际成本归零后，个体 10 分钟能出万字汇报或多版方案，但组织的沟通、对齐、审核与决策成本指数级爆炸，痛点从写不出东西变成看不过来垃圾。传统金字塔架构是为信息匮乏、执行昂贵的时代设计的降低不确定性机制，中层管理者作为信息中转与质检的角色在执行极廉价时变成摩擦力，作者的判断是组织瓶颈从执行力转移到注意力与判断力，倒逼组织架构重构",
+      "summary_en": null,
+      "one_liner": "AI 拉高个体产能却拖慢组织：生成成本归零让审核对齐成本爆炸，瓶颈从执行力移到注意力与判断力",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/7298c59e.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-26",
-  "total_entries": 4070
+  "total_entries": 4079
 }
