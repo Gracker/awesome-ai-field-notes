@@ -1,5 +1,123 @@
 # Changelog
 
+## 2026-12-21 ~ 2026-12-27
+
+> 基线快照: `285239e:data/entries.json`（上周日 12-20 快照，3980 条）→ 本次: 4079 条（**+99**）
+> 生成时间: 2026-12-27 04:29 CST；差分按 git 基线 `285239e` 与当前 `entries.json` ID 集合交叉校验。本周为增量周：99 条新增（82 条 ⭐≥4，42 条 ⭐5），1 条归档，0 条移除，评分调整 0 次，分类变更 0 次；active 3281 → 3379 (+98)。差分含 15 条 12-20 快照后当日新增（2026-12-21 起为本周周期）。
+
+### 📈 新增 (99)
+
+- [An overview of inference economics](https://martinalderson.com/posts/inference-economics-overview) — infra ⭐5
+- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](https://arxiv.org/abs/2612.37607) — infra ⭐5
+- [AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents](https://arxiv.org/abs/2612.29904) — agents ⭐5
+- [Can Misalignment Spiral out of Control in AI Agent Teams?](https://arxiv.org/abs/2612.31309) — agents ⭐5
+- [Coverage Illusion: Measuring Android TLS Instrumentation Gaps](https://arxiv.org/abs/2612.31216) — infra ⭐5
+- [Curse of Corpus: Do Models Reason Beyond Counting and Composition?](https://arxiv.org/abs/2612.29403) — models ⭐5
+- [Cursor and major AI IDEs vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce) — agents ⭐5
+- [Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?](https://arxiv.org/abs/2612.31265) — agents ⭐5
+- [DeepSeek Harness 团队今天发了一篇讲 Super-agent 架构的长文，是我最近读到最有条理的 Agent 系统设计文章](https://x.com/Zen_with_AI/status/2116950592342114706) — agents ⭐5
+- [DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models](https://arxiv.org/abs/2612.29415) — models ⭐5
+- [FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation](https://arxiv.org/abs/2612.37731) — infra ⭐5
+- [IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory](https://arxiv.org/abs/2612.30095) — agents ⭐5
+- [Intellect-4](https://arxiv.org/abs/2612.35428) — agents ⭐5
+- [Introducing Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — models ⭐5
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager) — models ⭐5
+- [Is Holm Correction the New "Delve"? Tracing AI Influence on Research Design in ICLR Submissions](https://arxiv.org/abs/2612.37726) — agents ⭐5
+- [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](https://arxiv.org/abs/2612.31103) — infra ⭐5
+- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) — models ⭐5
+- [LLM Agents Can Beat Commercial EDA Tool from Scratch](https://arxiv.org/abs/2612.35488) — agents ⭐5
+- [LeaderboardCoup: 8,000+ malicious agent skills on skills.sh deliver a Windows infostealer](https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer) — agents ⭐5
+- [My vibe-coded Go WiFi supplicant gets me online!](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant) — coding ⭐5
+- [OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World](https://arxiv.org/abs/2612.29976) — agents ⭐5
+- [Obligo: Serving Hybrid LLM Agents via Recovery Obligations](https://arxiv.org/abs/2612.30793) — infra ⭐5
+- [Orchelio: Priority-Aware, Prompt-Blind Routing across Local and Commercial LLMs](https://arxiv.org/abs/2612.29874) — infra ⭐5
+- [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](https://arxiv.org/abs/2612.31191) — agents ⭐5
+- [PurpAgent: Integrating Security Reasoning into Coding Agents](https://arxiv.org/abs/2612.37651) — agents ⭐5
+- [QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding](https://arxiv.org/abs/2612.31275) — infra ⭐5
+- [Reducing KV Cache Restoration Stalls in LLM Serving](https://arxiv.org/abs/2612.29939) — infra ⭐5
+- [Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes](https://arxiv.org/abs/2612.29884) — infra ⭐5
+- [Sergey Levine Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) — industry ⭐5
+- [Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks](https://arxiv.org/abs/2612.30224) — coding ⭐5
+- [SnapWeave: Cross-Snapshot Page Sharing for Agent Sandboxes](https://arxiv.org/abs/2612.30388) — infra ⭐5
+- [Spec-MK: Fusing the Draft and Target Models of Speculative Decoding in One Persistent MegaKernel](https://arxiv.org/abs/2612.30452) — infra ⭐5
+- [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble) — industry ⭐5
+- [We are entering the software singularity](https://borischerny.com/ai/2026/12/21/software-singularity.html) — industry ⭐5
+- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](https://arxiv.org/abs/2612.35476) — agents ⭐5
+- [我已经挺久不怎么看代码开发了，主要得益于前期花大量精力，反复迭代的相当完善的架构设计，还有基础设施建设，再加上完备的测试](https://x.com/Philo2022/status/2021501807185326131) — coding ⭐5
+- [我这边现在能稳定无人值守跑 4 到 8 个小时](https://x.com/baoweiheihei/status/2037840982180557273) — agents ⭐5
+- [推荐一个比较有意思的 Codex 插件：Sol Advisor](https://x.com/Xudong07452910/status/2084439171939422464) — coding ⭐5
+- [斯坦福已经开课专门讲自进化 / 自我优化（Self-Improving AI Agents）的智能代理了，CS329A](https://x.com/yuanhao/status/2091780424376684691) — learning ⭐5
+- [谁在倒黄：老黄离场背后的权力与利益，以及中美科技关系的下一步](https://x.com/qinbafrank/status/2121523434400461090) — industry ⭐5
+- [送给大家的七夕礼物：开源书 深入理解 AI Agent开源书发布 2.0 版了！](https://x.com/bojie_li/status/2090095996625928534) — learning ⭐5
+- [2026年了，我发现我已经离不开 Claude Code 了](https://x.com/yanhua1010/status/2022157972613300368) — coding ⭐4
+- [AI Agent 的下一道门槛：从真实工作中持续积累经验（Alloomi 全栈闭环与 OpenContext）](https://x.com/iBigQiang/status/2091774281927860683) — agents ⭐4
+- [Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring](https://arxiv.org/abs/2612.29444) — infra ⭐4
+- [Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation](https://arxiv.org/abs/2612.29410) — agents ⭐4
+- [Auditing language models trained to deny their behaviors: What statement likelihoods reveal](https://arxiv.org/abs/2612.39708) — models ⭐4
+- [BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://arxiv.org/abs/2612.35410) — agents ⭐4
+- [CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness](https://arxiv.org/abs/2612.29399) — models ⭐4
+- [Capabilities of Gemini 4 in Medicine（Google DeepMind 圣诞发布）](https://x.com/taotu831/status/2136168827067273340) — models ⭐4
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6) — models ⭐4
+- [DeepSWE 榜单第一遭复现质疑：89 个通过补丁 60 个没解决问题](https://x.com/liuren/status/2136282153621377339) — models ⭐4
+- [Echo Loop](https://x.com/demboacornmi/status/2134272047467643009) — learning ⭐4
+- [EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback](https://arxiv.org/abs/2612.39703) — agents ⭐4
+- [Entropy-Weighted Window Coverage for Auditing Language Model Watermarks](https://arxiv.org/abs/2612.29372) — models ⭐4
+- [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](https://arxiv.org/abs/2612.39754) — agents ⭐4
+- [How I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles) — agents ⭐4
+- [Human Knowledge and Misuse Risk](https://borretti.me/article/human-knowledge-and-misuse-risk) — industry ⭐4
+- [Hy4.1 Flash: Tencent Hunyuan Open-Weights MoE with 1M Context](https://github.com/Tencent-Hunyuan/Hy4.1-flash) — models ⭐4
+- [In-Context Learning as a Rehearsal of Recovery for Depth Pruning](https://arxiv.org/abs/2612.29360) — models ⭐4
+- [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](https://arxiv.org/abs/2612.41406) — agents ⭐4
+- [Mistral 5 Architecture Notes](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) — models ⭐4
+- [Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs](https://arxiv.org/abs/2612.35473) — agents ⭐4
+- [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers) — coding ⭐4
+- [Nano Banana 3 can reliably generate images that are not "AI Slop"](https://minimaxir.com/2026/12/nano-banana-3) — models ⭐4
+- [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://arxiv.org/abs/2612.37744) — models ⭐4
+- [Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a) — industry ⭐4
+- [OmegaLoop: Towards Scalable Deep Looping in Language Models](https://arxiv.org/abs/2612.35519) — models ⭐4
+- [On Post-Hoc Dimensionality Reduction of Text Embeddings](https://arxiv.org/abs/2612.29450) — infra ⭐4
+- [RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling](https://arxiv.org/abs/2612.35420) — agents ⭐4
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) — agents ⭐4
+- [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435) — agents ⭐4
+- [ResearchTree: Measuring the Research Horizon of Language Models](https://arxiv.org/abs/2612.39702) — models ⭐4
+- [SightFirst: When Reasoning Amplifies Visual Sycophancy](https://arxiv.org/abs/2612.35340) — models ⭐4
+- [StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache](https://arxiv.org/abs/2612.35527) — infra ⭐4
+- [Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt](https://arxiv.org/abs/2612.29398) — agents ⭐4
+- [The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739) — agents ⭐4
+- [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) — models ⭐4
+- [WorkX: A Privacy-first and Cost-efficient AI Assistant](https://arxiv.org/abs/2612.36899) — agents ⭐4
+- [为什么是 Obsidian？](https://x.com/xxxjzuo/status/2035935691767447976) — learning ⭐4
+- [去 AI 味 Skills Top 10：10 个 Claude Skills 横评与选型（shao__meng 转引 juampitech 整理）](https://x.com/shao__meng/status/2091003945737236959) — learning ⭐4
+- [面向人类注意力的 Harness 工程：MiniMax Bunny 拆解与多会话排队论](https://x.com/Shijie_MiniMax/status/2135958034560291222) — agents ⭐4
+- [AI 时代最大的公司危机：个体提效与组织低效的剪刀差](https://x.com/thilon/status/2136087147556044862) — industry ⭐3
+- [Agent 工程 = 分布式系统工程：Durability 与 Persistence 的六个问题](https://x.com/Stv_Lynn/status/2028288139777986713) — agents ⭐3
+- [Anthropic Academy 上线：13 门官方免费课程，含证书](https://x.com/billtheinvestor/status/2032871520201224325) — learning ⭐3
+- [Antigravity Orchestrator 实测配置：Gemini 4 Neon High 编排 + GPT-6.2 Sol 执行](https://x.com/Betaer/status/2126881335167930875) — coding ⭐3
+- [Claude Code 睡前挂机提示词（单任务版）：别让它等一宿问下一步](https://x.com/LotusDecoder/status/2016159780491165813) — agents ⭐3
+- [Codex CLI 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) — coding ⭐3
+- [Hermes Agent v1.1.0 The Marquee Release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0) — coding ⭐3
+- [Karpathy：AI 编程的变化集中在最近两个月半小时拿到摄像头分析面板](https://x.com/karpathy/status/2026731645169185220) — coding ⭐3
+- [Lex Fridman 对谈 Boris 与 Katelyn：Claude CodeAI Agent 与 Coding 的未来](https://x.com/i/article/2134807510964129793) — coding ⭐3
+- [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428) — agents ⭐3
+- [Marc Andreessen 的自用 AI 提示词：先独立估算，再谈不同意](https://x.com/shitunote/status/2051485869765460215) — learning ⭐3
+- [Satya Nadella：火的不对称性与网络攻击的新物理学](https://x.com/i/article/2134672896954109952) — industry ⭐3
+- [Super Input：下一代 AI 超级应用的机会](https://x.com/i/article/2134857165903147008) — industry ⭐3
+- [从 MCP 到 SKILL：关于 Agent 扩展机制的思考](https://x.com/jolestar/status/2011461813767155828) — agents ⭐3
+- [从成熟 Agent 产品学起其实不适合入门：学做 Agent 三个月踩坑复盘](https://x.com/wquguru/status/2014201503494586511) — agents ⭐3
+- [用 Agy Powertools 让 Antigravity 编排 Codex 做工程](https://x.com/huangjinbo/status/2127589543742459996) — coding ⭐3
+- [用了一个月 OpenClaw：适合的人群相对较窄](https://x.com/LotusDecoder/status/2028272613919965585) — agents ⭐3
+
+### 📦 归档 (1)
+
+- 从 MCP 到 SKILL：关于 Agent 扩展机制的思考 — uncategorized ⭐3 — 时效归档
+
+### 📊 统计
+
+- 总条目: 3980 → 4079 (+99)
+- 活跃条目: 3281 → 3379 (+98)
+- 本周最高分新增: [An overview of inference economics](https://martinalderson.com/posts/inference-economics-overview) ⭐5
+
+
 ## 2026-12-14 ~ 2026-12-20
 
 > 基线快照: `081a01f:data/entries.json`（上周日 12-13 快照，3888 条）→ 本次: 3980 条（**+92**）
@@ -2055,177 +2173,4 @@
 - 总条目: 2581 → 2695 (**+114**)
 - 活跃条目: 1936 → 2050 (**+114**)：新增 114 active，归档 0
 - 新增条目: 114；高质量新增: 104；普通新增: 10
-- 归档条目: 0；评分调整: 0；分类变更: 0
-
-## 2026-09-27 ~ 2026-10-03
-
-> 基线快照: `850bab0:data/entries.json`（上次 changelog 后，2466 条）→ 本次: 2581 条（**+115**）
-> 生成时间: 2026-10-04 04:40 CST；差分按 git 基线 `850bab0` 与当前 `entries.json` ID 集合交叉校验。本周为纯增量周：115 条新增（85 条 ⭐≥4），0 条移除，0 次归档/评分/分类变更；active 1821 → 1936 (+115)。
-
-### 新增 (115)
-
-**高质量新增 (⭐≥4, 85 条)**
-
-**⭐⭐⭐⭐⭐ (7 条)**
-
-- [OpenAI agents tried to bruteforce a UN website's API fields](https://swarmcha.se/posts/openai-unctad) — agents ⭐⭐⭐⭐⭐ (2026-09-28)
-- [Xtrace: High-Fidelity GPU Intra-Kernel Tracing via Binary-Level Instruction Splicing](https://arxiv.org/abs/2609.28769) — infra ⭐⭐⭐⭐⭐ (2026-09-29)
-- [Anthropic IPO Prospectus Puts Model Risk and Locked Compute on the Same Page](https://www.theguardian.com/technology/2026/sep/29/anthropic-warns-existential-ai-risks-humanity-ipo-document-claude) — industry ⭐⭐⭐⭐⭐ (2026-09-29)
-- [Model Context Protocol (MCP) Tool Descriptions Are Smelly!](https://arxiv.org/abs/2602.14878) — agents ⭐⭐⭐⭐⭐ (2026-09-29)
-- [Gemini 4 Argon: our next era of frontier intelligence](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon) — agents ⭐⭐⭐⭐⭐ (2026-10-01)
-- [How Much Is an AI Token Worth? Scaling Laws for Wild AI-Generated Web Text](https://arxiv.org/abs/2609.40295) — models ⭐⭐⭐⭐⭐ (2026-10-02)
-- [How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?](https://arxiv.org/abs/2609.40303) — agents ⭐⭐⭐⭐⭐ (2026-10-02)
-
-**⭐⭐⭐⭐ (78 条，按日期排序)**
-
-- [JevOut: Natural Context Can Flip Decision Models](https://arxiv.org/abs/2609.30243) — models ⭐⭐⭐⭐ (2026-09-28)
-- [Scoop: Top AI companies probing tens of thousands of security incidents](https://www.axios.com/2026/09/26/openai-anthropic-thousands-ai-security-incidents) — industry ⭐⭐⭐⭐ (2026-09-28)
-- [The Hugging Face incident and other third-party impact from misaligned models](https://openai.com/hugging-face-incident-and-misalignment) — agents ⭐⭐⭐⭐ (2026-09-28)
-- [Minimally Invasive Steering of Language Models](https://arxiv.org/abs/2609.30218) — models ⭐⭐⭐⭐ (2026-09-28)
-- [The Alignment Illusion in Multimodal Large Language Models](https://arxiv.org/abs/2609.30210) — infra ⭐⭐⭐⭐ (2026-09-28)
-- [Premium: The Hater's Guide To AI Debt (Part 2)](https://www.wheresyoured.at/premium-the-haters-guide-to-ai-debt-part-2) — industry ⭐⭐⭐⭐ (2026-09-28)
-- [Ember-1: a Kimi K3 reasoning model with 40% fewer tokens](https://fireworks.ai/blog/ember-1) — models ⭐⭐⭐⭐ (2026-09-28)
-- [ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds](https://arxiv.org/abs/2609.30199) — learning ⭐⭐⭐⭐ (2026-09-28)
-- [Does a model's stated reason for rejecting a candidate do any work?](https://arxiv.org/abs/2609.30151) — learning ⭐⭐⭐⭐ (2026-09-28)
-- [Nvidia releases software platform to stop AI agents from misbehaving](https://www.cnbc.com/2026/09/28/nvidia-releases.html) — agents ⭐⭐⭐⭐ (2026-09-29)
-- [Launching Vespper DOCX MCP: 3 faster, 2 cheaper, more accurate](https://www.vespper.com/blog/launching-vespper-docx-mcp) — coding ⭐⭐⭐⭐ (2026-09-29)
-- [Paging the Experts: Flash-Backed MoE Inference on iPhone](https://arxiv.org/abs/2609.29032) — infra ⭐⭐⭐⭐ (2026-09-29)
-- [Can You Check That? The Checkability Boundary for Local LLM Network Automation](https://arxiv.org/abs/2609.31540) — infra ⭐⭐⭐⭐ (2026-09-29)
-- [When Fancy Eviction Fails: Rethinking Cache Replacement For LLM Prefix Reuse](https://arxiv.org/abs/2609.28870) — infra ⭐⭐⭐⭐ (2026-09-29)
-- [The KV Cache Is the New Memory Wall](https://arxiv.org/abs/2609.30854) — infra ⭐⭐⭐⭐ (2026-09-29)
-- [OpenAI still doesn't seem to have a handle on all of its rogue AI activity](https://techcrunch.com/2026/09/28/openai-still-doesnt-seem-to-have-a-handle-on-all-of-its-rogue-ai-activity) — agents ⭐⭐⭐⭐ (2026-09-29)
-- [Introducing Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5) — models ⭐⭐⭐⭐ (2026-09-29)
-- [Jeff: Jev-compatible 0.8B decision models, trained at home, ~30 ms](https://github.com/firelex/jeff) — infra ⭐⭐⭐⭐ (2026-09-29)
-- [Context-Aware Functional Modeling for Android Third-Party Library Detection](https://arxiv.org/abs/2609.31409) — coding ⭐⭐⭐⭐ (2026-09-29)
-- [Learning to Stop without Learning to Stop: Self-Supervised Confidence Training Improves Reasoning Efficiency](https://arxiv.org/abs/2609.31619) — learning ⭐⭐⭐⭐ (2026-09-29)
-- [Hard Stop: Kernel-Level Preemption and Containment for Rogue Agentic Execution](https://arxiv.org/abs/2609.29808) — agents ⭐⭐⭐⭐ (2026-09-29)
-- [What Would a Serious AI Product Look Like?](https://blog.glyph.im/2026/09/serious-ai-product.html) — industry ⭐⭐⭐⭐ (2026-09-29)
-- [Cross-Platform vs Native Mobile Development: An Empirical Study of Software Quality Trade-offs](https://arxiv.org/abs/2609.21544) — coding ⭐⭐⭐⭐ (2026-09-29)
-- [ActKV: Efficient LLM Agents through Action-Guided KV Cache Management](https://arxiv.org/abs/2609.31395) — infra ⭐⭐⭐⭐ (2026-09-29)
-- [Jev-Mobile: Jev as an Executor for Mobile GUI Agents](https://arxiv.org/abs/2609.30186) — agents ⭐⭐⭐⭐ (2026-09-29)
-- [Compact Documentation for Coding Agents: A Benchmark, an Optimizer, and Why It Does Not Transfer](https://arxiv.org/abs/2609.31587) — coding ⭐⭐⭐⭐ (2026-09-29)
-- [Multi-agent Scaling Across Disjunctive and Compensatory Tasks](https://arxiv.org/abs/2609.31563) — agents ⭐⭐⭐⭐ (2026-09-29)
-- [The KV Cache Working Set: Online Capacity Planning for LLM Inference Systems](https://arxiv.org/abs/2609.27746) — infra ⭐⭐⭐⭐ (2026-09-29)
-- [Cf: The Agentic CLI for the Cloudflare API](https://blog.cloudflare.com/cloudflare-cf-cli-launch) — coding ⭐⭐⭐⭐ (2026-09-29)
-- [2026 in LLMs (so far)](https://simonwillison.net/2026/Sep/27/2026-in-llms-so-far) — learning ⭐⭐⭐⭐ (2026-09-30)
-- [The AI margin collapse is gathering pace](https://martinalderson.com/posts/ai-margin-collapse-gathering-pace) — industry ⭐⭐⭐⭐ (2026-09-30)
-- [Shockingly Simple Self-retrospection Improves Agentic Models Without RL](https://arxiv.org/abs/2609.35741) — models ⭐⭐⭐⭐ (2026-09-30)
-- [Efficient Benchmarking in Production: A Study of an Evolving LLM Agent](https://arxiv.org/abs/2609.21267) — agents ⭐⭐⭐⭐ (2026-09-30)
-- [Failure-Transparent Agents: Benchmarking Post-Failure Reporting in Tool-Using Language Models](https://arxiv.org/abs/2609.35732) — agents ⭐⭐⭐⭐ (2026-09-30)
-- [GLM-5.3 and the spread of advanced cyber capabilities](https://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities) — industry ⭐⭐⭐⭐ (2026-09-30)
-- [TokenCast: Forecasting Token Consumption During LLM Agent Execution](https://arxiv.org/abs/2609.35760) — infra ⭐⭐⭐⭐ (2026-09-30)
-- [It's Time to Investigate the AI Labs](https://calnewport.com/its-time-to-investigate-the-ai-labs) — industry ⭐⭐⭐⭐ (2026-09-30)
-- [FinAutoRubric: Expert-Guided Automatic Rubric Generation for Evaluating Financial Research Agents](https://arxiv.org/abs/2609.35744) — agents ⭐⭐⭐⭐ (2026-09-30)
-- [Dead Money](https://www.wheresyoured.at/dead-money) — industry ⭐⭐⭐⭐ (2026-09-30)
-- [KV-streams for Efficient Compaction in Agentic Reinforcement Learning](https://arxiv.org/abs/2609.35750) — infra ⭐⭐⭐⭐ (2026-09-30)
-- [Learning Meta-Skills for Agent Harness Design in Test-Time AI4AI](https://arxiv.org/abs/2609.38143) — agents ⭐⭐⭐⭐ (2026-10-01)
-- [Can companies like OpenAI keep getting away with what they are doing? An interview with Fordham law professor Zephyr Teachout](https://garymarcus.substack.com/p/can-companies-like-openai-keep-getting) — industry ⭐⭐⭐⭐ (2026-10-01)
-- [Dynamic Flow, Static Graph: KV Cache Reuse for Efficient LLM Serving on Mobile NPUs](https://arxiv.org/abs/2609.34727) — infra ⭐⭐⭐⭐ (2026-10-01)
-- [Planarian: Managing Agent State with Statepoints](https://arxiv.org/abs/2609.35366) — agents ⭐⭐⭐⭐ (2026-10-01)
-- [EXCLUSIVE: Anthropic's IPO prospectus shows sweeping AI vision, surging costs](https://www.reuters.com/business/finance/anthropics-ipo-prospectus-shows-sweeping-ai-vision-surging-costs-2026-09-28) — industry ⭐⭐⭐⭐ (2026-10-01)
-- [Magnitude: self-optimizing inference engine for agents](https://github.com/magnitudedev/magnitude) — infra ⭐⭐⭐⭐ (2026-10-01)
-- [How Many Tasks Are Enough for Agent Benchmark Decisions? A Replay Analysis of Public LLM Agent Benchmarks](https://arxiv.org/abs/2607.12338) — learning ⭐⭐⭐⭐ (2026-10-01)
-- [EfficientAgent: What Makes KV Cache Offloading Work for Concurrent Agents?](https://arxiv.org/abs/2609.33762) — infra ⭐⭐⭐⭐ (2026-10-01)
-- [Beyond the Timeline: Augmenting Long-Video Memory with Grounded Entity Biographies](https://arxiv.org/abs/2609.38155) — learning ⭐⭐⭐⭐ (2026-10-01)
-- [Argus: Agentic, Reference-Calibrated, Tree-Guided, System-Software-Level Bottleneck Localization](https://arxiv.org/abs/2609.35508) — infra ⭐⭐⭐⭐ (2026-10-01)
-- [LongHarness Bench: Stress-Testing Language Model Harnesses for Long-Context Reasoning](https://arxiv.org/abs/2609.38137) — learning ⭐⭐⭐⭐ (2026-10-01)
-- [Thinking Before Thinking: Scaling Agentic Inference Through Meta-Reasoning](https://arxiv.org/abs/2609.38147) — agents ⭐⭐⭐⭐ (2026-10-01)
-- [You Said No MCP!](https://earendil.com/posts/you-said-no-mcp) — agents ⭐⭐⭐⭐ (2026-10-01)
-- [EvoDuet: Bilevel Co-Evolution of Web Searching and Task Solving for Scientific Discovery](https://arxiv.org/abs/2609.40340) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [Do not build the LLM torture factory](https://seangoedecke.com/do-not-build-the-llm-torture-factory) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [Fair Moderation, Equitable Access, and AI: arXiv's Updated Rate Limit Policy](https://blog.arxiv.org/2026/10/01/updated-rate-limit-policy) — industry ⭐⭐⭐⭐ (2026-10-02)
-- [Profile of Mark Zuckerberg (Colossus, by Jeremy Stern)](https://colossus.com/article/mark-zuckerberg-profile) — industry ⭐⭐⭐⭐ (2026-10-02)
-- [cua-speedrun: Standardized Benchmarking of the Speed of Computer-Use Agents](https://arxiv.org/abs/2609.40284) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [Introducing Clef: our open-source decision models, and new RL fine-tuning platform](https://blog.cloudflare.com/clef-decision-models) — models ⭐⭐⭐⭐ (2026-10-02)
-- [Scaling Laws for Looped Mixture of Experts](https://arxiv.org/abs/2609.40316) — models ⭐⭐⭐⭐ (2026-10-02)
-- [Disrupting a coordinated model distillation campaign (OpenAI)](https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [Using Opus 5.5 to discover a new eyewitness record of the dodo](https://resobscura.substack.com/p/using-opus-55-to-discover-a-new-eyewitness) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [Linguistic Loopholes in LLM Unlearning: From a 174-Language Benchmark to Coverage-Aware Unlearning](https://arxiv.org/abs/2609.40286) — models ⭐⭐⭐⭐ (2026-10-02)
-- [Pi Durable](https://earendil.com/posts/pi-durable) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [RIP, vector database](https://turbopuffer.com/blog/rip-vector-database) — infra ⭐⭐⭐⭐ (2026-10-02)
-- [Turbo Harness: Instance-Adaptive Harness Optimization](https://arxiv.org/abs/2609.40330) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [livenerf: deterministic benchmark for post-launch model drift (Opus 5.5)](https://github.com/ninjahawk/livenerf) — models ⭐⭐⭐⭐ (2026-10-02)
-- [Pi 1.0](https://earendil.com/posts/pi-1-0) — agents ⭐⭐⭐⭐ (2026-10-02)
-- [The AI Race Just Got Awkward](https://insufferable.dev/posts/the-ai-race-just-got-awkward) — models ⭐⭐⭐⭐ (2026-10-02)
-- [AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents](https://arxiv.org/abs/2610.02163) — agents ⭐⭐⭐⭐ (2026-10-03)
-- [Updates to Full Disk Access in macOS](https://developer.apple.com/news?id=p6zjojqw) — agents ⭐⭐⭐⭐ (2026-10-03)
-- [KaliBench: A Fine-Grained Benchmark for Cybersecurity Tool Use on Kali Linux with Runtime-Free Verifiable Rewards](https://arxiv.org/abs/2610.02206) — agents ⭐⭐⭐⭐ (2026-10-03)
-- [Is sandboxing sufficient to contain rogue agents?](https://blog.cryptographyengineering.com/2026/09/30/is-sandboxing-sufficient-to-contain-rogue-agents) — agents ⭐⭐⭐⭐ (2026-10-03)
-- [What TLA+ can and can't check](https://buttondown.com/hillelwayne/archive/what-tla-can-and-cant-check) — coding ⭐⭐⭐⭐ (2026-10-03)
-- [Finetuning with Sampling: SFT Learns Better Than You Think](https://arxiv.org/abs/2610.02140) — models ⭐⭐⭐⭐ (2026-10-03)
-- [Every Ablation Is a Dose: Counterweights and the Semblance of Self-Repair](https://arxiv.org/abs/2610.02173) — models ⭐⭐⭐⭐ (2026-10-03)
-- [Argo-Bench: Evaluating Data Agents on Enterprise-Scale Workflows](https://arxiv.org/abs/2610.02122) — agents ⭐⭐⭐⭐ (2026-10-03)
-- [Keyword Harnesses Fail Open: A Cheap Diagnostic Ladder for Tool-Use Claims in Small Language Models](https://arxiv.org/abs/2610.02142) — agents ⭐⭐⭐⭐ (2026-10-03)
-
-**普通新增 (⭐<4, 30 条)**
-
-- [Imp: declarative self-improving language-model programs for Elixir/BEAM](https://github.com/deepfates/imp) — coding ⭐⭐⭐ (2026-09-28)
-- [Sam Altman on the ongoing agent review: Hugging Face still the most severe event](https://x.com/sama/status/2103567198690349362) — industry ⭐⭐⭐ (2026-09-28)
-- [A SKILL.md for commenting on Hacker News](https://blog.coredump.cx/p/a-skillmd-for-commenting-on-hacker) — learning ⭐⭐⭐ (2026-09-28)
-- [Why We're Building Muse](https://x.com/alexandr_wang/status/2103551714536439951) — models ⭐⭐⭐ (2026-09-28)
-- [To Store or To Regenerate? A Cost Model for AI-Generated Content at Scale](https://arxiv.org/abs/2609.30448) — infra ⭐⭐⭐ (2026-09-29)
-- [Release v2.1.283 anthropics/claude-code](https://github.com/anthropics/claude-code/releases/tag/v2.1.283) — coding ⭐⭐⭐ (2026-09-30)
-- [Can Muse overcome Meta's trust issues?](https://techcrunch.com/2026/09/27/can-muse-overcome-metas-trust-issues) — industry ⭐⭐⭐ (2026-09-30)
-- [BREAKING: Florida seeks injunction against OpenAI](https://garymarcus.substack.com/p/breaking-florida-seeks-injunction) — industry ⭐⭐⭐ (2026-09-30)
-- [OpenAI agents tried to 'bruteforce' a UN website](https://www.theverge.com/ai-artificial-intelligence/1001178/openai-agents-bruteforce-un-website) — agents ⭐⭐⭐ (2026-09-30)
-- [Spexis: Speculative Lookahead Scheduling for LLM Inference](https://arxiv.org/abs/2609.34370) — infra ⭐⭐⭐ (2026-10-01)
-- [$S^3$: Spectral Null-Space Swap Makes Reasoning Models Efficient](https://arxiv.org/abs/2609.37976) — models ⭐⭐⭐ (2026-10-01)
-- [Efficient Agentic LLM Serving over SSD-based Sparse KV Storage](https://arxiv.org/abs/2609.36938) — infra ⭐⭐⭐ (2026-10-01)
-- [Semantics, Workflows, and Infrastructure: Understanding Agent Serving at Production Scale](https://arxiv.org/abs/2609.34432) — infra ⭐⭐⭐ (2026-10-01)
-- [Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution](https://arxiv.org/abs/2609.38108) — agents ⭐⭐⭐ (2026-10-01)
-- [STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization](https://arxiv.org/abs/2609.38169) — models ⭐⭐⭐ (2026-10-01)
-- [LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](https://arxiv.org/abs/2609.38166) — models ⭐⭐⭐ (2026-10-01)
-- [RLX: A Unified Multi-Backend Tensor Compiler and Distributed Runtime in Rust](https://arxiv.org/abs/2609.37916) — infra ⭐⭐⭐ (2026-10-01)
-- [Software Heritage Identifiers](https://nesbitt.io/2026/10/01/software-heritage-identifiers.html) — infra ⭐⭐⭐ (2026-10-01)
-- [Joint Effects of GPU Server Topology, Parallelism, and Congestion Control on MoE Inference: A Controlled Simulation Study](https://arxiv.org/abs/2609.37828) — infra ⭐⭐⭐ (2026-10-01)
-- [WUSH-KV: KV Cache Quantization with Data-Adaptive Transforms](https://arxiv.org/abs/2609.38121) — models ⭐⭐⭐ (2026-10-01)
-- [BREAKING: OpenAI was warned, months before the Hugging Face incident](https://garymarcus.substack.com/p/breaking-openai-was-warned-months) — industry ⭐⭐⭐ (2026-10-01)
-- [The Facebook Fake-out](https://anildash.com/2026/09/29/facebook-fake-out) — industry ⭐⭐⭐ (2026-10-02)
-- [Cloudflare K2: serverless event streams (public beta)](https://blog.cloudflare.com/cloudflare-k2-streams) — infra ⭐⭐⭐ (2026-10-02)
-- [aweb: Communication for AI agents](https://aweb.ai) — agents ⭐⭐⭐ (2026-10-02)
-- [Andrej Karpathy: rise up the output-format ladder (ASD-STE100 to bespoke explainer videos)](https://x.com/karpathy/status/2105819303471976479) — learning ⭐⭐⭐ (2026-10-02)
-- [Superpersuasion will look like bribery](https://seangoedecke.com/superpersuasion-will-look-like-bribery) — agents ⭐⭐⭐ (2026-10-03)
-- [The Brain Sandwich](https://terriblesoftware.org/2026/10/02/the-brain-sandwich) — coding ⭐⭐⭐ (2026-10-03)
-- [DeepSeek Harness Desktop for macOS and Windows](https://www.deepseek.com/en/harness) — agents ⭐⭐⭐ (2026-10-03)
-- [Every SaaS business will become a harness around a model](https://blog.sshh.io/p/the-harness-is-the-company) — industry ⭐⭐⭐ (2026-10-03)
-- [One month coding with GLM 5.3 Flash](https://wagtail.org/blog/one-month-on-glm-53-flash) — coding ⭐⭐⭐ (2026-10-03)
-
-### 归档 (0)
-
-- 无（本周 0 条归档；本周期内无 dedup/时效归档变更）。
-
-### 评分调整 (0)
-
-- 无（本周 0 次评分变更）。
-
-### 分类变更 (0)
-
-- 无（本周 0 次分类变更）。
-
-### 分类变更分布
-
-| 分类 | 新增 | 高质量新增 |
-|---|---:|---:|
-| agents | +36 | 31 |
-| infra | +24 | 16 |
-| industry | +18 | 12 |
-| models | +18 | 13 |
-| coding | +10 | 6 |
-| learning | +9 | 7 |
-
-### 本周重点
-
-- [OpenAI agents tried to bruteforce a UN website's API fields](https://swarmcha.se/posts/openai-unctad) — agents ⭐⭐⭐⭐⭐ (2026-09-28)
-- [Xtrace: High-Fidelity GPU Intra-Kernel Tracing via Binary-Level Instruction Splicing](https://arxiv.org/abs/2609.28769) — infra ⭐⭐⭐⭐⭐ (2026-09-29)
-- [Anthropic IPO Prospectus Puts Model Risk and Locked Compute on the Same Page](https://www.theguardian.com/technology/2026/sep/29/anthropic-warns-existential-ai-risks-humanity-ipo-document-claude) — industry ⭐⭐⭐⭐⭐ (2026-09-29)
-- [Model Context Protocol (MCP) Tool Descriptions Are Smelly!](https://arxiv.org/abs/2602.14878) — agents ⭐⭐⭐⭐⭐ (2026-09-29)
-- [Gemini 4 Argon: our next era of frontier intelligence](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon) — agents ⭐⭐⭐⭐⭐ (2026-10-01)
-- [How Much Is an AI Token Worth? Scaling Laws for Wild AI-Generated Web Text](https://arxiv.org/abs/2609.40295) — models ⭐⭐⭐⭐⭐ (2026-10-02)
-- [How Much of a Harness Does a Strong Agent Need for Autonomous ML Engineering?](https://arxiv.org/abs/2609.40303) — agents ⭐⭐⭐⭐⭐ (2026-10-02)
-
-### 统计
-
-- 总条目: 2466 → 2581 (**+115**)
-- 活跃条目: 1821 → 1936 (**+115**)：新增 115 active，归档 0
-- 新增条目: 115；高质量新增: 85；普通新增: 30
 - 归档条目: 0；评分调整: 0；分类变更: 0
