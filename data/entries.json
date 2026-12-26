@@ -125484,8 +125484,194 @@
       "updated_date": "2026-12-25",
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "f74b1e16",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "https://arxiv.org/abs/2612.41454",
+      "source": {
+        "platform": "arxiv",
+        "author": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Wei...",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "vla",
+        "world-models",
+        "robot-learning",
+        "controlled-comparison"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "VLA 与 WAM 的对比常混杂数据，backbone 与动作头差异；本文用同规模预训练 backbone（Qwen3-VL-8B 与 Wan2.2-TI2V-5B）各配一个相同设计的 638M flow-matching 动作专家，在同一批演示与训练日程下对比 Q-VLA 与 W-WAM；114 个任务里 W-WAM 赢 62 平 20，三个基准整体成功率全面领先，扰动基准优势扩大到 6.43 与 9.08 个百分点；消融显示优势来自视频监督（提升 10.65 至 16.00 点），去掉后 W-WAM 全部落后",
+      "summary_en": "A controlled VLA-vs-WAM comparison on comparable-scale pretrained backbones (Qwen3-VL-8B vs Wan2.2-TI2V-5B), each paired with an identically designed 638M flow-matching action expert and trained on the same demonstrations and schedules. W-WAM wins 62 of 114 tasks across LIBERO, RoboTwin and RoboCasa (20 ties), leads on all three benchmarks, and its perturbation edge grows to 6.43 and 9.08 points on LIBERO-Plus/LIBERO-Pro. Ablations attribute the advantage to video supervision (+10.65-16.00 points across six settings); without it W-WAM trails Q-VLA in all six.",
+      "one_liner": "受控对比：视频监督让 WAM 在多数机器人任务上胜过 VLA",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/f74b1e16.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "efe9a792",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "https://arxiv.org/abs/2612.41435",
+      "source": {
+        "platform": "arxiv",
+        "author": "Guanlin Mo, Kangke Cheng, Hu Ding",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "research-automation",
+        "theorem-proving",
+        "long-horizon"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "研究难题往往跨年推进，单 agent 判断力随长会话退化且成果随会话结束；Ramulus 用普通程序维护每条研究线的 claim 树，让研究跨 agent 与跨 campaign 延续；系统以两种方式证明平面 Delaunay 三角化最坏 stretch factor 精确为 1.5934986...（悬置近四十年，旧界为 1.5932 与 1.5949），数值步骤经区间算术验证；还能从一段主题描述自主提出研究问题并评估其影响，新颖性与可行性，覆盖从想法到收尾的全过程",
+      "summary_en": "Ramulus is a multi-agent system for sustained research: an ordinary program maintains each line of research as a tree of claims so work continues across agents and campaigns. It determined the worst-case stretch factor of planar Delaunay triangulations (open for ~40 years; prior bounds 1.5932/1.5949), proving the exact value 1.5934986... in two independent ways with interval-arithmetic-verified numerics. It also starts research lines from a single topic paragraph, posing and assessing questions by impact, novelty and feasibility.",
+      "one_liner": "多 agent claim 树让 LLM 研究线跨会话延续并关掉四十年悬题",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/efe9a792.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "26c47d7a",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "https://arxiv.org/abs/2612.41406",
+      "source": {
+        "platform": "arxiv",
+        "author": "Mehmet Iscan",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "coding-agents",
+        "agent-memory",
+        "guarantees",
+        "loss-budgets"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "编码 agent 检索历史记录作记忆，但坏记录会让本来能解的题失败，且已有保证只在期望或高概率意义下成立；本文提出 last-place 记忆规则：LLM 先无记忆工作，只有全部尝试未通过测试时才把一条记录放进干净上下文做最后一次尝试，通过才保留；末次尝试共享一个预付损失预算，直到人工或隐藏测试评估；在 Qwen3.5-4B 与 Qwen2.5-1.5B 的 274 个 MBPP+ 与 108 个 HumanEvalFix 函数上离线评估，含修复的记录每次失败净增 0.461 个解；400 条重放流中预算 5 把最大净损失从 30.8 压到 4.0",
+      "summary_en": "A last-place memory rule with a prepaid loss account: the LLM first works without memory; only when all attempts fail the tests is one record placed in a clean context for a last attempt, kept only if it passes. Last attempts share a budget covering their cost and worst-case harm until assessed. Evaluated offline on Qwen3.5-4B/Qwen2.5-1.5B over 274 MBPP+ and 108 HumanEvalFix functions: records containing the repair net +0.461 solved functions per failure (95% CI 0.346-0.576), while fault-only records gave no significant gain. A budget of 5 capped max net loss at 4.0 functions vs 30.8 without one across 400 replayed streams; three worst-case properties are proved.",
+      "one_liner": "last-place 记忆规则：只在全部失败后做一次预算内的末次尝试",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/26c47d7a.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e570108d",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "https://arxiv.org/abs/2612.41428",
+      "source": {
+        "platform": "arxiv",
+        "author": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "prompt-optimization",
+        "gepa",
+        "multi-objective",
+        "pareto"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "GEPA 类反思式提示优化只优化单一目标，而实际常要在准确率与推理成本间取舍；MO-GEPA 在 GEPA 的 Pareto 优化上加入 Pareto 感知候选选择与多样性感知档案，通过反思执行反馈生成变异（区别于 MO-CAPO 的模板交叉改写）；三个任务，两个开源模型上，六分之五的设置下 nR2 与 hypervolume 优于 MO-CAPO 和 NSGA-II-PO；档案少存 36% 提示仍保留 99.2% 训练集 hypervolume；取最高准确率提示可达与单目标 GEPA 差 0.03 内的准确率，推理成本低 2.3 至 9.2 倍",
+      "summary_en": "MO-GEPA extends GEPA's reflective, Pareto-based prompt optimization to competing objectives (accuracy vs inference cost) via Pareto-aware candidate selection and a diversity-aware archive, generating mutations by reflecting on execution feedback rather than MO-CAPO-style template crossover. Across three tasks and two open-weight models it beats MO-CAPO and NSGA-II-PO on noisy R2 and hypervolume in five of six settings; the archive keeps 36% fewer prompts while preserving 99.2% of training-set hypervolume, and picking the highest-accuracy prompt lands within 0.03 of single-objective GEPA at 2.3-9.2x lower inference cost.",
+      "one_liner": "Pareto 感知的反思式提示进化：准确率不打折，推理成本降最多 9.2 倍",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/e570108d.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1a1ba1e0",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.41437",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, et al. (Tsinghua-affiliated team)",
+        "original_date": null
+      },
+      "category": "agents",
+      "tags": [
+        "robot-agents",
+        "reinforcement-learning",
+        "sim2real",
+        "cross-embodiment"
+      ],
+      "source_type": "paper",
+      "language": "zh",
+      "summary_zh": "在单一模拟器内扩任务仍共享同一物理模型，跨模拟器训练引入外观，动力学与本体差异但可提升泛化；RUA-R1 从 Qwen3.8-27B 出发，纯在线 RL 在 7 个模拟器，5 个物理引擎，10 种机器人本体的 13890 个场景上训练；配套 RUA-Harness（3D 几何感知，动作分块，共享坐标系）与 DAGPO（异步组策略优化加渐进前沿课程）；核心发现是模拟器多样性改变物理泛化随经验扩展的方式：固定预算下多模拟器提升样本效率，经验变大后固定域均匀训练会平台化而前沿采样持续增益；4 个基准平均成功率 80.0%，零样本迁移到 4 个真机平台",
+      "summary_en": "RUA-R1 is a generalist robot-use agent trained from Qwen3.8-27B purely via online RL across 13,890 scenarios spanning 7 simulators, 5 physics engines and 10 embodiments, supported by RUA-Harness (3D geometric perception, action chunking, shared coordinate frame) and DAGPO (decoupled asynchronous group policy optimization with a progressive frontier curriculum). Key finding: simulator diversity changes how physical generalization scales more simulators improve sample efficiency at fixed budget, and frontier sampling sustains gains where fixed-domain training plateaus. It reaches 80.0% average success across LIBERO, LIBERO-PRO, RoboLab-120 and RoboTwin 2.0, transfers zero-shot to four physical robot platforms matching GPT-6 Astra with up to 3.1x end-to-end speedup.",
+      "one_liner": "纯在线 RL 跨 7 个模拟器训练通用机器人 agent，真机零样本迁移",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1a1ba1e0.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2b362ec4",
+      "title": "Hy4.1 Flash: Tencent Hunyuan Open-Weights MoE with 1M Context",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "source": {
+        "platform": "github",
+        "author": "Tencent Hunyuan",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "open-weights",
+        "moe",
+        "long-context",
+        "computer-use"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "腾讯混元开源 Hy4.1 flash：总参数 220B（含 64B Engram n-gram 嵌入），每 token 仅激活约 12B，上下文 1M；backbone 41 层 MoE，稀疏注意力（IndexPool）与滑窗注意力 1:3 交错，LatentMoE 512 选 16 专家与 0.85B 的 DFly2.1 投机解码 drafter（复用目标模型 KV cache，每 draft token 至多看约 2K keys，常数成本）；OSWorld 2.1 计算机使用成功率 74.9%，较 Hy4 flash 提升 6.8 点；权重，ModelScope 与 GGUF 已放出",
+      "summary_en": "Tencent open-weights Hy4.1 flash: 220B total parameters (including 64B Engram n-gram embeddings) with ~12B active per token, 1M-token context, a 42-layer backbone (41 MoE layers) with 1:3 interleaved sparse (IndexPool) and sliding-window attention, LatentMoE (16 of 512 routed experts + shared), and a 0.85B DFly2.1 speculative-decoding drafter that reuses the target model's KV cache at ~2K keys per draft token (constant cost). Reports 74.9% OSWorld 2.1 computer-use success (+6.8 over Hy4 flash); weights on Hugging Face/ModelScope/AtomGit plus GGUF.",
+      "one_liner": "混元开源 220B/12B 激活的 1M 上下文 MoE 模型 Hy4.1 flash",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2b362ec4.md",
+      "images": [],
+      "added_date": "2026-12-26",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-25",
-  "total_entries": 4064
+  "last_updated": "2026-12-26",
+  "total_entries": 4070
 }

@@ -4,23 +4,23 @@
 
 ## 最新精选 Top 10
 
+- [WAM Beats VLA on Most Tasks in a Controlled Comparison](https://arxiv.org/abs/2612.41454) ⭐4 · 2026-12-26 — 受控对比：视频监督让 WAM 在多数机器人任务上胜过 VLA
+- [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](https://arxiv.org/abs/2612.41435) ⭐4 · 2026-12-26 — 多 agent claim 树让 LLM 研究线跨会话延续并关掉四十年悬题
+- [RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents](https://arxiv.org/abs/2612.41437) ⭐4 · 2026-12-26 — 纯在线 RL 跨 7 个模拟器训练通用机器人 agent，真机零样本迁移
+- [Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss](https://arxiv.org/abs/2612.41406) ⭐4 · 2026-12-26 — last-place 记忆规则：只在全部失败后做一次预算内的末次尝试
+- [Hy4.1 Flash: Tencent Hunyuan Open-Weights MoE with 1M Context](https://github.com/Tencent-Hunyuan/Hy4.1-flash) ⭐4 · 2026-12-26 — 混元开源 220B/12B 激活的 1M 上下文 MoE 模型 Hy4.1 flash
+- [MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution](https://arxiv.org/abs/2612.41428) ⭐3 · 2026-12-26 — Pareto 感知的反思式提示进化：准确率不打折，推理成本降最多 9.2 倍
 - [My vibe-coded Go WiFi supplicant gets me online!](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant) ⭐5 · 2026-12-25 — gokrazy 作者用 coding agent 写出纯 Go WiFi supplicant，替代被内核关停的固件方案
 - [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble) ⭐5 · 2026-12-23 — Zitron 2026 泡沫年度总结：万亿 capex，SPV 债务与不存在的客户基础
 - [An overview of inference economics](https://martinalderson.com/posts/inference-economics-overview) ⭐5 · 2026-12-23 — 推理经济学总览：内存带宽，激活参数与 43 个开源模型的价格相关性数据
 - [The Harness: One Agent Harness for Anything that Acts](https://arxiv.org/abs/2612.39739) ⭐4 · 2026-12-23 — 一个 Harness 统一机器人与桌面操作智能体：代码优先，模型殿后，RoboDojo 64.6% SR，Minecraft 46 分钟零死亡屠龙
-- [ResearchTree: Measuring the Research Horizon of Language Models](https://arxiv.org/abs/2612.39702) ⭐4 · 2026-12-23 — ResearchTree 用问题树测模型研究地平线：强模型解得出每一步却拼不出整篇论文，前沿模型地平线约 4 个月翻倍
-- [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web A...](https://arxiv.org/abs/2612.39754) ⭐4 · 2026-12-23 — H2WA 在 15 个真实网站测 Web 智能体可控性：最强模型仍有 1/4 请求不守运营方策略，会做任务不等于会守规矩
-- [EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback](https://arxiv.org/abs/2612.39703) ⭐4 · 2026-12-23 — EditRL 用类型检查+合成测试双奖励把编码智能体适配到专有代码库，monorepo 双检查通过率 71.7%-85.4%
-- [Auditing language models trained to deny their behaviors: What statement likelihoods reveal](https://arxiv.org/abs/2612.39708) ⭐4 · 2026-12-23 — 纯黑盒模型审计：比较行为陈述的 token log 概率即可识别被训练成否认的隐匿行为，AuditBench 上 48/56 命中
-- [Hermes Agent v1.1.0 The Marquee Release](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0) ⭐3 · 2026-12-23 — Hermes Agent v1.1.0：视频生成扩到 49 个 FAL 模型，插件 SDK beta，多步 computer use 与断线续跑
-- [Codex CLI 0.180.0](https://github.com/openai/codex/releases/tag/rust-v0.180.0) ⭐3 · 2026-12-23 — Codex CLI 0.180：exec/review 支持 --effort，长时 MCP 任务实时进度，回合中可开会话或 resume
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
-| 模型与实验室 | 706 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 958 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| 模型与实验室 | 708 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
+| Agent 与自动化 | 962 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
 | AI 编程 | 511 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 308 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 376 | AI 产品、大厂战略、融资、监管、市场结构。 |
@@ -29,10 +29,10 @@
 
 ## 当前数据
 
-- 原始条目: 4064
-- 公开展示卡片: 3289
-- 有全文内容: 3156
-- 最近 7 天信号: 115
+- 原始条目: 4070
+- 公开展示卡片: 3295
+- 有全文内容: 3162
+- 最近 7 天信号: 109
 - 输出目录: `dist/`
 
 ## 热门标签
