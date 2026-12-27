@@ -561,7 +561,8 @@
       "updated_date": "2026-08-19",
       "github_stars": null,
       "related": [
-        "221916a9"
+        "221916a9",
+        "8534a84c"
       ],
       "local_path_valid": false,
       "content_generated": true,
@@ -7784,13 +7785,15 @@
       "one_liner": "中文翻译 Gemini 3 Flash is now available in Gemini CLI 中文翻译 原文链接: 中文翻译 --- 中文翻译 Gemini 3 Flash is now available in Gemini CLI, supporting high-f...",
       "one_liner_author": "openclaw",
       "quality_score": 3,
-      "status": "active",
+      "status": "archived",
       "local_path": "content/8534a84c.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-28",
       "github_stars": null,
-      "related": [],
+      "related": [
+        "gemini_3_flash_cli_2026_001"
+      ],
       "local_path_valid": true
     },
     {
@@ -19104,13 +19107,15 @@
       "one_liner": "LLM长期记忆问题：Agent Memory 架构设计地图",
       "one_liner_author": "openclaw",
       "quality_score": 3,
-      "status": "active",
+      "status": "archived",
       "local_path": "content/e742a94e.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-28",
       "github_stars": null,
-      "related": [],
+      "related": [
+        "46f8b60a"
+      ],
       "local_path_valid": true
     },
     {
@@ -31082,7 +31087,9 @@
       "added_date": "2026-06-23",
       "updated_date": "2026-10-07",
       "github_stars": null,
-      "related": []
+      "related": [
+        "e742a94e"
+      ]
     },
     {
       "id": "lf_consc01",
@@ -125796,9 +125803,7 @@
       "added_date": "2026-12-26",
       "updated_date": null,
       "github_stars": null,
-      "related": [
-        "f5126417"
-      ]
+      "related": []
     },
     {
       "id": "3d9febab",
@@ -125830,9 +125835,7 @@
       "added_date": "2026-12-26",
       "updated_date": null,
       "github_stars": null,
-      "related": [
-        "f5126417"
-      ]
+      "related": []
     },
     {
       "id": "802d30e2",
@@ -126180,6 +126183,6 @@
       "related": []
     }
   ],
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "total_entries": 4086
 }
