@@ -20,7 +20,7 @@
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
 | 模型与实验室 | 711 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 965 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| Agent 与自动化 | 968 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
 | AI 编程 | 512 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
 | 基础设施 | 308 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 377 | AI 产品、大厂战略、融资、监管、市场结构。 |
@@ -29,15 +29,15 @@
 
 ## 当前数据
 
-- 原始条目: 4079
-- 公开展示卡片: 3304
-- 有全文内容: 3171
-- 最近 7 天信号: 118
+- 原始条目: 4082
+- 公开展示卡片: 3307
+- 有全文内容: 3174
+- 最近 7 天信号: 121
 - 输出目录: `dist/`
 
 ## 热门标签
 
-`arxiv`, `benchmark`, `evaluation`, `agents`, `openai`, `coding-agents`, `multi-agent`, `claude-code`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `codex`, `agent-harness`
+`arxiv`, `benchmark`, `evaluation`, `agents`, `openai`, `coding-agents`, `multi-agent`, `claude-code`, `agent-security`, `anthropic`, `security`, `agent-memory`, `paper`, `kv-cache`, `open-weights`, `mcp`, `agent-harness`, `codex`
 
 ## 自动化约定
 

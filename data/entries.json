@@ -125960,8 +125960,101 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "b68e38d5",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://arxiv.org/abs/2612.41450",
+      "source": {
+        "platform": "arxiv",
+        "author": "Yuxuan Zhang, Haoxiang Cao, ..., Kelsey R. Allen",
+        "original_date": "2026-12-24"
+      },
+      "category": "agents",
+      "tags": [
+        "rsi",
+        "agent-harness",
+        "benchmark",
+        "self-improvement"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "RSIBench检验agent能否改进自己的harness作为递归自我改进的近期路径：模型权重固定，agent根据任务轨迹迭代修改开源Pi harness，训练任务上有效就替换现行版本，最后在held out任务上评分；Terminal/环境学习/软件工程/科学四类共100个任务上的结果显示差距很大：Claude Opus 5拿到+8.33个百分点，而GPT-5.5总体仅+0.55且迁移不均，科学类训练任务有提升但held out反跌8.33个百分点；harness自我改进目前还不能跨模型跨领域稳定泛化，held out评测是必要的；",
+      "summary_en": "RSIBench tests whether agents can improve their own harnesses as a near-term path to recursive self-improvement. Each round, an agent uses task trajectories to revise its open-source Pi harness while model weights stay fixed; revisions that improve training-task performance replace the current harness, and unlike most prior work the final harness is scored on held-out tasks. Seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science define RSI lift as held-out improvement over the initial harness. Claude Opus 5 achieves +8.33 percentage points overall. GPT-5.5 gains only +0.55pp with uneven transfer: it improves Science training tasks but loses 8.33pp on held-out tasks, showing harness self-improvement does not yet generalize reliably across models or domains.",
+      "one_liner": "RSIBench测agent自改harness的held out增益：Opus 5 +8.33pp，GPT-5.5几乎不涨且负迁移",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/b68e38d5.md",
+      "images": [],
+      "added_date": "2026-12-27",
+      "updated_date": "2026-12-27",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1434ef97",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.41397",
+      "source": {
+        "platform": "arxiv",
+        "author": "Muchan Deng, Xiaoyu Zhang, Shuai Wang, Chao Shen",
+        "original_date": "2026-12-24"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "mcp",
+        "red-teaming",
+        "prompt-injection"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "可插拔agent harness靠第三方skill/memory和MCP工具扩展能力，但现有防御基本只针对单一carrier；论文提出cross carrier composition攻击：两个来自不同carrier的组件各自通过安全审查/单独使用也无违规，组合进同一任务却能突破安全边界；作者形式化威胁模型并构建CrossCraft自动红队框架，把目标违规拆成互补两半分别嵌入两个carrier的组件，还用生成记忆积累验证反馈指导后续尝试；三类carrier配对中攻击在held out模型上成功率50.8%，全部躲过各自carrier的最先进检测器，且组件原任务完成率仅降2.8%；",
+      "summary_en": "Pluggable LLM agent harnesses extend capabilities with third-party skills, memory, and MCP tools, but prior defenses mostly target one carrier. This paper reveals cross-carrier composition attacks: two modified components from different carriers each pass their own security review and cause no violation individually, yet break a security boundary when used together in a single task. The authors formalize the threat model and build CrossCraft, an automated red-teaming framework that decomposes a target violation into complementary parts embedded in components from two carriers, with generation memory accumulating validation feedback to guide later attempts. Across all three carrier pairings, attacks succeed in 50.8% of runs on a held-out model, every pair evades state-of-the-art per-carrier detectors, and modified components lose only 2.8% absolute task completion.",
+      "one_liner": "不同carrier的skill/memory/MCP组件单独合规/组合越界，CrossCraft攻击成功率50.8%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/1434ef97.md",
+      "images": [],
+      "added_date": "2026-12-27",
+      "updated_date": "2026-12-27",
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "65681294",
+      "title": "Patch-Conditioned Regression Recovery from Partial Success in Coding Agents",
+      "url": "https://arxiv.org/abs/2612.41320",
+      "source": {
+        "platform": "arxiv",
+        "author": "Lang Hong Nguyet Anh, Ho Viet Duc Luong",
+        "original_date": "2026-12-24"
+      },
+      "category": "agents",
+      "tags": [
+        "coding-agents",
+        "swe-bench",
+        "benchmark",
+        "regression"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "coding agent通常只按最终补丁评分，但中间状态可能是部分成功：修好了目标行为却在原有功能上引入回归；论文定义PCRR任务，要求agent在不撤销已有修复的前提下修掉自己引入的回归，并发布Repair the Repair基准：从43个SWE bench issue的自然agent轨迹中行为级验证出67个部分成功状态；三个模型家族/两种恢复条件下完全恢复仍然很难，Recovery@1只有11.9%到23.9%；失败模式有结构：模型更倾向保住目标修复但放着回归不修；显式列出两项义务能提高回归修复率，但对保修复的影响因模型而异；",
+      "summary_en": "Coding agents are usually judged by their final patch, but intermediate states can be partial successes: the edit fixes the requested behavior while introducing regressions in previously working functionality. The paper defines Patch-Conditioned Regression Recovery (PCRR), where an agent must repair its own regression without undoing the target fix, and introduces Repair-the-Repair, a benchmark of 67 behaviorally verified partial-success states across 43 SWE-bench issues built from natural agent trajectories. Across three model families and two recovery conditions, complete recovery stays hard (Recovery@1 11.9-23.9%). Failures are structured: models tend to preserve the fix while leaving the regression unresolved rather than the reverse.",
+      "one_liner": "Repair the Repair基准测agent修复自身回归的能力，67个验证状态下Recovery@1最高仅23.9%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/65681294.md",
+      "images": [],
+      "added_date": "2026-12-27",
+      "updated_date": "2026-12-27",
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-26",
-  "total_entries": 4079
+  "last_updated": "2026-12-27",
+  "total_entries": 4082
 }
