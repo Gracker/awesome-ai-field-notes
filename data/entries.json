@@ -126181,8 +126181,165 @@
       "updated_date": "2026-12-27",
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "49b13615",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://arxiv.org/abs/2612.41334",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang, Xinfei Deng, Shuncai Wa...",
+        "original_date": "2026-12-24"
+      },
+      "category": "infra",
+      "tags": [
+        "npu",
+        "gpu",
+        "numerical-consistency",
+        "inference-stack",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "大模型在GPU与NPU两套软件栈之间迁移时，预测结果和参数更新都可能发生变化；对基础设施工程师来说，跨软件版本复现，诊断并修复这类数值差异非常耗时，缺少NPU经验的团队更是无从下手；论文提出开源框架NumericBridge，在大规模场景下刻画并缓解现有GPU与NPU栈之间的数值不一致问题；作者从真实迁移工作流出发论证问题动机，把数值一致性定位成在异构加速后端上服务同一模型时的一等需求，而不是可以事后修补的次要问题",
+      "summary_en": "Moving large language models between GPU and NPU stacks can change predictions and parameter updates, and reproducing, diagnosing, and fixing such numerical discrepancies across software versions is time-consuming for infrastructure engineers, especially for teams without NPU experience. NumericBridge is an open framework that characterizes and mitigates these discrepancies across existing GPU and NPU stacks at scale. The paper motivates the problem from real migration workflows and positions numerical consistency as a first-class requirement when serving the same model on heterogeneous accelerator backends.",
+      "one_liner": "NumericBridge把GPU与NPU栈间的数值不一致当成一等工程问题，给出大规模刻画与缓解框架",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/49b13615.md",
+      "images": [],
+      "added_date": "2026-12-28",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "90a1f14b",
+      "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+      "url": "https://arxiv.org/abs/2612.41317",
+      "source": {
+        "platform": "arxiv",
+        "author": "Muralidhar Kurni, Ramesh Krishnamaneni",
+        "original_date": "2026-12-24"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-security",
+        "authorization",
+        "tool-use",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "AI智能体可能在没有当前工具调用授权的情况下离线规划；论文研究策略状态过期时的可靠授权问题，用带时限，由授权方强制执行的谓词承诺（policy leases）替代缓存判定结果；带预算的租约选择在保持灵活性下限的约束下，最大化可认证的ALLOW与DENY加权决策数，这个目标与让动作继续执行是两回事；对相互独立的动作，作者推导出认证覆盖率的闭式保证，并刻画了断连智能体在何种情况下必须安全弃权而不是基于过期状态行动",
+      "summary_en": "An AI agent may need to plan offline without current authority to invoke tools. The paper studies sound authorization under stale policy state using time-bounded, authority-enforced predicate commitments called policy leases, instead of cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions subject to a flexibility floor, an objective distinct from action continuation. For independent actions the authors derive closed-form guarantees on certified coverage, and the framework specifies when a disconnected agent must safely abstain rather than act on stale state.",
+      "one_liner": "用带时限的策略租约替代缓存判定，给出断连智能体何时可行动，何时必须弃权的认证框架",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/90a1f14b.md",
+      "images": [],
+      "added_date": "2026-12-28",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f7d5d07e",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "url": "https://arxiv.org/abs/2612.41338",
+      "source": {
+        "platform": "arxiv",
+        "author": "Mingzhi Zhang, Weijian Luo, Tianyang Hu, Jun S. Liu",
+        "original_date": "2026-12-24"
+      },
+      "category": "models",
+      "tags": [
+        "diffusion-lm",
+        "inference",
+        "decoding",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "连续扩散语言模型通过迭代去噪并行生成文本，推理时通常模拟probability-flow ODE求解；论文指出一个失效模式：即使积分足够精确，当模型低估了各token之间的依赖时，单独看似合理的token组合在一起也可能互不相容；CDLM-Solver是一组缓解该问题的求解器，使得仅用16个去噪步就能生成约一千个token；这项工作对并行文本生成的推理吞吐工程有直接意义，是自回归解码之外的一条可行路线",
+      "summary_en": "Continuous diffusion language models generate text in parallel through iterative denoising, typically by simulating a probability-flow ODE at inference time. The paper identifies a failure mode: even accurate integration can produce incompatible combinations of individually plausible tokens when the model underestimates their dependence. CDLM-Solver is a family of solvers that mitigate this, enabling generation of about one thousand tokens in 16 denoising steps. The work is directly relevant to inference-throughput engineering for parallel text generation as an alternative to autoregressive decoding.",
+      "one_liner": "CDLM-Solver修复扩散语言模型的token依赖低估问题，16步生成千token级文本",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/f7d5d07e.md",
+      "images": [],
+      "added_date": "2026-12-28",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "2439b5d5",
+      "title": "Nvidia's AI chips use 69% of world EUV capacity, up from 1% in 2023",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "source": {
+        "platform": "blog",
+        "author": "Luukas Heydemann (Epoch AI)",
+        "original_date": "2026-12-22"
+      },
+      "category": "infra",
+      "tags": [
+        "chips",
+        "supply-chain",
+        "euv",
+        "nvidia",
+        "epoch-ai"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Epoch AI的数据洞察（2026年12月22日，Luukas Heydemann）：EUV光刻机由ASML独家制造，是大规模打印先进芯片最精细电路层的关键设备；据其估算，Nvidia的AI芯片在2026年占用了全球EUV产能的6%至9%，而2023年这一比例约为1%，统计口径是晶圆每层电路的EUV曝光次数；分析指出，这一份额越大，AI芯片产量就越取决于全球EUV产能的增长速度，光刻产能正在成为AI算力供给的结构性约束；经Hacker News发现",
+      "summary_en": "Epoch AI data insight (Dec 22, 2026, by Luukas Heydemann): EUV lithography machines, made only by ASML, are essential for printing the finest features of advanced chips at scale. Epoch estimates Nvidia's AI chips used 6-9% of the world's EUV capacity in 2026, up from about 1% in 2023, measured in EUV exposure passes per wafer layer. The analysis notes that the larger this share becomes, the more AI chip production depends on how fast global EUV capacity can grow, making lithography capacity a structural constraint on AI compute supply. Discovered via Hacker News.",
+      "one_liner": "Epoch估算Nvidia AI芯片已占用全球EUV产能6%至9%，三年前仅约1%，光刻产能成AI算力瓶颈",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/2439b5d5.md",
+      "images": [],
+      "added_date": "2026-12-28",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e63f0873",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json",
+      "source": {
+        "platform": "blog",
+        "author": "chunkofcoal.com",
+        "original_date": "2026-12-27"
+      },
+      "category": "infra",
+      "tags": [
+        "gpu",
+        "parsing",
+        "parallel-algorithms",
+        "systems"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "一篇GPU上解析JSON的系列博客（第一部分：map，monoid与前缀扫描）；核心挑战是把看似串行的问题改写成并行形式：两个逗号看到的是同一个字节，但每个线程都需要知道它之前的内容才能判断自己是否在字符串内；作者把问题归约为基于monoid的并行前缀扫描原语；作者称正在本地优化解析器，目标是原始吞吐和能效都超过simdjson，并按阶段用graph profiling指导优化，后续还会发布优化与对比基准的文章；对LLM管线的GPU侧数据预处理有参考价值",
+      "summary_en": "A blog series (part 1: maps, monoids, and prefix scans) on parsing JSON entirely on the GPU. The core challenge is expressing seemingly sequential problems in parallel form: two commas may see the same byte, but each thread needs to know what came before it to know whether it is inside a string; the author reduces the problem to parallel prefix-scan primitives over monoids. The author reports working locally on beating simdjson in raw throughput and energy efficiency, using graph profiling per stage, with optimization and benchmark posts planned. Relevant to GPU-side data preprocessing for LLM pipelines. Discovered via Hacker News.",
+      "one_liner": "把JSON解析归约为GPU上的monoid前缀扫描，作者目标是在吞吐与能效上超过simdjson",
+      "one_liner_author": "openclaw",
+      "quality_score": 3,
+      "status": "active",
+      "local_path": "content/e63f0873.md",
+      "images": [],
+      "added_date": "2026-12-28",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-28",
-  "total_entries": 4086
+  "total_entries": 4091
 }
