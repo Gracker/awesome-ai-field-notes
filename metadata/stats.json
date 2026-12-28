@@ -1,32 +1,32 @@
 {
-  "total_entries": 4091,
-  "active_entries": 3314,
-  "active_entries_raw": 3389,
+  "total_entries": 4094,
+  "active_entries": 3317,
+  "active_entries_raw": 3392,
   "archived_entries": 663,
   "score_pending_entries": 39,
-  "this_week_added": 121,
-  "entries_with_content": 3181,
-  "content_files_total": 4158,
+  "this_week_added": 124,
+  "entries_with_content": 3184,
+  "content_files_total": 4161,
   "channel_distribution": {
     "agents": 970,
-    "models": 712,
-    "coding": 512,
-    "business": 379,
+    "models": 713,
+    "coding": 513,
+    "business": 380,
     "infra": 312,
     "tools": 241,
     "research": 188
   },
   "raw_category_distribution": {
     "agents": 1013,
-    "models": 618,
-    "coding": 459,
-    "industry": 453,
+    "models": 619,
+    "coding": 460,
+    "industry": 454,
     "infra": 352,
     "uncategorized": 281,
     "learning": 213
   },
   "source_type_distribution": {
-    "article": 1576,
+    "article": 1579,
     "paper": 1257,
     "x_post": 344,
     "github": 129,
@@ -36,7 +36,7 @@
     "dataset": 1,
     "video": 1
   },
-  "last_updated": "2026-12-28 08:32",
+  "last_updated": "2026-12-28 23:34",
   "generator": "openclaw/scripts/generate-modern-site.py",
   "output_dir": "dist"
 }
