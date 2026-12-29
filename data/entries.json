@@ -126491,8 +126491,236 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "4ee0b1db",
+      "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
+      "url": "https://arxiv.org/abs/2612.40244",
+      "source": {
+        "platform": "arxiv",
+        "author": "Xiangtao Meng, Kangzheng Lou, Yujie Zhang, Wenyu Chen, Li Wang, Zheng Li, Shanqing Guo",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "llm-safety",
+        "fine-tuning",
+        "weight-editing",
+        "agent",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "Meng Xiangtao等研究一个反直觉现象：在完全良性数据上微调也会破坏LLM的安全对齐，论文提出Hypothesis-Guided Autonomous Safety Repair框架，让agent持续提出并修正机制假设，用受控干预寻找选择性权重编辑，在3个LLM与3个下游任务共8组存在安全退化的模型任务对上，无论用GPT还是DeepSeek做编辑器，每组不安全响应率都下降，平均保留超过98%的任务增益；用GPT时HEx-PHI平均不安全率从9.85%降到1.63%，安全性与任务保留均优于全部基线",
+      "summary_en": "The paper shows that fine-tuning LLMs on entirely benign data can compromise safety alignment, and asks whether an LLM agent can autonomously repair the regression while preserving task gains. It proposes Hypothesis-Guided Autonomous Safety Repair: the agent continually tests and revises mechanistic hypotheses and uses controlled interventions to find selective weight edits, refining them based on predicted-vs-observed discrepancies. Across eight model-task pairs (three LLMs, three tasks), both GPT and DeepSeek editors reduced unsafe response rates on every pair while retaining over 98% of task gains on average; with GPT, the mean unsafe rate on HEx-PHI dropped from 9.85% to 1.63%, beating all baselines on both safety and task-gain retention.",
+      "one_liner": "让agent自主提出机制假设并做权重编辑，修复微调安全回退同时保留98%任务增益",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/4ee0b1db.md",
+      "images": [],
+      "added_date": "2026-12-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "344a43ed",
+      "title": "The Scalpel Edit: Targeted Weight Editing for LLM Rankers in Tencent Yuanbao Search",
+      "url": "https://arxiv.org/abs/2612.40698",
+      "source": {
+        "platform": "arxiv",
+        "author": "Ganglin Bao, Dezhi Ye, Jiahao Cao, Aiting Liu, Chao Deng, Jie Liu, Haijin Liang",
+        "original_date": null
+      },
+      "category": "models",
+      "tags": [
+        "weight-editing",
+        "ranking",
+        "search",
+        "fine-tuning",
+        "arxiv",
+        "tencent"
+      ],
+      "source_type": "paper",
+      "language": "both",
+      "summary_zh": "腾讯元宝搜索团队提出ScalpelEdit，一种后训练权重编辑方法：不改推理时的打分方式，只更新LLM排序器中被选中的权重，用带正则的最小二乘拟合垂直领域满意度等级导出的间隔目标，同时惩罚对独立参考查询相对分数的改变，在元宝两个checkpoint上验证：Vertical 1只改1.32B参数排序器中0.158%的数值，随机估计GPU时比一次历史全量微调低87.5%；Vertical 2只编辑打分头并用四个回放面板筛候选，两周线上A/B专家评审GSB升14.4%，坏例率降18.2%，显示直接权重编辑可作为垂直域全量微调的高效替代",
+      "summary_en": "Tencent Yuanbao Search serves general queries alongside specialist verticals (finance, medicine, law), and adapting a shared LLM ranker to one vertical can hurt general ranking. Scalpel Edit is a post-training method that updates selected weights without changing inference-time scoring: a regularized least-squares fit targets margins from satisfaction grades on vertical queries while penalizing changes to relative scores on separate reference queries. On Vertical 1 it changed 0.158% of a 1.32B-parameter ranker, raising vertical PNR by 4.90% with estimated GPU-hours 87.5% below a historical full fine-tuning run; on Vertical 2, editing only the scoring head and screening on four replay panels, a two-week online A/B showed expert-rated GSB up 14.4% and bad-case rate down 18.2%.",
+      "one_liner": "腾讯元宝用0.158%权重的定向编辑替代全量微调做垂直域排序，GPU省87.5%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/344a43ed.md",
+      "images": [],
+      "added_date": "2026-12-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "70b8698d",
+      "title": "万字长文：一文读懂 Agent RSI（Harness 自进化）六层谱系GEPA 完整推演与工程落地教程",
+      "url": "https://x.com/FishWoWaterA/status/2136869361550037060",
+      "source": {
+        "platform": "x",
+        "author": "FishWoWaterA",
+        "original_date": "2026-12-26"
+      },
+      "category": "agents",
+      "tags": [
+        "agent-rsi",
+        "harness",
+        "gepa",
+        "prompt-evolution",
+        "self-improvement"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "FishWoWaterA把Agent自进化整理成系统教程：多数要改的东西不在模型权重而在Harness的系统提示，工具描述，记忆，工作流与执行框架，文章给出按修改半径排序的六层谱系（改Prompt的GEPA，改记忆的A-MEM，用MCTS搜工作流的AFlow，进化可执行程序的AlphaEvolve，让Agent改自身框架的DGM，连改进机制也改的Hyperagents），以GEPA为例完整推演反思式变异，低成本初筛与逐样本Pareto选择，引用Qwen3-8B上六任务平均54.85比GRPO高5.94的论文数据，最后给出生产落地架构与四条红线，强调越往深层评测与回滚越难",
+      "summary_en": null,
+      "one_liner": "Agent自进化六层谱系教程：GEPA反思变异加Pareto选择，优化对象是Harness而非权重",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/70b8698d.md",
+      "images": [],
+      "added_date": "2026-12-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a5618971",
+      "title": "WTF is T3?",
+      "url": "https://x.com/bread_/status/2137574678013337684",
+      "source": {
+        "platform": "x",
+        "author": "BREAD",
+        "original_date": "2026-12-28"
+      },
+      "category": "agents",
+      "tags": [
+        "t3-code",
+        "harness",
+        "orchestrator",
+        "onefold",
+        "agent-workflow"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "BREAD根据11月以来3622条提示词的使用经验，写了一篇T3 Code一站式说明：把模型，harness，编排器分三层，模型是大脑只会说话，harness给模型装上读文件跑命令改代码的手脚（Claude Code，Codex，Antigravity等），T3架在所有harness之上管线程，worktree，任务分派与多机连接而不替换任何一个；关键边界是每个agent的上下文，规则文件，技能与MCP连接都由底层harness持有，他为此做了Onefold把核心规则语气品味写一处分发到各harness配置；文末附六条心得，分三步的配置清单与一段可直接交给agent的提示词",
+      "summary_en": "BREAD, a top-4% T3 Code user by token spend with 3,622 prompts since November 11, writes a one-stop explainer: models are the brain and only talk; harnesses (Claude Code, Codex, Antigravity, and more) give models hands to read files, run commands, and edit code; T3 sits above all harnesses as an orchestrator managing threads, worktrees, task dispatch, and connected machines without replacing any of them. The key boundary: each agent's context, rules, skills, and MCP connections are held by the underlying harness. That insight led him to build Onefold, which keeps core rules, tone, and taste in one place and distributes them into each harness's config. He closes with six lessons, a three-step setup checklist, and a prompt you can hand to an agent.",
+      "one_liner": "T3使用说明：模型harness编排器三层分工，编排器管中枢不替换harness",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/a5618971.md",
+      "images": [],
+      "added_date": "2026-12-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6d56a821",
+      "title": "当软件不再值钱，我们这一代程序员该何去何从？",
+      "url": "https://x.com/CatCatBros/status/2137591205173371345",
+      "source": {
+        "platform": "x",
+        "author": "CatCatBros (Li Jian)",
+        "original_date": "2026-12-29"
+      },
+      "category": "industry",
+      "tags": [
+        "software-industry",
+        "ai-impact",
+        "career",
+        "tob",
+        "essay"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "Li Jian创业一年半后写下年末随想：企业客户试用AI软件后不再付费，他判断AI正把软件开发成本推向零，通用软件的稀缺性随之消失；转做私有化部署与行业方案又退回传统外包逻辑，拼客户关系与价格，通用软件缺壁垒而垂直方案缺规模效应，AI同时压缩两者的利润；他更担心程序员岗位随软件业一同收缩：一个程序员借助AI完成过去十人的工作，剩下九个人去哪里始终没有被回答；他自述这不是行业报告只是个人观察，没有给出应对方案，直言对这个未来感到悲观",
+      "summary_en": null,
+      "one_liner": "创业一年半的判断：AI让软件失去稀缺性，通用软件与垂直方案两头落空，程序员岗位收缩无解",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/6d56a821.md",
+      "images": [],
+      "added_date": "2026-12-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9d3cdfa9",
+      "title": "okhttp-httpengine alpha01: Catch Silent OkHttp Fallbacks",
+      "url": "https://proandroiddev.com/okhttp-httpengine-alpha01-catch-silent-okhttp-fallbacks-23522ec813fc",
+      "source": {
+        "platform": "blog",
+        "author": "Aslam Hossin",
+        "original_date": "2026-12-27"
+      },
+      "category": "coding",
+      "tags": [
+        "okhttp",
+        "android",
+        "httpengine",
+        "networking",
+        "proandroiddev"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Aslam Hossin审计Google新库okhttp-httpengine 1.0.0-alpha01（2026-12-21上架Google Maven）：它把Android平台HttpEngine桥接进OkHttp拦截器链，但当残留Cache或自定义Dns时会发生静默回退，悄悄退回普通OkHttp栈而不报错，导致行为与预期不符却难以察觉；文章整理全部14种UnsupportedReason回退条件，HttpEngine调用上缺失的5个Response字段，并给出分客户端试点，按主机旁路开关与A/B分桶度量的灰度方案",
+      "summary_en": "Google's new okhttp-httpengine 1.0.0-alpha01 library (on Google Maven since 2026-12-21) bridges the Android platform HttpEngine into OkHttp's interceptor chain, but any leftover Cache or custom Dns triggers a silent fallback to the plain OkHttp stack with no error surfaced. The article audits all 14 UnsupportedReason fallback conditions, the five Response fields missing on HttpEngine-backed calls, and proposes a rollout plan with per-client pilots, per-host bypass switches, and A/B-bucketed measurement.",
+      "one_liner": "okhttp-httpengine alpha01有14种静默回退条件，灰度前先审计UnsupportedReason",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/9d3cdfa9.md",
+      "images": [],
+      "added_date": "2026-12-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c1382ef7",
+      "title": "llama.cpp issue 36109: Hexagon HMX Qwen2.5-Coder-3B Q4_0 ignores prompts (HumanEval 0/41), W8A8 outlier + FWHT fix to 37/41",
+      "url": "https://github.com/ggml-org/llama.cpp/issues/36109",
+      "source": {
+        "platform": "github",
+        "author": "thereisnotime",
+        "original_date": "2026-12-28"
+      },
+      "category": "infra",
+      "tags": [
+        "llama-cpp",
+        "hexagon",
+        "hmx",
+        "quantization",
+        "q4_0",
+        "w8a8",
+        "fwht",
+        "snapdragon"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "llama.cpp issue 36109（2026-12-28开）：高通Hexagon HMX上Qwen2.5-Coder-3B Q4_0无视提示词，HumanEval得0分；当晚二分定位到int-hmx相关提交（PR #32582），12-29有用户在Android Nord 4复现并给出根因判断：W8A8离群值量化损失集中在blk.1.ffn_norm第318通道；修法分支fix/hexagon-w8a8-fwht-36109用FWHT把HumanEval修到37/41，PPL从7257.76降到7.20，prefill与生成各有提速，PR #36166草稿已开，尚无维护者回应",
+      "summary_en": "llama.cpp issue 36109 (opened 2026-12-28): Qwen2.5-Coder-3B Q4_0 on Qualcomm Hexagon HMX ignores prompts and scores 0/41 on HumanEval. Bisection the same night pointed at the int-hmx change (PR #32582); on 12-29 a user reproduced on an Android Nord 4 and diagnosed W8A8 outlier quantization loss concentrated in channel 318 of blk.1.ffn_norm. The fix branch fix/hexagon-w8a8-fwht-36109 applies an FWHT transform, restoring HumanEval to 37/41 and dropping PPL from 7257.76 to 7.20; draft PR #36166 is open with no maintainer response yet.",
+      "one_liner": "Hexagon HMX上Q4量化离群值让HumanEval归零，W8A8定位加FWHT修到37/41",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/c1382ef7.md",
+      "images": [],
+      "added_date": "2026-12-29",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2026-12-29",
-  "total_entries": 4096
+  "total_entries": 4103
 }
