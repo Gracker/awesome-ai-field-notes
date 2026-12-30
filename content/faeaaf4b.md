@@ -25,7 +25,7 @@ RL加固能挡住一次性静态权重攻击，但前沿模型作为交互式权
 ## Key Points (from source)
 
 - arXiv id: 2612.35476
-- Categories: c, s, ., L, G
+- Categories: cs.LG
 - Submitted: 2026-12-21
 
 ## Abstract (from arXiv)

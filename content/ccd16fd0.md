@@ -25,7 +25,7 @@ Prime Intellect发布284B参数MoE模型Intellect-4，从DeepSeek-V4-Flash-Base�
 ## Key Points (from source)
 
 - arXiv id: 2612.35428
-- Categories: c, s, ., L, G, ,,  , c, s, ., C, L
+- Categories: cs.LG, cs.CL
 - Submitted: 2026-12-21
 
 ## Abstract (from arXiv)

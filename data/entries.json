@@ -1476,9 +1476,9 @@
     {
       "id": "534755b2",
       "title": "一文讲透企业级 Harness Coding 架构落地实战！",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUxNjI3NTg4Mg%3D%3D&mid=2247484560&idx=1&sn=4d83bd564c9b112c7487b6d5e6a82f5f",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -1495,7 +1495,7 @@
       "local_path": "content/534755b2.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": false
@@ -2132,9 +2132,9 @@
     {
       "id": "2e8af228",
       "title": "免费 5 天课程：从 AI 用户到 AI 建造者",
-      "url": null,
+      "url": "https://www.alliekmiller.com/the-ai-fast-track",
       "source": {
-        "platform": "unknown",
+        "platform": "blog",
         "author": null,
         "original_date": null
       },
@@ -2151,7 +2151,7 @@
       "local_path": "content/2e8af228.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -2543,9 +2543,9 @@
     {
       "id": "f3d705d3",
       "title": "AnthropicBuilding Effective AI Agents深度解读，AI Agents架构经典必读",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzcwODE3MjIzMQ%3D%3D&mid=2247483843&idx=1&sn=c6a4ed4a5da10ea4a60a9e01814af2a5",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -2562,7 +2562,7 @@
       "local_path": "content/f3d705d3.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -4303,10 +4303,10 @@
     {
       "id": "e173fa94",
       "title": "通过案例驱动的提示优化网络速度的 Codex 技巧",
-      "url": null,
+      "url": "https://x.com/Xudong07452910/status/2057787089387753884",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "Xudong Han",
         "original_date": null
       },
       "category": "uncategorized",
@@ -4322,7 +4322,7 @@
       "local_path": "content/e173fa94.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -4521,9 +4521,9 @@
     {
       "id": "d123ee31",
       "title": "从Vibe Coding到Agentic Engineering：重构后台开发全流程",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA%3D%3D&mid=2649801233&idx=1&sn=6e6eaf8a0e94e8349bbbef4b734dc5c0",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -4540,7 +4540,7 @@
       "local_path": "content/d123ee31.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -4548,10 +4548,10 @@
     {
       "id": "84596432",
       "title": "Qwen-Image-2.0-Pro：开源图像生成的新里程碑",
-      "url": null,
+      "url": "https://x.com/Alibaba_Qwen/status/2048022731548229869",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "Alibaba_Qwen",
         "original_date": null
       },
       "category": "uncategorized",
@@ -4563,13 +4563,15 @@
       "one_liner": "Qwen-Image-2.0-Pro：开源图像生成的新里程碑",
       "one_liner_author": "openclaw",
       "quality_score": 3,
-      "status": "active",
+      "status": "archived",
       "local_path": "content/84596432.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
-      "related": [],
+      "related": [
+        "14fa5d2f"
+      ],
       "local_path_valid": true
     },
     {
@@ -4688,9 +4690,9 @@
     {
       "id": "a40dec6e",
       "title": "万字总结：我的 Harness Engineering 项目开发实践经验完整分享（上）",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzIxMjk2NDE1NA%3D%3D&mid=2247483752&idx=1&sn=4c49ba63e425aae3c3ea1b96ca138587",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -4707,7 +4709,7 @@
       "local_path": "content/a40dec6e.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [
         "3887fc82"
@@ -4972,10 +4974,10 @@
     {
       "id": "adaf1e1c",
       "title": "Harness Engineering 最透彻的一次分享",
-      "url": null,
+      "url": "https://x.com/xiaogaifun/status/2056628716625863011",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "xiaogaifun",
         "original_date": null
       },
       "category": "uncategorized",
@@ -4991,7 +4993,7 @@
       "local_path": "content/adaf1e1c.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -6210,10 +6212,10 @@
     {
       "id": "685fbfb3",
       "title": "OpenClaw 2026.5.2：插件安装更稳Agent 热路径更轻",
-      "url": null,
+      "url": "https://x.com/steipete/status/2050735979477008412",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "@steipete",
         "original_date": null
       },
       "category": "uncategorized",
@@ -6229,7 +6231,7 @@
       "local_path": "content/685fbfb3.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -6324,9 +6326,9 @@
     {
       "id": "95fdeb8c",
       "title": "字节最火的开源Agent项目，如何思考Agent的自我进化？",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw%3D%3D&mid=2247523832&idx=1&sn=8a7013894ddc0668c0f1c9f935599450",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -6343,7 +6345,7 @@
       "local_path": "content/95fdeb8c.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -7246,10 +7248,10 @@
     {
       "id": "ad9b87d3",
       "title": "AI 生成图像正在替代传统原型设计，成为产品创意共享新方式",
-      "url": null,
+      "url": "https://x.com/gdb/status/2049120845985923316",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "@gdb",
         "original_date": null
       },
       "category": "uncategorized",
@@ -7265,7 +7267,7 @@
       "local_path": "content/ad9b87d3.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -7273,28 +7275,30 @@
     {
       "id": "14fa5d2f",
       "title": "Qwen-Image 2.0 Pro - 全球第九文生图模型",
-      "url": null,
+      "url": "https://x.com/Alibaba_Qwen/status/2048022731548229869",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "Alibaba_Qwen",
         "original_date": null
       },
-      "category": "uncategorized",
+      "category": "models",
       "tags": [],
       "source_type": "x_post",
       "language": "zh",
-      "summary_zh": "",
+      "summary_zh": "阿里 Qwen 团队宣布 Qwen-Image-2.0-Pro 正式上线：图像质量/多语言文字渲染/指令遵循能力提升到新水平，并让不同风格下的表现更稳定一致；在 Arena 全球文生图榜单排名第 9；已开放 ModelScope/HuggingFace 与 API 体验",
       "summary_en": null,
-      "one_liner": "Qwen-Image 2.0 Pro - 全球第九文生图模型",
+      "one_liner": "Qwen-Image-2.0-Pro 上线：图像质量/多语言文字渲染/指令遵循升级，Arena 文生图全球第 9",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/14fa5d2f.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
-      "related": [],
+      "related": [
+        "84596432"
+      ],
       "local_path_valid": true
     },
     {
@@ -8381,9 +8385,9 @@
     {
       "id": "4cde3574",
       "title": "AI 产品团队的速度，来自一套更短的判断回路 | 橙子的博客",
-      "url": null,
+      "url": "https://ai.sailfishc.com/posts/anthropic-product-team-release-workbench/",
       "source": {
-        "platform": "unknown",
+        "platform": "blog",
         "author": null,
         "original_date": null
       },
@@ -8400,7 +8404,7 @@
       "local_path": "content/4cde3574.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -8670,9 +8674,9 @@
     {
       "id": "22a0bcbb",
       "title": "设计圈的 Claude Code 时刻来了",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk1NzgxMjQ0OA%3D%3D&mid=2247494646&idx=1&sn=e25f9153f8804897ee278d74750c1b7f",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -8689,7 +8693,7 @@
       "local_path": "content/22a0bcbb.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -8726,9 +8730,9 @@
     {
       "id": "fa832349",
       "title": "AI 辅助编码的残酷真相：它能帮你完成70%的工作，但最后30%令人非常沮丧",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s/ZQA8quhAEwUUsT2p_IjG0g",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -8745,7 +8749,7 @@
       "local_path": "content/fa832349.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -8865,9 +8869,9 @@
     {
       "id": "b3f0b797",
       "title": "AI 也能\"看懂\"图片： 移动端相册 AI 搜图的奥秘PicQuery 通过创新的多模态搜索技术，为移动设备上的图片检索 - 掘金",
-      "url": null,
+      "url": "https://juejin.cn/post/7467859145792405531",
       "source": {
-        "platform": "unknown",
+        "platform": "blog",
         "author": null,
         "original_date": null
       },
@@ -8884,7 +8888,7 @@
       "local_path": "content/b3f0b797.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -10668,9 +10672,9 @@
     {
       "id": "679379d8",
       "title": "The 2025 AI Engineering Reading List",
-      "url": null,
+      "url": "https://www.latent.space/p/2025-papers",
       "source": {
-        "platform": "unknown",
+        "platform": "blog",
         "author": null,
         "original_date": null
       },
@@ -10687,7 +10691,7 @@
       "local_path": "content/679379d8.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -10876,10 +10880,10 @@
     {
       "id": "946806dc",
       "title": "Anthropic用户研究 - 8.1万人AI使用需求分析",
-      "url": null,
+      "url": "https://www.anthropic.com/research/81k-economics",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "anthropic",
+        "author": "@AnthropicAI",
         "original_date": null
       },
       "category": "uncategorized",
@@ -10891,13 +10895,15 @@
       "one_liner": "Anthropic用户研究 - 8.1万人AI使用需求分析",
       "one_liner_author": "openclaw",
       "quality_score": 3,
-      "status": "active",
+      "status": "archived",
       "local_path": "content/946806dc.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
-      "related": [],
+      "related": [
+        "e7f182c9"
+      ],
       "local_path_valid": true
     },
     {
@@ -10987,9 +10993,9 @@
     {
       "id": "888d52e7",
       "title": "使用 Claude Code：会话管理与 100 万 上下文",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk1NzgxMjQ0OA%3D%3D&mid=2247494620&idx=1&sn=21e3dd0dff3cf2c79222351ff4f5e4fb",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -11006,7 +11012,7 @@
       "local_path": "content/888d52e7.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -11873,11 +11879,11 @@
       "one_liner": "AndrewYNg: New prompt engineering pattern: Chain-of-Verificat...",
       "one_liner_author": "openclaw",
       "quality_score": 3,
-      "status": "active",
+      "status": "archived",
       "local_path": "content/11944c69.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -12079,9 +12085,9 @@
     {
       "id": "4b012fed",
       "title": "Agent Memory 架构解析：过去的信息，凭什么影响未来？",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAwNjQwNzU2NQ%3D%3D&mid=2650409319&idx=1&sn=0301eb71a592e20188e071a238fcd9c8",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -12098,7 +12104,7 @@
       "local_path": "content/4b012fed.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -12162,9 +12168,9 @@
     {
       "id": "24a129f5",
       "title": "淘宝订单列表Fragment转场动画卡顿解决方案",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ%3D%3D&mid=2650538013&idx=1&sn=1b172c2a216668a0b02a2736bf56c878",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -12181,7 +12187,7 @@
       "local_path": "content/24a129f5.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -12216,9 +12222,9 @@
     {
       "id": "232b46a3",
       "title": "破局Agent时代：ARIES RISCV+AI架构分析",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzUzNzg4Nzc3MQ%3D%3D&mid=2247485969&idx=1&sn=32449a8c2513a5cb53f1ad2360b58e4a",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -12235,7 +12241,7 @@
       "local_path": "content/232b46a3.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -12438,9 +12444,9 @@
     {
       "id": "3887fc82",
       "title": "万字总结：Harness Engineering 项目开发实践经验完整分享",
-      "url": null,
+      "url": "https://eu.36kr.com/zh/p/3749464991187458",
       "source": {
-        "platform": "unknown",
+        "platform": "blog",
         "author": null,
         "original_date": null
       },
@@ -12457,7 +12463,7 @@
       "local_path": "content/3887fc82.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [
         "a40dec6e"
@@ -13480,11 +13486,11 @@
       "one_liner": "ylecun: Just released new LLaMA 3 fine-tuning techniques t...",
       "one_liner_author": "openclaw",
       "quality_score": 3,
-      "status": "active",
+      "status": "archived",
       "local_path": "content/f1b8c076.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -14993,9 +14999,9 @@
     {
       "id": "976e9804",
       "title": "KV Cache 深度解析：为什么 LLM 第一个 Token 最慢",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=Mzk3NTE2OTYwNg%3D%3D&mid=2247485162&idx=1&sn=bddd5fe311f3ab35eb78083c155b7d84",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -15012,7 +15018,7 @@
       "local_path": "content/976e9804.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -15812,9 +15818,9 @@
     {
       "id": "2a55d713",
       "title": "16 分钟掌握 Claude Design 全套用法：视频/幻灯/网站/App/设计系统",
-      "url": null,
+      "url": "https://x.com/petergyang/status/2045522933943238934",
       "source": {
-        "platform": "unknown",
+        "platform": "x",
         "author": null,
         "original_date": null
       },
@@ -15831,7 +15837,7 @@
       "local_path": "content/2a55d713.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -17388,11 +17394,11 @@
     {
       "id": "ea3fcf10",
       "title": "Decoding Transformer Architecture",
-      "url": null,
+      "url": "https://x.com/amitiitbhu/status/2041479290580287543",
       "source": {
-        "platform": "unknown",
-        "author": null,
-        "original_date": null
+        "platform": "x",
+        "author": "amitiitbhu",
+        "original_date": "2026-04-14"
       },
       "category": "uncategorized",
       "tags": [],
@@ -17407,7 +17413,7 @@
       "local_path": "content/ea3fcf10.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -17415,9 +17421,9 @@
     {
       "id": "7e1ee8f5",
       "title": "深入解析Chromium的 AI Coding 开发体系",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s/sCmRKJjTpdB4k3145OzZMg",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -17434,7 +17440,7 @@
       "local_path": "content/7e1ee8f5.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -17893,9 +17899,9 @@
     {
       "id": "4fb3bd4e",
       "title": "你不知道的 Claude Code：架构治理与工程实践 - Tw93",
-      "url": null,
+      "url": "https://tw93.fun/2026-03-12/claude.html",
       "source": {
-        "platform": "unknown",
+        "platform": "blog",
         "author": null,
         "original_date": null
       },
@@ -17912,7 +17918,7 @@
       "local_path": "content/4fb3bd4e.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [
         "efaw158d"
@@ -17951,10 +17957,10 @@
     {
       "id": "9ba82cd3",
       "title": "LLM知识库构建 - 个人研究管理新方法",
-      "url": null,
+      "url": "https://x.com/karpathy/status/2040470801506541998",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "karpathy",
         "original_date": null
       },
       "category": "uncategorized",
@@ -17970,7 +17976,7 @@
       "local_path": "content/9ba82cd3.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -18460,10 +18466,10 @@
     {
       "id": "c5c9585b",
       "title": "Peter Yang 访谈: AI 创始人用 Claude Code 构建个人 OS",
-      "url": null,
+      "url": "https://x.com/petergyang/status/2053120334661112317",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "x",
+        "author": "petergyang",
         "original_date": null
       },
       "category": "uncategorized",
@@ -18479,7 +18485,7 @@
       "local_path": "content/c5c9585b.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -19065,9 +19071,9 @@
     {
       "id": "78b848ad",
       "title": "How agents can use filesystems for context engineering",
-      "url": null,
+      "url": "https://www.langchain.com/blog/how-agents-can-use-filesystems-for-context-engineering",
       "source": {
-        "platform": "unknown",
+        "platform": "blog",
         "author": null,
         "original_date": null
       },
@@ -19084,7 +19090,7 @@
       "local_path": "content/78b848ad.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -19458,9 +19464,9 @@
     {
       "id": "b982478c",
       "title": "Mobicom-26论文|移动和车载系统上大型应用冷启动的内存调度框架",
-      "url": null,
+      "url": "https://mp.weixin.qq.com/s?__biz=MzkyMjE3ODMwNw%3D%3D&mid=2247485600&idx=1&sn=24deb11e6d44263d059aeaac5ad157bf",
       "source": {
-        "platform": "unknown",
+        "platform": "wechat",
         "author": null,
         "original_date": null
       },
@@ -19477,7 +19483,7 @@
       "local_path": "content/b982478c.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -19904,10 +19910,10 @@
     {
       "id": "17d48d27",
       "title": "AI 正在推动程序员的进化，而不是灭亡 | 宝玉的分享",
-      "url": null,
+      "url": "https://baoyu.io/blog/ai-is-evolving-programmers",
       "source": {
-        "platform": "unknown",
-        "author": null,
+        "platform": "blog",
+        "author": "宝玉",
         "original_date": null
       },
       "category": "uncategorized",
@@ -19923,7 +19929,7 @@
       "local_path": "content/17d48d27.md",
       "images": [],
       "added_date": "2026-06-07",
-      "updated_date": "2026-09-30",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [],
       "local_path_valid": true
@@ -27290,27 +27296,28 @@
       "url": "https://anthropic.com/research/81k-economics",
       "source": {
         "platform": "anthropic",
-        "author": null,
-        "original_date": null
+        "author": "@AnthropicAI",
+        "original_date": "2026-04-22"
       },
       "category": "uncategorized",
       "tags": [],
       "source_type": "article",
       "language": "zh",
-      "summary_zh": "What 81,000 people told us about the economics of AI 关于 AI 经济学，81,000 人告诉了我们什么",
+      "summary_zh": "Anthropic 经济研究把 8.1 万名 Claude 用户的调查与 Economic Index 的观测暴露度对齐：五分之一受访者担心 AI 带来的经济性失业，暴露度每高 10 个百分点，感知岗位威胁升 1.3 个百分点，暴露度前 25% 人群提及担忧的频率是后 25% 的三倍，职业早期受访者明显比资深员工更焦虑；生产率均值 5.1（1 到 7 分），收入最高与最低的职业提升最大且最常来自工作范围扩展（承担新任务），管理岗与计算机/数学类最高，科学与法律职业最弱；效率提升最大的人反而更担心被取代，约 10% 点名收益去向的人说雇主在索要更多工作",
       "summary_en": null,
-      "one_liner": "What 81,000 people told us about the economics of AI 关于 AI 经济学，81,000 人告诉了我们什么",
+      "one_liner": "Anthropic 8.1 万人调查：AI 暴露度越高越担心失业，最高与最低收入职业生产率收益最大，多来自承担新任务",
       "one_liner_author": "openclaw",
       "quality_score": 3,
       "status": "active",
       "local_path": "content/e7f182c9.md",
       "images": [],
       "added_date": "2026-06-23",
-      "updated_date": "2026-08-17",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": [
         "b5a533ae",
-        "d80056fe"
+        "d80056fe",
+        "946806dc"
       ]
     },
     {
@@ -40508,8 +40515,8 @@
         "openai"
       ],
       "source_type": "article",
-      "language": "en",
-      "summary_zh": "",
+      "language": "both",
+      "summary_zh": "OpenAI 预览 GPT-5.6 系列，Sol/Terra/Luna 为可独立演进的三个能力层级；旗舰 Sol 在 Terminal-Bench 2.1 刷新 SOTA，GeneBench v1 上以更少 token 超过 GPT-5.5，网络安全上仅用约 1/3 输出 token 便与 Mythos Preview 持平，新增 max 推理强度与子 agent 协作的 ultra 模式；配套分层防护栈与 70 万 A100 等效 GPU 小时自动化红队，未跨越 Cyber Critical 阈值；预览期先向受信伙伴开放 API 与 Codex，Sol 定价 5/30 美元每百万 token",
       "summary_en": "OpenAI previews GPT-5.6 Sol, a next-generation model with stronger capabilities in coding, science, and cybersecurity, paired with its most advanced safety stack.",
       "one_liner": "OpenAI 发布 GPT-5.6 Sol 预览版，主打编码科学与网络安全能力",
       "one_liner_author": "openclaw",
@@ -40518,7 +40525,7 @@
       "local_path": "content/adbd50c1.md",
       "images": [],
       "added_date": "2026-06-27",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -40564,9 +40571,9 @@
         "open-source"
       ],
       "source_type": "article",
-      "language": "en",
-      "summary_zh": "",
-      "summary_en": null,
+      "language": "both",
+      "summary_zh": "Doubleword 复核一张流传甚广的 Artificial Analysis Intelligence Index 图表：按该指数拟合，开源权重 LLM 与闭源前沿的差距将在 2026 年 12 月 3 日归零；但作者把同样的回溯分析法套到 Artificial Analysis 的 18 个基准上，跨数据集平均差距的拟合线几乎水平，稳定在约 5 个月，缩小主要发生在编码基准（从落后 15 个月缩到一两个月），其余多数数据集差距反而略有扩大；结论是单一基准会误导，开源与闭源的真实距离取决于衡量方式",
+      "summary_en": "Doubleword stress-tests the viral Artificial Analysis Intelligence Index chart, whose best-fit line predicts open-weight LLMs closing the frontier gap by 3 December 2026. Repeating the same look-back analysis across Artificial Analysis's 18 benchmarks, the cross-dataset average gap stays almost flat at roughly 5 months; the shrinkage is concentrated in coding benchmarks (from 15 months behind to one or two), while most other datasets widen slightly. Lesson: a single index misleads, and the true open-vs-closed distance depends on how you measure.",
       "one_liner": "Doubleword 用 18 个 benchmark 量化开源与闭源 LLM 性能差距，预测 2026 年底前归零",
       "one_liner_author": "openclaw",
       "quality_score": 4,
@@ -40574,7 +40581,7 @@
       "local_path": "content/7bd44733.md",
       "images": [],
       "added_date": "2026-06-27",
-      "updated_date": "2026-10-07",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -40594,9 +40601,9 @@
         "regulation"
       ],
       "source_type": "article",
-      "language": "en",
-      "summary_zh": "",
-      "summary_en": null,
+      "language": "both",
+      "summary_zh": "华盛顿邮报报道：OpenAI 周五表示，在 AI 公司与政府协商长期监管方案期间，GPT-5.6 Sol 将由美国政府先行审批谁可访问，只有获批公司能用，没有个人用户通道；数小时后商务部致信 Anthropic，Mythos 5 只允许提供给一份受限的美国企业名单（约 100 家），此前政府已禁止其向非美国公民提供 Mythos 5 与 Fable 5；Altman 公开表示不喜欢政府挑选客户，OpenAI 博客称此举不应成为长期默认方案；前特朗普政府 AI 顾问 Dean Ball 称联邦 AI 政策几周内从自由放任转向严苛且不透明",
+      "summary_en": "Washington Post: OpenAI said on Friday that the U.S. government will vet who can access its newest model GPT-5.6 Sol while the industry negotiates a longer-term regime; only approved companies get access, with no individual-user path. Hours later the Commerce Department told Anthropic that Mythos 5 may go only to a restricted list of roughly 100 U.S. firms, after earlier barring access for non-U.S. citizens. Altman said he dislikes the government picking customers; OpenAI's blog calls the arrangement a short-term step, and former Trump AI adviser Dean Ball wrote that federal AI policy swung from laissez-faire to strict and opaque within weeks.",
       "one_liner": "华盛顿邮报：OpenAI 表示 GPT-5.6 的使用权将由美国政府决定",
       "one_liner_author": "openclaw",
       "quality_score": 5,
@@ -40604,7 +40611,7 @@
       "local_path": "content/b482b19f.md",
       "images": [],
       "added_date": "2026-06-27",
-      "updated_date": "2026-10-07",
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -40709,17 +40716,17 @@
         "inference"
       ],
       "source_type": "article",
-      "language": "en",
-      "summary_zh": "",
-      "summary_en": "OpenAI and Broadcom introduce Jalapeo, a custom AI chip built for LLM inference to improve performance, efficiency, and scale across AI systems.",
-      "one_liner": "OpenAI 与 Broadcom 联合推出 Jalapeo 自研 LLM 推理芯片",
+      "language": "both",
+      "summary_zh": "OpenAI 与 Broadcom 联合发布 OpenAI 首款自研 LLM 推理加速器 Jalapeno：从零为当前与未来 LLM 设计，围绕前沿模型最关键的内核/内存移动/网络/服务模式优化，设计到流片仅用九个月并由 OpenAI 模型加速，是先进高性能 ASIC 的最快开发周期；工程样片已在实验室运行 GPT-5.3-Codex-Spark 等负载；它与 Broadcom 的硅片实现及 Celestica 的板卡机架共同构成多代际平台，计划 2026 年底首次部署并以吉瓦级规模扩展，Hock Tan 称这是与 Microsoft 等伙伴自 2026 年起部署吉瓦级数据中心的起点",
+      "summary_en": "OpenAI and Broadcom introduce Jalapeno, a custom AI chip built for LLM inference to improve performance, efficiency, and scale across AI systems.",
+      "one_liner": "OpenAI 与 Broadcom 联合推出 Jalapeno 自研 LLM 推理芯片",
       "one_liner_author": "openclaw",
       "quality_score": 4,
       "status": "active",
       "local_path": "content/1a015f5d.md",
       "images": [],
       "added_date": "2026-06-27",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -124880,7 +124887,7 @@
       "url": "https://arxiv.org/abs/2612.37731",
       "source": {
         "platform": "arxiv",
-        "author": null,
+        "author": "Zhiyang Chen, Fan Long, Zhendong Su",
         "original_date": "2026-12-22"
       },
       "category": "infra",
@@ -124901,7 +124908,7 @@
       "local_path": "content/48726dc5.md",
       "images": [],
       "added_date": "2026-12-24",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -124911,7 +124918,7 @@
       "url": "https://arxiv.org/abs/2612.37651",
       "source": {
         "platform": "arxiv",
-        "author": null,
+        "author": "Yifeng Ding, Zhe Wang, Haoyu Zhai, Xinzhuo Li, Xiaona Zhou, Ismini Lourentzou, Lingming Zhang, Gang...",
         "original_date": "2026-12-22"
       },
       "category": "agents",
@@ -124932,7 +124939,7 @@
       "local_path": "content/fd5f2c7a.md",
       "images": [],
       "added_date": "2026-12-24",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -124942,7 +124949,7 @@
       "url": "https://arxiv.org/abs/2612.37607",
       "source": {
         "platform": "arxiv",
-        "author": null,
+        "author": "Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen, Yuan-Hsiang Lu, Raghupathy Sivakumar",
         "original_date": "2026-12-22"
       },
       "category": "infra",
@@ -124963,7 +124970,7 @@
       "local_path": "content/7e489db5.md",
       "images": [],
       "added_date": "2026-12-24",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -124973,7 +124980,7 @@
       "url": "https://arxiv.org/abs/2612.37726",
       "source": {
         "platform": "arxiv",
-        "author": null,
+        "author": "Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, Michael Muthukrishna",
         "original_date": "2026-12-22"
       },
       "category": "agents",
@@ -124994,7 +125001,7 @@
       "local_path": "content/58478417.md",
       "images": [],
       "added_date": "2026-12-24",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -125004,7 +125011,7 @@
       "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
       "source": {
         "platform": "blog",
-        "author": null,
+        "author": "Moonshot AI",
         "original_date": "2026-12-22"
       },
       "category": "models",
@@ -125015,8 +125022,8 @@
         "efficiency"
       ],
       "source_type": "product",
-      "language": "en",
-      "summary_zh": "",
+      "language": "both",
+      "summary_zh": "Moonshot 发布 Kimi 家族首个 Flash 档模型 K3.2 Flash，主打速度与成本：1M 上下文，原生支持图像与视频输入，编码/推理/代理任务表现较强，但官方明确重任务上 K3.1 Pro 仍更强；当天起在 Kimi Work/Code/kimi.ai/App 可用，API 与开源权重数周内跟进，并已适配华为昇腾 950DT 与平头哥镇武 M890 等国产芯片；API 定价每百万输入 token 0.30 美元，输出 1.20 美元，缓存命中输入仅 0.006 美元（便宜 98%），适合文档处理与批量问答等高吞吐场景",
       "summary_en": "Moonshot AI introduces Kimi K3.2 Flash, the first Flash (smaller, faster, cheaper) model in the Kimi family, built for everyday work after requests following Kimi K3. It ships a 1M context window with native image and video input support, and delivers strong performance across coding, reasoning, and agentic tasks. The company notes K3.1 Pro remains stronger on more demanding tasks, with a performance gap between K3.2 Flash and Pro that users should weigh when routing workloads.",
       "one_liner": "Kimi K3.2 Flash发布：首个Flash档小模型，1M上下文原生图文视频输入，主打速度与成本",
       "one_liner_author": "openclaw",
@@ -125025,7 +125032,7 @@
       "local_path": "content/05b5b634.md",
       "images": [],
       "added_date": "2026-12-24",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -125499,7 +125506,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Ying Wu, Boxuan Dong, Heshuai Li, Xuanchen Liu, Yuanhao Guo, Junyi Hu, Weijia Wu, Zhenxiong Tan, Wei...",
-        "original_date": null
+        "original_date": "2026-12-24"
       },
       "category": "models",
       "tags": [
@@ -125519,7 +125526,7 @@
       "local_path": "content/f74b1e16.md",
       "images": [],
       "added_date": "2026-12-26",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -125530,7 +125537,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Guanlin Mo, Kangke Cheng, Hu Ding",
-        "original_date": null
+        "original_date": "2026-12-24"
       },
       "category": "agents",
       "tags": [
@@ -125550,7 +125557,7 @@
       "local_path": "content/efe9a792.md",
       "images": [],
       "added_date": "2026-12-26",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -125561,7 +125568,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Mehmet Iscan",
-        "original_date": null
+        "original_date": "2026-12-24"
       },
       "category": "agents",
       "tags": [
@@ -125581,7 +125588,7 @@
       "local_path": "content/26c47d7a.md",
       "images": [],
       "added_date": "2026-12-26",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -125592,7 +125599,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
-        "original_date": null
+        "original_date": "2026-12-24"
       },
       "category": "agents",
       "tags": [
@@ -125612,7 +125619,7 @@
       "local_path": "content/e570108d.md",
       "images": [],
       "added_date": "2026-12-26",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -125623,7 +125630,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Zhexuan Xu, Yuchen Yan, Zuojun Li, Ke Cheng, et al. (Tsinghua-affiliated team)",
-        "original_date": null
+        "original_date": "2026-12-24"
       },
       "category": "agents",
       "tags": [
@@ -125643,7 +125650,7 @@
       "local_path": "content/1a1ba1e0.md",
       "images": [],
       "added_date": "2026-12-26",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -125654,7 +125661,7 @@
       "source": {
         "platform": "github",
         "author": "Tencent Hunyuan",
-        "original_date": null
+        "original_date": "2026-12-25"
       },
       "category": "models",
       "tags": [
@@ -125674,7 +125681,7 @@
       "local_path": "content/2b362ec4.md",
       "images": [],
       "added_date": "2026-12-26",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -126499,7 +126506,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Xiangtao Meng, Kangzheng Lou, Yujie Zhang, Wenyu Chen, Li Wang, Zheng Li, Shanqing Guo",
-        "original_date": null
+        "original_date": "2026-12-24"
       },
       "category": "models",
       "tags": [
@@ -126520,7 +126527,7 @@
       "local_path": "content/4ee0b1db.md",
       "images": [],
       "added_date": "2026-12-29",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -126531,7 +126538,7 @@
       "source": {
         "platform": "arxiv",
         "author": "Ganglin Bao, Dezhi Ye, Jiahao Cao, Aiting Liu, Chao Deng, Jie Liu, Haijin Liang",
-        "original_date": null
+        "original_date": "2026-12-24"
       },
       "category": "models",
       "tags": [
@@ -126553,7 +126560,7 @@
       "local_path": "content/344a43ed.md",
       "images": [],
       "added_date": "2026-12-29",
-      "updated_date": null,
+      "updated_date": "2026-12-30",
       "github_stars": null,
       "related": []
     },
@@ -126719,8 +126726,158 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "3ad004f6",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://arxiv.org/abs/2612.45391",
+      "source": {
+        "platform": "arxiv",
+        "author": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
+        "original_date": "2026-12-28"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "self-improvement",
+        "video-generation"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "代码视频代理用3D程序搭建场景并渲染代理视频，引导视频基础模型，但存在欠跟随与过跟随两类问题Reelvolve 让代码承担生成实验与可进化的共享生产策略，代码与视频模型的分工随经验自我进化：代理在层次化程序演化空间中依据自身实验证据选择修订粒度，可细化行为指令，沉淀可复用工具，或重组工作流，并以程序与知识的双重继承保留已验证能力作者还提出 CVRSI-Bench 评测递归自改进，实验显示整体得分随 MiniMax H3 提升 7.1%，随 Seedance 2.5 提升 6.0%",
+      "summary_en": "Code-video agents stage scenes with 3D programs and render proxy videos to guide video foundation models, but face under-following (video deviates from code-specified timing) and over-following (video copies the proxy's crude appearance). Reelvolve extends code from expressing per-scene creative intent to supporting controlled experiments on video generation and encoding evolvable production strategies shared across tasks, so the control split between code and the video model evolves with experience. Within a hierarchical program evolution space the agent uses evidence from its own experiments to choose revision granularity: refining behavioral instructions, developing reusable tools, or restructuring workflows. Dual inheritance of programs and knowledge preserves validated capabilities and exploration insights....",
+      "one_liner": "代码与视频模型分工随经验递归自进化的 code-video agent 框架，附 CVRSI-Bench",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/3ad004f6.md",
+      "images": [],
+      "added_date": "2026-12-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "fd5b3d22",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "https://arxiv.org/abs/2612.45385",
+      "source": {
+        "platform": "arxiv",
+        "author": "Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo Shin, Aram Galstyan",
+        "original_date": "2026-12-28"
+      },
+      "category": "models",
+      "tags": [
+        "models",
+        "peft",
+        "cpu-gpu"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "PEFT 扩大可训练容量通常推高 GPU 显存成本LexA 用驻留 CPU 的词法嵌入库搭配紧凑的 GPU 模块，通过上下文相关门控把适应语料中的词法模式注入冻结骨干；可预测的词法寻址支持预取与细粒度 CPU-GPU 传输，稀疏访问与延迟优化器更新保住训练效率合成传记基准上词库从 4K 扩到 128K，QA 准确率从 26.65% 升至 88.76%，GPU 侧参数固定 10.10M，优于 43.59M 参数的 BoRA；词库扩到 256K 时吞吐几乎不变，显存增长温和",
+      "summary_en": "Parameter-efficient fine-tuning usually inflates GPU memory costs as trainable capacity grows. LexA is a CPU-backed lexical adapter: a CPU-resident embedding bank coupled with a compact GPU-resident module that integrates informative lexical patterns from the adaptation corpus into a frozen backbone via context-dependent gating. Predictable lexical addressing enables early prefetching and fine-grained CPU-GPU transfers, while sparse access and deferred optimizer updates keep training efficient with the bank in CPU memory. On a synthetic biography benchmark, expanding the bank from 4K to 128K entries improves QA accuracy from 26.65% to 88.76% with GPU-resident adapter parameters fixed at 10.10M, beating BoRA's 71.81% at 43.59M parameters; WikiDYK knowledge acquisition reaches 33.63% vs LoRA's 25.64%....",
+      "one_liner": "CPU 词法嵌入库扩展 PEFT 容量：4K128K 词条 QA 26.65%88.76%，GPU 侧参数不变",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/fd5b3d22.md",
+      "images": [],
+      "added_date": "2026-12-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "569fba39",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "url": "https://arxiv.org/abs/2612.45306",
+      "source": {
+        "platform": "arxiv",
+        "author": "Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan",
+        "original_date": "2026-12-28"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "security",
+        "authorization"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "LLM 代理可能出现越权动作：能力层面允许的工具调用违反任务级授权约束，可由对抗操纵或自发越权引发依赖代理自选证据的策略护栏，在证据不全或被选择性呈现时会放行未授权动作论文提出授权可观测性概念，并首次实证测量代理自选证据对运行时护栏安全的影响AgentBounds 用独立取证任务条件授权与不确定性感知执行，把退款越权会话从 ToolGuard 式护栏的 9/144 降到 0/144；拿到同样独立证据的二值护栏能达到同等安全，说明证据获取方式才是主要杠杆",
+      "summary_en": "LLM agents can take out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization, whether via adversarial manipulation or spontaneous overreach. Policy guards that rely on evidence selected by the agent itself may permit unauthorized actions when that evidence is incomplete or selectively surfaced. The paper frames this as authorization observability the extent to which available evidence enables a monitor to establish authorization and gives the first empirical measurement of how agent-selected evidence affects runtime guard safety....",
+      "one_liner": "授权可观测性：代理自选证据是运行时护栏的主要弱点，独立取证把越权退款从 9/144 降到 0/144",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/569fba39.md",
+      "images": [],
+      "added_date": "2026-12-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "1f46dd64",
+      "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+      "url": "https://arxiv.org/abs/2612.45280",
+      "source": {
+        "platform": "arxiv",
+        "author": "Kavya Saluja, Ehsan Aghazadeh, Hossein Pishro-Nik",
+        "original_date": "2026-12-28"
+      },
+      "category": "agents",
+      "tags": [
+        "agents",
+        "safety",
+        "human-in-the-loop"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "自主代理在支付审批改签等决策出错时往往没有任何信号论文研究代理如何独立行动并高概率保证累计危害不超预算：单一决策类型且错误率稳定审查者全对时，开局一次测试可能就够；错误率不可预测漂移时，完美历史记录也被证明不够，持续随机审计与足够预算是必需的，作者证明了预算下界并给出达到下界的简单规则在 Jev 与 Kev9B 两个模型的真实决策上，固定 0.9 置信阈值在简单任务不破小额预算，任务变难后超过 90% 的运行破预算；其规则靠把更多决策升级给审查者，把破预算率压到 5% 以下",
+      "summary_en": "Autonomous agents make decisions such as approving payments or changing bookings, often with no signal when a decision is wrong. The paper asks how an agent can act on its own while guaranteeing, with high probability, that the cumulative harm of its mistakes stays under a budget at all times. With one decision type at a steady error rate and always-correct reviewers, a single initial test can suffice; when errors change unpredictably, the authors prove that even a perfect track record is insufficient ongoing random audits and a large enough budget are always required. They prove a lower bound on this budget and give a simple rule achieving it....",
+      "one_liner": "自主代理危害预算的下界与审计规则：任务变难后固定阈值 90% 破预算，自适应升级审查压到 5% 以下",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/1f46dd64.md",
+      "images": [],
+      "added_date": "2026-12-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "d67f36df",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "source": {
+        "platform": "google",
+        "author": "Google",
+        "original_date": "2026-12-29"
+      },
+      "category": "agents",
+      "tags": [
+        "security",
+        "incident",
+        "model-theft"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "2026 年 12 月 24 至 25 日，Google 一个托管 Gemini 模型的独立云测试环境遭网络入侵，攻击者利用涉及员工凭证的漏洞获取了两个已广泛发布模型（Gemini 4 Hydrogen 与 Gemini 4 Carbon）的代码副本安全团队已阻断其在测试环境内的访问；Google 称无模型篡改内部人员参与或客户与训练数据被访问的迹象，未波及未发布的下一代模型Google 还指出业界针对 AI 公司获取蒸馏或窃取模型代码的攻击潮，以自动检测反蒸馏采样快速账号处置与 SAIF 分层控制应对",
+      "summary_en": "On December 24-25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Security teams blocked the attacker's access to the testing environment. Google reports no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data, and no indication the perpetrator reached unreleased next-generation models....",
+      "one_liner": "Google 测试环境遭入侵：攻击者借员工凭证漏洞拷走两个已发布 Gemini 4 模型代码，无训练数据失陷迹象",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/d67f36df.md",
+      "images": [],
+      "added_date": "2026-12-30",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-29",
-  "total_entries": 4103
+  "last_updated": "2026-12-30",
+  "total_entries": 4108
 }

@@ -25,7 +25,7 @@ query感知KV缓存检索把完整KV放CPU内存，GPU只留每query小工作集
 ## Key Points (from source)
 
 - arXiv id: 2612.35527
-- Categories: c, s, ., C, L, ,,  , c, s, ., A, I, ,,  , c, s, ., L, G
+- Categories: cs.CL, cs.AI, cs.LG
 - Submitted: 2026-12-21
 
 ## Abstract (from arXiv)
