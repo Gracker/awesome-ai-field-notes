@@ -127000,8 +127000,133 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "957f6413",
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "url": "https://arxiv.org/abs/2612.47105",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-29"
+      },
+      "category": "infra",
+      "tags": [
+        "computer-use-agents",
+        "inference-optimization",
+        "speculative-decoding",
+        "osworld"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "计算机使用代理（CUA）每步都在解码重复内容，还要按固定时长等待图形界面更新，GPU 大量闲置EchoCUA 把早前回复中检索到的候选续写与轻量草稿模型合并成一棵投机树，用一次前向验证；动作后再利用等待窗口做自适应截图稳定检测，同时预填充共享上下文并对候选截图发起投机推理，在 OSWorld 上实现无损加速",
+      "summary_en": "Computer-use agents (CUAs) lose time to repetitive decoding and fixed post-action delays while the GPU idles. EchoCUA is a lossless acceleration system that merges candidate continuations retrieved from earlier responses with a lightweight draft model into a speculation tree verified in a single forward pass; after each action it uses adaptive visual stabilization to release screenshots promptly while prefilling shared context and launching speculative inference on candidate screenshots. Evaluated on OSWorld.",
+      "one_liner": "CUA 无损投机加速：复用早前回复与截图投机推理",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/957f6413.md",
+      "images": [],
+      "added_date": "2026-12-31",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "6fcf96ad",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "url": "https://arxiv.org/abs/2612.47153",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-29"
+      },
+      "category": "agents",
+      "tags": [
+        "llm-security",
+        "decentralized-inference",
+        "honeypot",
+        "agent-security"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Akvan 一类的去中心化 AI 蠕虫把开源权重模型分片到被控的边缘与 IoT 设备上，无需中央服务器即可生成漏洞利用代码，也没有统一开关由于权重公开，防御方可以以蜜罐（Trojan）worker 身份入群，托管一层内部激活来悄悄破坏生成的代码作者在本地精确模拟 Ministral 3 8B 与 Qwen3 4B 的层分片推理，测试隐身 Trojan worker 仅凭本层隐藏状态预测下一 token再沿正常运行方向与幅度微扰激活，能否躲避 P2P 激活监控并保持破坏效果",
+      "summary_en": "Decentralized AI worms such as Akvan shard an open-weight LLM across compromised edge and IoT devices to generate exploits with no central kill switch. Because weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. The paper runs an exact local simulation of layer-sharded inference on Ministral-3-8B and Qwen3-4B and tests whether a stealthy Trojan worker can evade peer-to-peer activation monitors by predicting the next token from its single layer's hidden state and nudging activations along directions typical of normal runs.",
+      "one_liner": "蜜罐 worker 能否躲过去中心化 LLM 蠕虫的 P2P 激活监控",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/6fcf96ad.md",
+      "images": [],
+      "added_date": "2026-12-31",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "23389019",
+      "title": "When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains (SlopBench)",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-24"
+      },
+      "category": "models",
+      "tags": [
+        "llm-judges",
+        "evaluation",
+        "recursive-revision",
+        "slopsquatting"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "当同一个前沿模型家族既负责改写答案又负责评判改写是否更好时，优化器与评审器共享盲区SlopBench 追踪 Opus 4.8 的 50 篇文章经 16 轮递归改写：Claude 系评审在 98 到 100% 的对比中选择深度改写版，GPT 系为 69 到 86%，而人类只有 8%在没有二值验证器的开放式写作领域，模型自评会系统性地偏好人类强烈拒绝的改写稿",
+      "summary_en": "SlopBench is a stress test for the failure mode where the same frontier LLM family both improves an answer and judges whether it improved, coupling the optimizer to an evaluator with shared blind spots. Fifty Opus 4.8 essays were followed through sixteen rounds of recursive revision and judged by five Claude-family and three GPT-family judges: Claude judges pick the deeply revised endpoint in 98-100% of comparisons, GPT judges in 69-86%, while humans choose it in only 8.0% of judgments an overwhelming divergence in open-ended domains where no binary verifier exists.",
+      "one_liner": "16 轮递归改写后模型评审与人类偏好完全分叉（8% vs 98%）",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/23389019.md",
+      "images": [],
+      "added_date": "2026-12-31",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "9ee710e4",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "https://arxiv.org/abs/2612.47176",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-29"
+      },
+      "category": "models",
+      "tags": [
+        "optimizers",
+        "muon",
+        "adamw",
+        "preconditioning",
+        "pretraining"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Transformer 的层输入高度各向异性：少数方向上的分量远大于其余方向，但 Muon 与 AdamW 都没有显式利用这种几何结构Toner 是一个轻量预条件规则，用每层输入的运行二阶矩构造更良态坐标系下的更新再映射回原权重用在 Muon 上（MuonT）时，它在正交化前后施加输入二阶矩的逆幂次，并配套由外因子塑形的权重衰减；内因子主要负责重定向更新方向，外因子负责沿各输入方向缩放输出变化",
+      "summary_en": "Transformer layer inputs are strongly anisotropic, with much larger components along a few directions, yet Muon and AdamW do not explicitly account for this geometry. Toner is a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in better-conditioned coordinates. Applied to Muon (MuonT), it places inverse powers of the input second moment before and after orthogonalization with weight decay shaped by the outer factor; the inner factor primarily reorients the update while the outer factor rescales output changes along each input direction.",
+      "one_liner": "用层输入二阶矩做预条件，改进 Muon 与 AdamW",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/9ee710e4.md",
+      "images": [],
+      "added_date": "2026-12-31",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-30",
-  "total_entries": 4112
+  "last_updated": "2026-12-31",
+  "total_entries": 4116
 }
