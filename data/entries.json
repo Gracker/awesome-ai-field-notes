@@ -127502,8 +127502,131 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "9359a469",
+      "title": "A metaverse for the rest of us",
+      "url": "https://www.gilesthomas.com/2026/12/the-world-wide-wad",
+      "source": {
+        "platform": "blog",
+        "author": "Giles Thomas",
+        "original_date": "2026-12-30"
+      },
+      "category": "agents",
+      "tags": [
+        "coding-agents",
+        "3d-web",
+        "creative-ai",
+        "multiplayer"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Giles Thomas 用编码 agent 搭建了 World Wide WAD：一组用传送门互连的网页 3D 世界，支持多人在线和文字语音聊天，全部在浏览器里运行，文章最有价值的部分是他总结的 Palazzo 问题，即简单提示词只能得到无聊通用的场景，把 agent 建世界当成创意项目来做，提供情绪板和参考素材并持续迭代，才能得到有个性的结果，对所有用 agent 做创意工具的人都有参考价值",
+      "summary_en": "Giles Thomas built the World Wide WAD, a set of web-based 3D worlds connected by portals, using coding agents, with multiplayer plus text and voice chat. The most useful part is his 'problem with Palazzo' section: simple prompts reliably produce bland, generic scenes, and the fix is to treat agent-built worlds as creative projects supply a mood board, references and personality, then iterate rather than expecting one-shot output quality.",
+      "one_liner": "编码 agent 建互连 3D 世界：简单提示只得 slop，情绪板加迭代才有个性",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/9359a469.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "a9cfd673",
+      "title": "Moral mazes in big tech companies",
+      "url": "https://seangoedecke.com/moral-mazes",
+      "source": {
+        "platform": "blog",
+        "author": "Sean Goedecke",
+        "original_date": "2027-01-01"
+      },
+      "category": "industry",
+      "tags": [
+        "organizational-behavior",
+        "big-tech",
+        "career",
+        "book-review"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Sean Goedecke 写了拖了五年的读后感，把 Robert Jackall 八十年代对化工巨头的组织观察搬到后 ZIRP 的大科技公司：经理在意什么你就做什么，别用抽象的好坏推理回报；细节和风险往下推，功劳往上走；公司话是一种方言，标志你是否被当成自己人；只要有协调就有迷宫，理解这套机制比抱怨它更有用",
+      "summary_en": "Sean Goedecke's long-delayed review of Robert Jackall's Moral Mazes maps its 1980s observations onto post-ZIRP big tech: managers are rewarded for what their managers care about, so engineers should reason from their manager's incentives rather than from abstract notions of good work; details and risks are pushed downward while credit flows up; corporate speak works as a dialect that signals belonging; and wherever coordination exists, a moral maze exists too.",
+      "one_liner": "Moral Mazes 读后感：大厂激励如何塑造管理者与工程师的生存策略",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/a9cfd673.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e54ff330",
+      "title": "How software development lost its way, and how we can continue to make serious software",
+      "url": "https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software",
+      "source": {
+        "platform": "blog",
+        "author": "Bert Hubert",
+        "original_date": "2026-12-31"
+      },
+      "category": "industry",
+      "tags": [
+        "agentic-development",
+        "software-craft",
+        "ai-arguments"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Bert Hubert 认为严肃软件开发已接近死亡，团队涌向 agentic 开发，但编程的本质是理解，AI 吐出的代码不会让任何人建立理解，整个行业实际上在赌 AI 能自己救场；他把 AI 定位为给已经理解系统的人加速的工具，而不是理解的替代品，剩下的严肃开发者需要自己维护基础设施，文末附问答与延伸阅读",
+      "summary_en": "Bert Hubert argues that serious software development is close to dead: teams rush to agentic development while the craft of building understanding erodes. His core claim is that programming is understanding code spat out by AI builds understanding in no one and the industry is effectively betting that AI will rescue itself. He still sees a role for AI as an accelerator for those who already understand, and ends with Q&A, further reading and an audio version.",
+      "one_liner": "编程即理解：Bert Hubert 论 agentic 开发潮下严肃软件的存亡",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/e54ff330.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e2eeb1e8",
+      "title": "Building a tiny proof checker",
+      "url": "https://bernsteinbear.com/blog/tiny-proof",
+      "source": {
+        "platform": "blog",
+        "author": "Max Bernstein",
+        "original_date": "2026-12-30"
+      },
+      "category": "learning",
+      "tags": [
+        "formal-methods",
+        "lean",
+        "type-theory",
+        "ocaml"
+      ],
+      "source_type": "article",
+      "language": "both",
+      "summary_zh": "Max Bernstein 为了理解 Lean 的 intro / apply / exact 到底在做什么，用 OCaml 在简单类型 lambda 演算上实现了一个微型证明检查器和一套策略引擎，讲清了策略为什么放在可信内核之外：内核只检查最终证明项，文章结尾讨论谁来检查检查器这个自指问题，配了七张 Lean playground 逐步截图",
+      "summary_en": "Max Bernstein builds a tiny proof checker in OCaml over simply typed lambda calculus, plus a small tactic engine with intro, apply and exact, to understand what Lean's kernel actually does. The exercise clarifies why tactics live outside the trusted core: the kernel only checks final proof terms, and the article closes on the question of who checks the checker.",
+      "one_liner": "用 OCaml 写微型证明检查器，理解 Lean 内核与策略的分工",
+      "one_liner_author": "openclaw",
+      "quality_score": 4,
+      "status": "active",
+      "local_path": "content/e2eeb1e8.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
   "last_updated": "2027-01-01",
-  "total_entries": 4128
+  "total_entries": 4132
 }
