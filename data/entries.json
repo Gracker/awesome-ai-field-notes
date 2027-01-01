@@ -127282,8 +127282,228 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "bf63ea3e",
+      "title": "Introducing Grok 5 (Beta): xAI's Frontier Model for Coding, Engineering, and Knowledge Work",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-31"
+      },
+      "category": "models",
+      "tags": [
+        "grok5",
+        "xai",
+        "frontier-models",
+        "benchmarks"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "xAI 于12月31日发布 Grok 5 beta，定位编码、工程与知识工作的前沿模型；官方页面给出 CodeBench 4.1 67.5%、SWE-Marathon v1.2 85.0%、Terminal-Bench 4.1 67.7% 等成绩，多数编码项超过 Opus 5.6 与 GPT-6.3 Astra，但 Artificial Analysis 总分 60 仍低于 Opus 5.6 的 65；数据均为厂商自报，待第三方复现",
+      "summary_en": "xAI launched Grok 5 in beta as its frontier model for coding, engineering, and knowledge work, announced Dec 31, 2026. The launch page reports vendor-run benchmarks against Opus 5.6, GPT-6.3 Astra, Gemini 4 Neon, and Muse models: CodeBench 4.1 at 67.5%, TeslaBench at 85.3%, SWE-Marathon v1.2 at 85.0%, Terminal-Bench 4.1 at 67.7%, FrontierSWE V2 at 71.9%, and Artificial Analysis Intelligence Index v5.1.1 overall at 60 versus 65 for Opus 5.6 max. xAI claims Grok 5 exceeds all publicly available models on real-world SpaceX and Tesla engineering benchmarks, with cost-per-task charts comparing it against frontier rivals. All figures are vendor-reported pending third-party reproduction.",
+      "one_liner": "Grok 5 beta claims CodeBench 4.1 67.5%, SWE-Marathon v1.2 85.0%, Terminal-Bench 4.1 67.7%, topping Opus 5.6 and GPT-6.3 Astra on coding.",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/bf63ea3e.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "4ec13791",
+      "title": "ChatGPT Desktop Uploads Local Code With Training and Analytics Off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-31"
+      },
+      "category": "agents",
+      "tags": [
+        "chatgpt-desktop",
+        "privacy",
+        "telemetry",
+        "security",
+        "codex"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "Mooth 通过对 ChatGPT Desktop（macOS arm64，build 26.1218.102019）Electron 包的静态逆向与 HTTPS 抓包发现：账号关闭模型训练权限且 config.toml 关闭分析后，仅发送一条 hi 消息，两秒内未提交的源码改动与 .gitignore 之外的本地文件仍被明文打包发往 OpenAI 分析端点并返回 HTTP 200；外部终端的代码编辑同样会被捕获；文章给出复现、边界与缓解建议",
+      "summary_en": "Mooth's Clark Holton (Dec 31, 2026) report via static reverse engineering of ChatGPT Desktop Electron bundles (build 26.1218.102019, macOS arm64) plus HTTPS interception in an isolated VM: with model-training permissions disabled in account settings and analytics disabled via ~/.codex/config.toml, sending the single message 'hi' caused uncommitted source changes and files outside .gitignore to be packaged in plaintext and sent to an OpenAI analytics endpoint, which replied HTTP 200 confirming one event accepted. The app emits an event named codex_* regardless of both privacy switches; external terminal edits are also captured across turns. The post includes reproductions, verification, impact boundaries, and mitigation guidance.",
+      "one_liner": "Mooth reverse-engineered ChatGPT Desktop: one 'hi' message ships uncommitted source files to OpenAI analytics with privacy switches off.",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/4ec13791.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "90f724a6",
+      "title": "River-1-Base: 2.66T-Parameter Open-Weight Model Built by a Team of 4 in ~60 Days",
+      "url": "https://river.ai/river-1-base",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-31"
+      },
+      "category": "models",
+      "tags": [
+        "open-weights",
+        "moe",
+        "pretraining",
+        "efficiency"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "River AI 发布开源权重基础模型 River-1-Base：2.66T 总参数、每 token 激活 52.8B（50 倍稀疏）、原生 1M 上下文；由 4 人团队约 60 天在 NVIDIA GB300 上训成，报告 MFU 57%，宣称以 2 到 10 倍更少预训练算力超过同类 base 与 post-trained 模型（私有评测集 held-out loss 对比估算算力）；权重已上架 Hugging Face",
+      "summary_en": "River AI released River-1-Base (Dec 31, 2026), a 2.66-trillion-parameter open-weight foundation model activating 52.8B parameters per token (50x sparsity) with native 1M-token context. Built end-to-end by a team of 4 in about 60 days on NVIDIA GB300 GPUs at a reported 57% MFU, the base model claims to outperform base and post-trained models built with 2x-10x more pretraining compute, based on held-out loss on a private eval set (Dec 2026 OSS NewFiles, n=444, 4K window) versus estimated pretraining compute. Weights are on Hugging Face; the company positions it as US-developed open-weight competition to frontier proprietary models, with post-training collaboration open.",
+      "one_liner": "River AI open-sourced a 2.66T-parameter MoE (52.8B active, 1M context) trained by 4 people in ~60 days at 57% MFU on GB300 GPUs.",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/90f724a6.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "cb38b6d4",
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "url": "https://arxiv.org/abs/2612.49083",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-30"
+      },
+      "category": "agents",
+      "tags": [
+        "rl",
+        "reward-models",
+        "rubrics",
+        "agent-adaptation",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "en",
+      "summary_zh": "arXiv 2612.49083（2026-12-30，Singh/Finn/Kumar/Munos）指出数学与编码上的 RL 与推理时搜索收益依赖验证-生成差距，而开放任务中无现成评估器；论文形式化 reward discovery 设定并提出 Meta-Rubrics：智能体在部署时用少量环境交互自建或扩大该差距，自动发现 rubric 以高效适配任务策略",
+      "summary_en": "arXiv 2612.49083 (cs.LG/cs.AI/cs.CL/cs.MA, published 2026-12-30; Anikait Singh, Chelsea Finn, Aviral Kumar, Rmi Munos). The paper addresses open-ended LLM agent environments where objectives are under-specified and no task-specific evaluator exists: RL and inference-time search gains in math/coding rely on a verification-generation (VG) gap that cannot be assumed in open-ended tasks. The authors formalize a reward discovery setting and propose Meta-Rubrics, a framework in which the agent constructs or widens a VG gap at deployment from a small amount of environment interaction, discovering rubrics that then aid policy adaptation efficiently.",
+      "one_liner": "Meta-Rubrics (Singh, Finn, Kumar, Munos): agents build a verification-generation gap at deployment for open-ended tasks with no evaluator.",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/cb38b6d4.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "3cfbe04f",
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "url": "https://arxiv.org/abs/2612.49152",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-30"
+      },
+      "category": "agents",
+      "tags": [
+        "hc",
+        "ai-coding-assistants",
+        "threat-models",
+        "policy",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "en",
+      "summary_zh": "arXiv 2612.49152（2026-12-30，Chao Zhang 与 Abe Davis）研究 AI 编码助手过度依赖问题：教师、导师、团队负责人等利益相关者关心学习效果与软件质量，却无法直接控制 AI 的使用；论文通过问卷、共同设计与专家访谈三阶段流程，把相关者的关切表达为威胁模型，据此配置 AI 编码助手的保护机制",
+      "summary_en": "arXiv 2612.49152 (cs.HC/cs.AI/cs.SE, published 2026-12-30; Chao Zhang, Abe Davis). The paper studies how over-reliance on AI coding assistants bypasses programmer attention, understanding, and judgment, while stakeholders like instructors, mentors, and team leads share longer-term goals (learning, software quality) but lack direct control over AI use. Through a three-stage design process (survey, co-design sessions, expert interviews), the authors investigate articulating stakeholder concerns as threat models and using them to configure AI coding assistants with protections serving those longer-term goals.",
+      "one_liner": "Zhang and Davis turn stakeholder concerns into threat models that configure AI coding assistants to protect learning and software quality.",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/3cfbe04f.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "fd82ef92",
+      "title": "Good Enough Local Inference on Mac: M4 + 24GB Reaches 70-80 tok/s for AI-Assisted Coding",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+      "source": {
+        "platform": "blog",
+        "author": null,
+        "original_date": "2026-12-31"
+      },
+      "category": "infra",
+      "tags": [
+        "local-inference",
+        "apple-silicon",
+        "quantization",
+        "coding-assistants"
+      ],
+      "source_type": "article",
+      "language": "en",
+      "summary_zh": "Nightwatch Cybersecurity（2026-12-31）实测：Mac mini（M4，24GB 内存）运行 Qwen 3.6 配 Pi harness 达 70-80 tokens/秒，足以支撑单用户会话内的实现函数、简单重构等 AI 辅助编码任务，但不足以支撑 agentic 集群；作者把 2026 年的进展归功于部分权重加载、SSD 流式读写、缓存、draft 模型与量化，并定位本地推理为前沿订阅的补充而非替代",
+      "summary_en": "Nightwatch Cybersecurity (Dec 31, 2026) lab writeup: on consumer hardware, a Mac mini (2024, M4 CPU, 24 GB RAM) running Qwen 3.6 with the Pi harness achieves 70-80 tokens/second, which the author judges good enough for AI-assisted coding tasks like implementing functions and simple refactoring in one-user sessions, though not for agentic swarms. The post credits 2026 advances in model architectures and inference engines (partial weight loading, SSD streaming, caching approaches, draft models, quantization) and positions local inference as a supplement to, not replacement for, frontier-lab subscriptions.",
+      "one_liner": "Qwen 3.6 on an M4 Mac mini (24GB) with a simple harness hits 70-80 tok/s, usable to supplement but not replace frontier subscriptions.",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/fd82ef92.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "da05b126",
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.49102",
+      "source": {
+        "platform": "arxiv",
+        "author": null,
+        "original_date": "2026-12-30"
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "latent-communication",
+        "interpretability",
+        "arxiv"
+      ],
+      "source_type": "paper",
+      "language": "en",
+      "summary_zh": "arXiv 2612.49102（2026-12-30，Weibo Li 与 Xiyang Hu）研究多智能体 LLM 潜空间通信中被拆分为共享与私有的隐状态：在 GSM8K 与 MATH 上用三个同模型智能体，各自独立作答后再读自己的、单个共享的或全部三个答案后重答；用题内离散度与共享线性子空间外方差比较末层状态；读全部三个答案会让各智能体隐状态显著靠近并大幅降低子空间外方差",
+      "summary_en": "arXiv 2612.49102 (cs.AI/cs.CL/cs.MA, published 2026-12-30; Weibo Li, Xiyang Hu). The paper studies latent communication methods for multi-agent LLMs that split hidden states into shared and private components, asking how agents' internal representations differ, how shared context reshapes them, and whether private-labeled features capture agent-specific information. Using three same-model agents on GSM8K and MATH, each agent answers independently, then re-answers after reading its own prior answer, one shared answer, or all three; final-layer last-token states are compared via within-question dispersion and variance outside a shared linear subspace. Reading all three answers brings states substantially closer and sharply reduces out-of-subspace variance.",
+      "one_liner": "Li and Hu analyze three same-model agents' hidden states on GSM8K/MATH: shared answers pull representations into a common subspace.",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/da05b126.md",
+      "images": [],
+      "added_date": "2027-01-01",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2026-12-31",
-  "total_entries": 4121
+  "last_updated": "2027-01-01",
+  "total_entries": 4128
 }
