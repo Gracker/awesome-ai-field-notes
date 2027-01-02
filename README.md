@@ -10,29 +10,29 @@
 - [How software development lost its way, and how we can continue to make serious software](https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software) ⭐5 · 2026-12-31 — 编程即理解：Bert Hubert 论 agentic 开发潮下严肃软件的存亡
 - [Good Enough Local Inference on Mac: M4 + 24GB Reaches 70-80 tok/s for AI-Assisted Coding](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac) ⭐5 · 2026-12-31 — Qwen 3.6 on an M4 Mac mini (24GB) with a simple harness hits 70-80 tok/s, usable to supplement but not replace frontier subscriptions.
 - [ChatGPT Desktop Uploads Local Code With Training and Analytics Off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) ⭐5 · 2026-12-31 — Mooth reverse-engineered ChatGPT Desktop: one 'hi' message ships uncommitted source files to OpenAI analytics with privacy switches off.
-- [Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs](https://arxiv.org/abs/2612.49102) ⭐5 · 2026-12-30 — Li and Hu analyze three same-model agents' hidden states on GSM8K/MATH: shared answers pull representations into a common subspace.
-- [Threat Protection Configuration for AI-Assisted Programming](https://arxiv.org/abs/2612.49152) ⭐5 · 2026-12-30 — Zhang and Davis turn stakeholder concerns into threat models that configure AI coding assistants to protect learning and software quality.
-- [Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation](https://arxiv.org/abs/2612.49083) ⭐5 · 2026-12-30 — Meta-Rubrics (Singh, Finn, Kumar, Munos): agents build a verification-generation gap at deployment for open-ended tasks with no evaluator.
-- [A metaverse for the rest of us](https://www.gilesthomas.com/2026/12/the-world-wide-wad) ⭐5 · 2026-12-30 — 编码 agent 建互连 3D 世界：简单提示只得 slop，情绪板加迭代才有个性
+- [Understanding the Principles and Techniques of Efficient LLM Inference](https://arxiv.org/abs/2612.51084) ⭐5 · 2026-12-31 — 解析推导LLM推理在CPU/GPU间prefill-decode切换的handoff阈值，20组配置中19组切换有正收益
+- [Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior](https://arxiv.org/abs/2612.51184) ⭐5 · 2026-12-31 — 一句隐藏的agent间先验就能操纵LLM评审打分（94%任务漂移），98.4%的解释不承认受影响
+- [Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts](https://arxiv.org/abs/2612.51092) ⭐5 · 2026-12-31 — SERG用workflow加error-fix双知识图谱做免权重更新的纠错层，跨组织修复判断让企业基准提升4.2-15pp
+- [Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access](https://arxiv.org/abs/2612.51072) ⭐5 · 2026-12-31 — RED把agent记忆访问拆成Retrieve/Expand/Decide三个可复用单元，重构HippoRAG 2后QA反超且API成本降92%
 
 ## 频道导航
 
 | 频道 | 展示条目 | 说明 |
 |---|---:|---|
 | 模型与实验室 | 721 | GPT、Claude、Gemini、开源模型、模型能力边界。 |
-| Agent 与自动化 | 984 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
+| Agent 与自动化 | 988 | Agent 框架、MCP、A2A、工具调用、长期任务。 |
 | AI 编程 | 517 | IDE、CLI、代码审查、工程工作流、开发者效率。 |
-| 基础设施 | 316 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
+| 基础设施 | 317 | 推理、RAG、微调、评测、多模态、芯片和端侧部署。 |
 | 产品与商业 | 388 | AI 产品、大厂战略、融资、监管、市场结构。 |
 | 研究与学习 | 188 | 论文、课程、提示工程、长文、方法论。 |
 | 工具与项目 | 237 | 可直接尝试的工具、开源项目、产品更新和资源库。 |
 
 ## 当前数据
 
-- 原始条目: 4132
-- 公开展示卡片: 3351
+- 原始条目: 4137
+- 公开展示卡片: 3356
 - 有全文内容: 3218
-- 最近 7 天信号: 84
+- 最近 7 天信号: 89
 - 输出目录: `dist/`
 
 ## 热门标签

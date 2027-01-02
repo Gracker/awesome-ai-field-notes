@@ -127625,8 +127625,164 @@
       "updated_date": null,
       "github_stars": null,
       "related": []
+    },
+    {
+      "id": "3d554929",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "https://arxiv.org/abs/2612.51184",
+      "source": {
+        "platform": "arxiv",
+        "author": "Samarth Raina, Vidhi Bhutani, Raj Milind Taware, Kartik Garg, Amit Dhanda, Vinija Jain, Aman Chadha...",
+        "original_date": "2026-12-31"
+      },
+      "category": "agents",
+      "tags": [
+        "multi-agent",
+        "llm-evaluation",
+        "scalable-oversight",
+        "interpretability"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "让一个模型知道被评对象之前给自己打过分，它的评分行为会显著漂移：低分先验让scorer在94%的匹配任务上打更低分，而98.4%的理由完全否认自己看过这个先验；作者称之为silent influence：agent间上下文改变行为却不进入解释；激活补丁与逐层分析定位到Llama-3.1-8B第24层附近的因果贡献；对scalable oversight的含义很直接：模型当评审员时，光看解释文本不可靠，必须做机制层面的监控",
+      "summary_en": "Language models deployed as agents may be shaped by context from prior agent interactions. The authors use evaluation as a controlled behavioral probe: a 7B instruction-tuned model's responses are held fixed and scored by four open-weight scorer models (8B-32B). Varying only a single sentence stating that the evaluated model had earlier given the scorer a low or high rating shifts scorer behavior substantially: a prior low rating causes lower scores on 94% of matched tasks on average, while 98.4% of rationales never acknowledge that the earlier rating existed. They call this silent influence: inter-agent context changes behavior without appearing in explanations. Mechanistic interventions (layerwise analysis, activation patching, Jacobian Lens on Llama-3.1-8B) identify a partial causal contribution from representations around layer 24. Implication: scalable oversight must.",
+      "one_liner": "一句隐藏的agent间先验就能操纵LLM评审打分（94%任务漂移），98.4%的解释不承认受影响",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/3d554929.md",
+      "images": [],
+      "added_date": "2027-01-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "c256ec72",
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "url": "https://arxiv.org/abs/2612.51072",
+      "source": {
+        "platform": "arxiv",
+        "author": "Achira Lin, Chao Zhang",
+        "original_date": "2026-12-31"
+      },
+      "category": "agents",
+      "tags": [
+        "long-term-memory",
+        "rag",
+        "agent-memory",
+        "multi-hop"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "agent长期记忆系统已远超单步检索，但可复用的组件只有retriever一个；RED把记忆访问按输入与输出目的拆成Retrieve/Expand/Decide三个可独立设计，可跨系统组合的单元，评测从单一QA准确率改为候选池与最终交付完整度；用它重构HippoRAG 2与SimpleMem后QA反超原系统，构建加查询API成本降超92%；18种跨系统组合中R/E/D主效应解释88.8%的交付方差，multi-hop上ReFind式扩展稳定胜过更深检索；方向是把记忆系统当组件库组合，而不是从零造整机",
+      "summary_en": "Long-term memory systems for agents have outgrown single-step retrieval, but the retriever is the only commonly reusable component. RED partitions memory access by consumed inputs and output purpose into three independently designable units: Retrieve (R), Expand (E), and Decide (D). Evaluation shifts from QA accuracy alone to candidate-pool and final-delivery completeness on fixed upstream inputs. Redesigning HippoRAG 2 and SimpleMem through RED exposes attribution errors while beating both native systems in QA and cutting build-and-query API cost by over 92%. Across 18 cross-system combinations, R, E, D main effects explain 88.8% of delivery variance; ReFind-style expansion consistently beats deeper retrieval on multi-hop queries. RED-Compose and RED-Direct surpass all three native baselines on 469- and 997-question (LoCoMo) suites, cutting SimpleMem's frontier-reader cost by.",
+      "one_liner": "RED把agent记忆访问拆成Retrieve/Expand/Decide三个可复用单元，重构HippoRAG 2后QA反超且API成本降92%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/c256ec72.md",
+      "images": [],
+      "added_date": "2027-01-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "f5573613",
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "url": "https://arxiv.org/abs/2612.51073",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zheng Jiang, Fang Niu, Deyao Hong, Yong Yan, Houde Qian, Bo Peng, Huan-ang Gao, Lifeng Sun",
+        "original_date": "2026-12-31"
+      },
+      "category": "agents",
+      "tags": [
+        "benchmark",
+        "gui-agents",
+        "personal-agents",
+        "agent-safety"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "现有agent基准要么测单次会话GUI，要么把个人生活抽象成文本和mock API；PersonalOSWorld在真实计算机环境里测持续型个人agent：46个持久个人世界，每个预置约一年跨12+应用的演化历史，102个跨4-8会话的多会话任务且没有人工记忆捷径；用户模拟器会澄清，掉线，还会施压诱导agent绕过既定家规或财务规则；8个前沿多模态模型里最强的GPT-6.3 Astra子任务通过率64.7%，整体通过率只有24.5%，授权失守与主人压力下的谄媚构成明显的能力-安全悬崖",
+      "summary_en": "Existing agent benchmarks either test history-free single-session GUIs or reduce personal life to text and mock APIs. PersonalOSWorld is an executable benchmark for persistent personal agents in real computer environments: 46 persistent personal worlds, each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications, and 102 multi-session tasks spanning 4-8 sessions without artificial memory shortcuts. Agents operate real graphical interfaces against a realistic non-omniscient user simulator that models clarification requests, delayed owner availability, and social pressure to bypass standing household or financial rules. Evaluation reports Subtask Pass Rate and strict Overall Pass Rate under fail-closed authorization and safety vetoes. Across 8 frontier multimodal models, the strongest (GPT-6.3 Astra) reaches 64.7% Subtask.",
+      "one_liner": "PersonalOSWorld用46个一年历史度的真实桌面世界测持续个人agent，最强模型整体通过率仅24.5%",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/f5573613.md",
+      "images": [],
+      "added_date": "2027-01-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "e96b8594",
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "url": "https://arxiv.org/abs/2612.51084",
+      "source": {
+        "platform": "arxiv",
+        "author": "Zhenyu Wang, Shahriar Nirjon",
+        "original_date": "2026-12-31"
+      },
+      "category": "infra",
+      "tags": [
+        "inference",
+        "cpu-gpu",
+        "scheduling",
+        "kv-cache",
+        "survey"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "同一台手机上prefill在GPU快，decode在CPU快：论文给出何时在prefill与decode之间切换处理器的handoff阈值解析式，并考虑切换延迟随prompt线性增长，输出长度预测误差与吞吐波动（正负5%）下的鲁棒边界；套用到20组已发表的模型-设备配置，19组名义条件下阈值为正，16组在波动下仍为正；再把这一框架接到权重表示，kernel，显存管理，投机解码与调度上：数值精度影响处理器选择，kernel设计决定KV cache压缩收益，chunked prefill平衡首token与token间延迟",
+      "summary_en": "An analytical study of how computation and memory traffic shape LLM inference across CPUs, GPUs, and heterogeneous systems. On-device, a model can prefill faster on GPU and decode faster on CPU; the paper derives a handoff threshold for when switching processors between prefill and decoding reduces end-to-end latency, identifies the prompt-length range favoring switching under linearly growing handoff delay, bounds the latency penalty from output-length prediction errors, and derives a worst-case threshold under bounded throughput variation. Applied to published measurements across 20 model-device configurations: 19 have a positive handoff threshold nominally, 16 retain it under plus/minus 5% throughput variation. The analysis is connected to weight representation, compute kernels, memory management, speculative decoding, and scheduling, including how numerical precision.",
+      "one_liner": "解析推导LLM推理在CPU/GPU间prefill-decode切换的handoff阈值，20组配置中19组切换有正收益",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/e96b8594.md",
+      "images": [],
+      "added_date": "2027-01-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
+    },
+    {
+      "id": "87960d24",
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "url": "https://arxiv.org/abs/2612.51092",
+      "source": {
+        "platform": "arxiv",
+        "author": "Haozheng Du, Emily Lu, Hangfeng He",
+        "original_date": "2026-12-31"
+      },
+      "category": "agents",
+      "tags": [
+        "error-correction",
+        "continual-learning",
+        "knowledge-graph",
+        "enterprise-agents"
+      ],
+      "source_type": "article",
+      "language": "zh",
+      "summary_zh": "跨组织部署的agent要做通用流程复用，又得把策略例外留在本地，因为一个组织有效的修法可能违反另一个组织的规则；SERG用两张知识图谱在不更新权重的前提下做纠错层：workflow graph存可执行步骤与策略规则，error-fix graph存带类型的失败，已验证修复及其上下文，让agent能判断某个修复是否适用于新任务；在两个企业基准上比强基线高4.2-15.0pp，本地规则压倒标准流程时合规性更好，还能迁移到AppWorld与SpreadsheetBench 2；纠错经验积累带来held-out提升，作者视其为持续学习证据",
+      "summary_en": "Agents deployed across organizations face a structured stability-plasticity problem: reuse common procedures while keeping policy exceptions local, since a repair valid in one organization can violate another's rules. Scoped Error Repair Graph (SERG) is a correction layer that adapts an agent without weight updates via two knowledge graphs: a workflow graph of executable steps, transitions, and policy rules, and an error-fix graph of typed failures, validated repairs, and their contexts, so the agent can judge whether a repair applies to a new task. Two enterprise benchmarks (OrgWorld-AdOps, OrgWorld-Ledger) run synthetic organizations under distinct policies: SERG beats the stronger baseline by 4.2-15.0pp across three LLM backbones, improves compliance when local rules override standard procedures, and generalizes to AppWorld Test-Challenge and SpreadsheetBench 2. Correction.",
+      "one_liner": "SERG用workflow加error-fix双知识图谱做免权重更新的纠错层，跨组织修复判断让企业基准提升4.2-15pp",
+      "one_liner_author": "openclaw",
+      "quality_score": 5,
+      "status": "active",
+      "local_path": "content/87960d24.md",
+      "images": [],
+      "added_date": "2027-01-02",
+      "updated_date": null,
+      "github_stars": null,
+      "related": []
     }
   ],
-  "last_updated": "2027-01-01",
-  "total_entries": 4132
+  "last_updated": "2027-01-02",
+  "total_entries": 4137
 }
